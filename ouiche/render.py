@@ -290,13 +290,14 @@ class Renderer:
 
         self.config = config
         self.presets = data['presets']
-        self.segments = data['segments']
+        self.chapters = data['chapters']
         self.movies = data['movies']
 
 
 class Segment:
-    def __init__(self, config, renderer, start, desc):
+    def __init__(self, config, chapter, renderer, desc):
         self.id = desc.get('id', 'unknown')
+        self.chapter_id = chapter.get('id', 'unknown')
         self.config = config
         self.presets = renderer.presets
         if re.match('^[0-9]+$', self.id):
@@ -307,8 +308,8 @@ class Segment:
         self.count = desc.get('count', 0)
         self.clips = desc.get('clips', [])
 
-        self.output_dir = config.render_root / self.id
-        self.debug_dir = config.debug_root / self.id
+        self.output_dir = config.render_root / self.chapter_id / self.id
+        self.debug_dir = config.debug_root / self.chapter_id / self.id
         self._orig_files = None # Lazily loaded
 
     def has_movie(self, movie):
@@ -322,24 +323,25 @@ class Segment:
             # Find original image
             dumpdir = glob.glob(f'{DUMP_ROOT}/{self.id}-*')
             if not dumpdir:
-                logger.warn(f'{self.id}: cannot find source directory in {DUMP_ROOT}')
+                logger.warn(f'{self.chapter_id}.{self.id}: cannot find source directory in {DUMP_ROOT}')
                 self._orig_files = []
                 return None
             self._orig_files = glob.glob(f'{dumpdir[0]}/*')
             if len(self._orig_files) != self.count:
-                logger.warn(f'{self.id}: need {self.count} frames but dump directory has {len(dumpfiles)}')
+                logger.warn(f'{self.chapter_id}.{self.id}: need {self.count} frames but dump directory has {len(dumpfiles)}')
         return self._orig_files[n] if n < len(self._orig_files) else None
 
 
     def render_all(self):
 
-        print(f'{self.id}: ', end='')
+        print(f'{self.chapter_id}.{self.id}: ', end='')
         sys.stdout.flush()
 
         if not self.config.dry_run:
             self.output_dir.mkdir(parents=True, exist_ok=True)
             if self.config.debug:
                 self.debug_dir.mkdir(parents=True, exist_ok=True)
+                (self.debug_dir / 'debug').mkdir(parents=True, exist_ok=True)
 
         # XXX: Ensure the list of original files is cached, otherwise each
         # pool worker will do it again and again. Not very elegant.
@@ -949,7 +951,7 @@ class Frame:
         if self.config.debug:
             cv2.imwrite(self.debug_file, self.debug_image)
             if self.n == self.segment.count // 2:
-                cv2.imwrite(self.config.debug_root / f'{self.segment.start:06d}.jpeg', self.debug_image)
+                cv2.imwrite(self.config.debug_root / 'debug' / f'{self.segment.start:06d}.jpeg', self.debug_image)
 
 
 @click.command()
@@ -974,21 +976,20 @@ def render(force: bool, dry_run: bool, debug: bool, verbose: bool, id: str, movi
                           format=format)
     r = Renderer(config)
 
-    starts = accumulate((0, *(s['count'] for s in r.segments)))
+    for c in r.chapters:
+        for d in c['segments']:
 
-    for start, desc in zip(starts, r.segments):
+          s = Segment(config, chapter=c, renderer=r, desc=d)
 
-        s = Segment(config, r, start, desc)
+          # Early checks for requirements so we can skip whole segments
+          if movie and not s.has_movie(movie):
+              continue
+          if property and not s.has_property(property):
+              continue
+          if id and s.id not in id.split(','):
+              continue
 
-        # Early checks for requirements so we can skip whole segments
-        if movie and not s.has_movie(movie):
-            continue
-        if property and not s.has_property(property):
-            continue
-        if id and s.id not in id.split(','):
-            continue
+          s.render_all()
 
-        s.render_all()
-
-        print(f' done.')
+          print(f' done.')
 
