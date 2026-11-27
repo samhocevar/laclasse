@@ -11,6 +11,7 @@ dependencies = [
     "cairocffi",
     #"ffmpy", # not really using that for now
     "pillow", # somemetimes more convenient than cv2 for image processing
+    "glymur", # necesary for DCP-compliant JPEG2000 frame generation
     "platformdirs",
 ]
 

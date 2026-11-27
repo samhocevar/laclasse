@@ -8,13 +8,21 @@ import glob
 import cv2
 import numpy as np
 import re
-import signal
 import sys
+import os
 import xml.etree.ElementTree as ET
 from PIL import Image, ImageDraw, ImageFont, ImageText
+import glymur
+
+# Ignore OpenJPEG warnings caused by DCI constraints
+import warnings
+warnings.filterwarnings(
+    "ignore",
+    message='(?s).*OpenJPEG.*limited.*quality.*',
+    category=UserWarning,
+)
 
 # FIXME: This is really awful
-import os
 gimp_dir = 'C:/Program Files/GIMP 3/bin'
 orig_dir = os.getcwd()
 os.add_dll_directory(gimp_dir)
@@ -22,8 +30,8 @@ os.chdir(gimp_dir)
 from cairosvg import svg2png
 os.chdir(orig_dir)
 
-from itertools import accumulate
-from math import sin, cos, radians, sqrt, ceil
+from itertools import accumulate, islice
+from math import sin, cos, radians, sqrt, ceil, prod
 import concurrent.futures as futures
 from pathlib import Path
 
@@ -117,6 +125,13 @@ YELLOW = (127, 255, 255)
 INTRO_COLOR = (251, 238, 98)
 INTRO_SHADOW = (34, 28, 6)
 
+SRGB_TO_XYZ = np.array(
+    [[0.4124564, 0.3575761, 0.1804375],
+     [0.2126729, 0.7151522, 0.0721750],
+     [0.0193339, 0.1191920, 0.9503041]],
+    dtype=np.float32
+)
+
 def cv2_dither_matrix(width, height):
     bayer = np.array([[ 0, 32,  8, 40,  2, 34, 10, 42],
                       [48, 16, 56, 24, 50, 18, 58, 26],
@@ -128,15 +143,6 @@ def cv2_dither_matrix(width, height):
                       [63, 31, 55, 23, 61, 29, 53, 21]]).astype(np.float32) / 64.0
     return np.tile(bayer, (int(ceil(height / bayer.shape[0])),
                            int(ceil(width / bayer.shape[1]))))[:height,:width]
-
-
-def safe_pooled_map(num, fn, it):
-    with futures.ProcessPoolExecutor(max_workers=num) as e:
-        for f in futures.as_completed([e.submit(fn, arg) for arg in it]):
-            if f.done():
-                yield f.result()
-            else:
-                raise f.exception()
 
 
 def cv2_blit(bg, fg, x, y, opacity=1.0):
@@ -283,23 +289,60 @@ class RenderConfig:
         self.render_root = RENDER_ROOT / format
         self.debug_root = RENDER_ROOT / f'{format}-debug'
 
+
 class Renderer:
-    def __init__(self, config):
+
+    def __init__(self, config, max_workers):
         with open(DESC, encoding='utf-8') as f:
             data = yaml.safe_load(f)
 
+        # FIXME: This is broken, it should go in the Config object instead
         self.config = config
         self.presets = data['presets']
         self.chapters = data['chapters']
         self.movies = data['movies']
 
+        self._executor = futures.ProcessPoolExecutor(max_workers=max_workers,
+                                                     initializer=self._init_worker)
+
+
+    def safe_pooled_map(self, num, fn, items):
+        it = iter(items)
+        limit = self._executor._max_workers
+        pending = { self._executor.submit(fn, arg) for arg in islice(it, limit) }
+        try:
+            # This convoluted piece of code is there because a Python 3.13 bug
+            # causes cancel_futures to not work properly.
+            while pending:
+                done, pending = futures.wait(pending, return_when=futures.FIRST_COMPLETED)
+                for f in done:
+                    yield f.result()
+                    try:
+                        pending.add(self._executor.submit(fn, next(it)))
+                    except StopIteration:
+                        pass
+            #for f in futures.as_completed([self._executor.submit(fn, arg) for arg in it]):
+            #    if f.done():
+            #        yield f.result()
+            #    else:
+            #        raise f.exception()
+        except Exception:
+            self._executor.shutdown(wait=False, cancel_futures=True)
+            raise
+
+
+    @staticmethod
+    def _init_worker():
+        import signal
+        signal.signal(signal.SIGINT, signal.SIG_IGN)
+
 
 class Segment:
-    def __init__(self, config, chapter, renderer, desc):
+    def __init__(self, config, presets, chapter, desc):
         self.id = desc.get('id', 'unknown')
         self.chapter_id = chapter.get('id', 'unknown')
         self.config = config
-        self.presets = renderer.presets
+        self.presets = presets
         if re.match('^[0-9]+$', self.id):
             self.start = int(self.id, 10)
         else:
@@ -308,7 +351,10 @@ class Segment:
         self.count = desc.get('count', 0)
         self.clips = desc.get('clips', [])
 
-        self.output_dir = config.render_root / self.chapter_id / self.id
+        if config.format.startswith('dcp'):
+            self.output_dir = config.render_root / self.chapter_id
+        else:
+            self.output_dir = config.render_root / self.chapter_id / self.id
         self.debug_dir = config.debug_root / self.chapter_id / self.id
         self._orig_files = None # Lazily loaded
 
@@ -328,11 +374,11 @@ class Segment:
                 return None
             self._orig_files = glob.glob(f'{dumpdir[0]}/*')
             if len(self._orig_files) != self.count:
-                logger.warn(f'{self.chapter_id}.{self.id}: need {self.count} frames but dump directory has {len(dumpfiles)}')
+                logger.warn(f'{self.chapter_id}.{self.id}: need {self.count} frames but dump directory has {len(self._orig_files)}')
         return self._orig_files[n] if n < len(self._orig_files) else None
 
 
-    def render_all(self):
+    def render_all(self, renderer):
 
         print(f'{self.chapter_id}.{self.id}: ', end='')
         sys.stdout.flush()
@@ -341,13 +387,13 @@ class Segment:
             self.output_dir.mkdir(parents=True, exist_ok=True)
             if self.config.debug:
                 self.debug_dir.mkdir(parents=True, exist_ok=True)
-                (self.debug_dir / 'debug').mkdir(parents=True, exist_ok=True)
+                (self.config.debug_root / 'debug').mkdir(parents=True, exist_ok=True)
 
         # XXX: Ensure the list of original files is cached, otherwise each
         # pool worker will do it again and again. Not very elegant.
         self.orig_file(0)
 
-        for n, ok in enumerate(safe_pooled_map(8, self.render_frame, range(self.count))):
+        for n, ok in enumerate(renderer.safe_pooled_map(8, self.render_frame, range(self.count))):
             if not self.config.verbose:
                 print('.' if not n or n % 10 else str(n), end='')
                 sys.stdout.flush()
@@ -374,7 +420,10 @@ class Frame:
         self.n = n
         self.config = config
         self.segment = segment
-        self.output_file = segment.output_dir / f'img{segment.start+n:06d}.jpeg'
+        if config.format.startswith('dcp'):
+            self.output_file = segment.output_dir / f'img{segment.start+n:06d}.j2c'
+        else:
+            self.output_file = segment.output_dir / f'img{segment.start+n:06d}.jpeg'
         self.debug_file = segment.debug_dir / f'img{segment.start+n:06d}.jpeg'
         self.debug_x = MARGIN + SCALED_SIZE[0] + MARGIN
         self.debug_y = MARGIN
@@ -944,9 +993,44 @@ class Frame:
         # FIXME: handle gamma, maybe HDR etc.
         media_image = np.zeros((self.config.media_size[1], self.config.media_size[0], 3), float)
         cv2_blit(media_image, self.target_image, (self.config.media_size[0] - self.config.target_size[0]) // 2, (self.config.media_size[1] - self.config.target_size[1]) // 2)
-        # FIXME: blue-noise dithering on separate colour layers
-        dither = cv2_dither_matrix(self.config.media_size[0], self.config.media_size[1])
-        cv2.imwrite(self.output_file, (media_image + dither[...,np.newaxis]).clip(0, 255).astype(np.uint8))
+
+        if self.output_file.name.endswith('.j2c'):
+            # Convert to normalised RGB 0..1
+            rgb = np.clip(media_image[...,2::-1] / 255.0, 0.0, 255.0)
+            # Inverse sRGB transfer function (maybe we should have done that before)
+            linear = np.where(rgb <= 0.04045,
+                              rgb / 12.92,
+                              ((rgb + 0.055) / 1.055) ** 2.4)
+            # Linear RGB to CIE XYZ
+            xyz = linear @ SRGB_TO_XYZ.T
+            # Scale to DCI white peak (48 cd/m^2 nominal vs 52.37 cd/m^2 max container)
+            xyz = np.clip(xyz * (48.0 / 52.37), 0.0, 1.0)
+            # Apply DCI 2.6 gamma
+            gamma = xyz ** (1.0 / 2.6)
+            # Quantise to 12 bits
+            xyz12b = np.round(gamma * 4095.0).astype(np.uint16)
+            # Compute cratios, because apparently glymur may overshoot the cinema4k/cinema2k size limit.
+            #bits_per_image = prod(xyz12b.shape) * 12
+            #max_bits_per_image = (250 * 1000 * 1000) / 24
+            #cratio = ceil(bits_per_image / max_bits_per_image * 10) / 10
+
+            # XXX: override glymur behaviour, because it tends to overshoot the
+            # DCP constraints by a few bytes even with cinema2k=24. Also, people say
+            # that using DCP-o-matic they'd avoid bitrates over 200-210... Go for 220!
+            max_bytes_per_image = 220 * 1000 * 1000 // 8 // 24
+            glymur.core.OPJ_CINEMA_24_CS = max_bytes_per_image
+            glymur.core.OPJ_CINEMA_24_COMP = 980000
+
+            if xyz12b.shape[1] == 4096:
+                glymur.Jp2k(self.output_file, data=xyz12b, cinema4k=True)
+            elif xyz12b.shape[1] == 2048:
+                glymur.Jp2k(self.output_file, data=xyz12b, cinema2k=24)
+            else:
+                raise ValueError(f'Can only save 2K or 4K scope images, not {xyz12b.shape}')
+        else:
+            # FIXME: blue-noise dithering on separate colour layers would be better
+            dither = cv2_dither_matrix(self.config.media_size[0], self.config.media_size[1])
+            cv2.imwrite(self.output_file, (media_image + dither[...,np.newaxis]).clip(0, 255).astype(np.uint8))
 
         if self.config.debug:
             cv2.imwrite(self.debug_file, self.debug_image)
@@ -974,12 +1058,13 @@ def render(force: bool, dry_run: bool, debug: bool, verbose: bool, id: str, movi
                           verbose=verbose,
                           dry_run=dry_run,
                           format=format)
-    r = Renderer(config)
+
+    r = Renderer(config, max_workers=6)
 
     for c in r.chapters:
         for d in c['segments']:
 
-          s = Segment(config, chapter=c, renderer=r, desc=d)
+          s = Segment(config, presets=r.presets, chapter=c, desc=d)
 
           # Early checks for requirements so we can skip whole segments
           if movie and not s.has_movie(movie):
@@ -989,7 +1074,7 @@ def render(force: bool, dry_run: bool, debug: bool, verbose: bool, id: str, movi
           if id and s.id not in id.split(','):
               continue
 
-          s.render_all()
+          s.render_all(r)
 
           print(f' done.')
 
