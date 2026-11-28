@@ -31,6 +31,7 @@ from cairosvg import svg2png
 os.chdir(orig_dir)
 
 from itertools import accumulate, islice
+from collections import namedtuple
 from math import sin, cos, radians, sqrt, ceil, prod
 import concurrent.futures as futures
 from pathlib import Path
@@ -72,31 +73,10 @@ find d:/render/bluray-debug -mindepth 2 -type f | sort | awk '{ print "file " $1
            output_debug.mkv
 '''
 
-# This is the size of the original movie (letterbox removed)
-ORIGINAL_SIZE = (750, 358)
-
-# Choose the aspect ratio
-#TARGET_RATIO = 16 / 9
-#TARGET_RATIO = 2.39
-#TARGET_RATIO = 4 / 3
-#TARGET_RATIO = 1.85
-TARGET_RATIO = ORIGINAL_SIZE[0] / ORIGINAL_SIZE[1] # Original ~2.10
-
-# This is for the debug canvas
-SCALED_SIZE = (1280, int(1280 / TARGET_RATIO))
-THUMBNAIL_SIZE = (320, 240)
-INFO_WIDTH = 600
-MARGIN = 20
-
-# The debug canvas; make sure dimensions are multiples of 4
-DEBUG_SIZE = (
-    (MARGIN + SCALED_SIZE[0] + MARGIN + INFO_WIDTH + MARGIN) // 4 * 4,
-    (MARGIN + SCALED_SIZE[1] + MARGIN + ORIGINAL_SIZE[1] + MARGIN) // 4 * 4
-)
-
 DESC = Path.home() / 'laclasse/data/laclasse.yaml'
 DATA_ROOT = Path.home() / 'laclasse/data'
 DUMP_ROOT = Path.home() / 'laclasse/dump-dvd'
+RENDER_ROOT = Path('D:/render')
 
 SEARCH_ROOT = (
     'D:/clips/jpeg-best',
@@ -107,23 +87,18 @@ SEARCH_ROOT = (
     #'D:/clips/good',
 )
 
-RENDER_ROOT = Path('D:/render')
-
-# Some convenient constants
-FONT = cv2.FONT_HERSHEY_SIMPLEX
-LARGE = THUMBNAIL_SIZE[1] / 240
-SMALL = THUMBNAIL_SIZE[1] / 320
-NEWLINE = int(THUMBNAIL_SIZE[1] / 8)
-
 WHITE = (255, 255, 255)
 GRAY = (127, 127, 127)
-RED = (127, 127, 255)
+RED = (255, 127, 127)
 PURPLE = (255, 0, 255)
 GREEN = (127, 255, 127)
-YELLOW = (127, 255, 255)
+YELLOW = (255, 255, 127)
 
 INTRO_COLOR = (251, 238, 98)
 INTRO_SHADOW = (34, 28, 6)
+
+Point = namedtuple('Point', 'x, y')
+Area = namedtuple('Area', 'x, y, w, h')
 
 SRGB_TO_XYZ = np.array(
     [[0.4124564, 0.3575761, 0.1804375],
@@ -263,28 +238,38 @@ def render_text(text: str, font: str, size: float, border: int=0):
 
 
 class RenderConfig:
-    def __init__(self, force, debug, verbose, dry_run, format):
+    def __init__(self, force, debug, verbose, dry_run, format, ratio):
         self.force = force
         self.debug = debug
         self.verbose = verbose
         self.dry_run = dry_run
 
+        # Check aspect ratio before actual image format
+        if ':' in ratio:
+            a, b = ratio.split(':')
+            self.target_ratio = float(a) / float(b)
+        else:
+            self.target_ratio = float(ratio)
+
+        # Get media container size from the requested format.
         match format:
-            case 'dcp4k':
-                # Pillarboxed Scope 4K (better than Flat which would be letterboxed)
+            case 'dcp4k': # Actually Scope 4K
                 self.media_size = (4096, 1716)
-                self.target_size = (int(self.media_size[1] * TARGET_RATIO), self.media_size[1])
-            case 'dcp2k':
-                # Pillarboxed Scope 2K (better than Flat which would be letterboxed)
+            case 'dcp2k': # Actually Scope 2K
                 self.media_size = (2048, 858)
-                self.target_size = (int(self.media_size[1] * TARGET_RATIO), self.media_size[1])
             case 'bluray':
-                # Letterboxed Blu-ray resolution
                 self.media_size = (1920, 1080)
-                self.target_size = (self.media_size[0], int(self.media_size[0] / TARGET_RATIO))
             case _:
                 raise Exception(f'bad format {format}')
         self.format = format
+
+        # Compute target image size from the requested container and aspect ratio. Resulting
+        # image may be either letterboxed or pillarboxed.
+        adjusted_w = 4 * int(round(self.media_size[1] * self.target_ratio / 4))
+        adjusted_h = 4 * int(round(self.media_size[0] / self.target_ratio / 4))
+        self.target_size = (self.media_size[0], adjusted_h) if adjusted_h <= self.media_size[1] else \
+                           (adjusted_w, self.media_size[1]) if adjusted_w <= self.media_size[0] else \
+                           self.media_size
 
         self.render_root = RENDER_ROOT / format
         self.debug_root = RENDER_ROOT / f'{format}-debug'
@@ -424,15 +409,43 @@ class Frame:
             self.output_file = segment.output_dir / f'img{segment.start+n:06d}.j2c'
         else:
             self.output_file = segment.output_dir / f'img{segment.start+n:06d}.jpeg'
+
+        # These settings should only be used when debugging
         self.debug_file = segment.debug_dir / f'img{segment.start+n:06d}.jpeg'
-        self.debug_x = MARGIN + SCALED_SIZE[0] + MARGIN
-        self.debug_y = MARGIN
+
+        self.debug_margin = 20
+        self.debug_info_w = 600
+
+        # Area for the new movie in the debug image
+        self.debug_new = Area(self.debug_margin, self.debug_margin,
+                              1280, int(round(1280 / config.target_ratio)))
+        # Area for the original movie (letterbox removed)
+        self.debug_orig = Area(self.debug_margin + (self.debug_new.w - 750) // 2,
+                               self.debug_margin + self.debug_new.h + self.debug_margin,
+                               750, 358)
+        # Thumbnails on the right
+        self.debug_tn_w = 320
+        self.debug_tn_h = 240
+        self.debug_newline = int(self.debug_tn_h / 8)
+
+        self.debug_x = self.debug_margin + self.debug_new.w + self.debug_margin
+        self.debug_y = self.debug_margin
+        # The debug canvas; make sure dimensions are multiples of 4
+        self.debug_size = (
+            (self.debug_margin + self.debug_new.w + self.debug_margin + self.debug_info_w + self.debug_margin) // 4 * 4,
+            (self.debug_margin + self.debug_new.h + self.debug_margin + self.debug_orig.h + self.debug_margin) // 4 * 4
+        )
+        # Font sizes
+        self.debug_font = cv2.FONT_HERSHEY_SIMPLEX
+        self.debug_large = self.debug_tn_h / 240
+        self.debug_small = self.debug_tn_h / 320
 
 
-    def debug_text(self, text, size=SMALL, color=GRAY, dx=0, dy=0, newline=True):
-        cv2.putText(self.debug_image, text, (self.debug_x + dx, self.debug_y + dy + 25), FONT, size, color, 3)
+    def debug_text(self, text, size=None, color=GRAY, dx=0, dy=0, newline=True):
+        size = size or self.debug_small
+        cv2.putText(self.debug_image, text, (self.debug_x + dx, self.debug_y + dy + 25), self.debug_font, size, color[::-1], 3)
         if newline:
-            self.debug_y += NEWLINE
+            self.debug_y += self.debug_newline
 
 
     def is_uptodate(self):
@@ -442,27 +455,26 @@ class Frame:
     def render(self):
 
         if self.config.debug:
-            self.debug_image = np.zeros((DEBUG_SIZE[1], DEBUG_SIZE[0], 3), np.uint8)
+            self.debug_image = np.zeros((self.debug_size[1], self.debug_size[0], 3), np.uint8)
 
             # Blit original dumped image
-            # XXX: imread does not handle UTF-8 paths!
-            #src = cv2.imread(self.segment.orig_file(self.n))
-            w, h = ORIGINAL_SIZE[0], ORIGINAL_SIZE[1]
-            x, y = MARGIN, MARGIN + SCALED_SIZE[1] + MARGIN
-            x += max(0, SCALED_SIZE[0] - w) // 2 # Center image for aesthetic purposes
+            w, h = self.debug_orig.w, self.debug_orig.h
+            x, y = self.debug_orig.x, self.debug_orig.y
             orig = self.segment.orig_file(self.n)
             if orig is not None:
+                # XXX: imread does not handle UTF-8 paths!
+                #src = cv2.imread(orig)
                 src = cv2.imdecode(np.fromfile(orig, dtype=np.uint8), cv2.IMREAD_COLOR)
                 if src.shape[1] != w or src.shape[0] != h:
                     src = cv2.resize(src, (w, h), interpolation=cv2.INTER_LANCZOS4)
                 cv2_blit(self.debug_image, src, x, y)
-                cv2.putText(self.debug_image, f'Original: {ORIGINAL_SIZE[0]}x{ORIGINAL_SIZE[1]} ({ORIGINAL_SIZE[0]/ORIGINAL_SIZE[1]:.2f}:1)',
-                            (x + ORIGINAL_SIZE[0] + MARGIN, y + ORIGINAL_SIZE[1]), FONT, SMALL, GRAY, 3)
-            cv2.rectangle(self.debug_image, (x-1, y-1), (x+w, y+h), YELLOW, 1)
+                cv2.putText(self.debug_image, f'Original: {self.debug_orig.w}x{self.debug_orig.h} ({self.debug_orig.w/self.debug_orig.h:.2f}:1)',
+                            (x + self.debug_orig.w + self.debug_margin, y + self.debug_orig.h), self.debug_font, self.debug_small, GRAY[::-1], 3)
+            cv2.rectangle(self.debug_image, (x-1, y-1), (x+w, y+h), YELLOW[::-1], 1)
 
             # Text information
-            self.debug_text(f'S.{self.segment.start:06d} ({self.segment.count})', size=LARGE, color=WHITE, newline=False)
-            self.debug_text(f'F.{self.segment.start+self.n:06d} (+{self.n})', dx=300, size=LARGE, color=GREEN)
+            self.debug_text(f'S.{self.segment.start:06d} ({self.segment.count})', size=self.debug_large, color=WHITE, newline=False)
+            self.debug_text(f'F.{self.segment.start+self.n:06d} (+{self.n})', dx=300, size=self.debug_large, color=GREEN)
 
             w, h = self.config.target_size
             self.debug_text(f'Target: {w}x{h} ({w/h:.2f}:1)')
@@ -510,7 +522,7 @@ class Frame:
                     self.debug_text(f'Clip {i}: "{text}"', color=WHITE)
 
                 # XXX: adjust size in case the aspect ratio is narrower than the original!
-                if (λ := (self.config.target_size[0] / self.config.target_size[1]) / (ORIGINAL_SIZE[0] / ORIGINAL_SIZE[1])) < 1.0:
+                if (λ := (self.config.target_size[0] / self.config.target_size[1]) * self.config.target_ratio) < 1.0:
                     size *= λ
 
                 border = 5
@@ -520,8 +532,8 @@ class Frame:
                 # XXX: debug baseline
                 #if self.config.debug:
                 #    tmp_image = np.zeros((self.config.target_size[1], self.config.target_size[0], 4), float)
-                #    cv2.line(tmp_image, (int(tx), 0), (int(tx), self.config.target_size[1]), (*RED, 255.0), 1)
-                #    cv2.line(tmp_image, (0, int(ty)), (self.config.target_size[0], int(ty)), (*RED, 255.0), 1)
+                #    cv2.line(tmp_image, (int(tx), 0), (int(tx), self.config.target_size[1]), (*RED[::-1], 255.0), 1)
+                #    cv2.line(tmp_image, (0, int(ty)), (self.config.target_size[0], int(ty)), (*RED[::-1], 255.0), 1)
                 #    clips.append((tmp_image, 0, 0, 1.0))
 
                 # We do not use the anchor when padding to the right, so we need to manually add
@@ -872,21 +884,21 @@ class Frame:
 
                 # Add debug info etc.
                 xthumb, ythumb = self.debug_x, self.debug_y + 10
-                thumbscale = min(THUMBNAIL_SIZE[0] / display_w, THUMBNAIL_SIZE[1] / display_h)
+                thumbscale = min(self.debug_tn_w / display_w, self.debug_tn_h / display_h)
                 thumb = cv2.resize(src, (int(display_w * thumbscale), int(display_h * thumbscale)), interpolation=cv2.INTER_LANCZOS4)
                 #if transform == 'hflip': thumb = cv2.flip(thumb, 1)
                 cv2_blit(self.debug_image, thumb[...,:3].clip(0, 255).astype(np.uint8), xthumb, ythumb)
-                cv2.rectangle(self.debug_image, (xthumb-1, ythumb-1), (xthumb+thumb.shape[1], ythumb+thumb.shape[0]), YELLOW, 1)
+                cv2.rectangle(self.debug_image, (xthumb-1, ythumb-1), (xthumb+thumb.shape[1], ythumb+thumb.shape[0]), YELLOW[::-1], 1)
 
                 # FIXME: somewhere on the way we lost rect_ratio and/or the stretch parameters
                 clip_x = xthumb + int(rect_x * thumbscale)
                 clip_y = ythumb + int(rect_y * thumbscale)
                 clip_x2 = xthumb + int((rect_x + rect_w) * thumbscale)
                 clip_y2 = ythumb + int((rect_y + rect_h) * thumbscale)
-                cv2.rectangle(self.debug_image, (clip_x - 1, clip_y - 1), (clip_x2, clip_y2), PURPLE, 2)
+                cv2.rectangle(self.debug_image, (clip_x - 1, clip_y - 1), (clip_x2, clip_y2), PURPLE[::-1], 2)
 
-                self.debug_text(f'File: {Path(filename).name}', dx=THUMBNAIL_SIZE[0] + 10)
-                self.debug_text(f'Size: {encoded_w}x{encoded_h}', dx=THUMBNAIL_SIZE[0] + 10)
+                self.debug_text(f'File: {Path(filename).name}', dx=self.debug_tn_w + 10)
+                self.debug_text(f'Size: {encoded_w}x{encoded_h}', dx=self.debug_tn_w + 10)
 
             # Special effect: wavy deformation + zoom + motion blur
             # Still very WIP; but works rather well on 043887
@@ -927,13 +939,13 @@ class Frame:
 
             if self.config.debug:
                 for e in clipinfo:
-                    self.debug_text(e, dx=THUMBNAIL_SIZE[0] + 10, color=WHITE)
+                    self.debug_text(e, dx=self.debug_tn_w + 10, color=WHITE)
                 if e := c.get('todo'):
                     todo.append(e)
                 for e in todo:
-                    self.debug_text(f'Todo: {e}', dx=THUMBNAIL_SIZE[0] + 10, color=RED)
+                    self.debug_text(f'Todo: {e}', dx=self.debug_tn_w + 10, color=RED)
                 for e in fxinfo:
-                    self.debug_text(e, dx=THUMBNAIL_SIZE[0] + 10, color=YELLOW)
+                    self.debug_text(e, dx=self.debug_tn_w + 10, color=YELLOW)
                 self.debug_y = max(self.debug_y, ythumb + thumb.shape[0] + 20)
 
             if 'woodpanel' in transforms:
@@ -972,9 +984,9 @@ class Frame:
                self.debug_text(f'Error: {e}', color=RED)
 
             # Blit final image to debug canvas
-            x, y = MARGIN, MARGIN
-            cv2_blit(self.debug_image, cv2.resize(self.target_image, SCALED_SIZE, interpolation=cv2.INTER_LANCZOS4).clip(0, 255).astype(np.uint8), x, y)
-            cv2.rectangle(self.debug_image, (x-1, y-1), (x+SCALED_SIZE[0], y+SCALED_SIZE[1]), YELLOW, 1)
+            x, y = self.debug_new.x, self.debug_new.y
+            cv2_blit(self.debug_image, cv2.resize(self.target_image, (self.debug_new.w, self.debug_new.h), interpolation=cv2.INTER_LANCZOS4).clip(0, 255).astype(np.uint8), x, y)
+            cv2.rectangle(self.debug_image, (x-1, y-1), (x+self.debug_new.w, y+self.debug_new.h), YELLOW[::-1], 1)
 
 #            x, y = (CANVAS_WIDTH - WIDTH) // 2, (CANVAS_HEIGHT * 3 // 2 - HEIGHT) // 2
 #            x2, y2 = x + WIDTH, y + HEIGHT
@@ -1050,14 +1062,16 @@ class Frame:
 @click.option('--bluray', 'format', flag_value='bluray', help='Alias for --format=bluray')
 @click.option('--dcp2k',  'format', flag_value='dcp2k',  help='Alias for --format=dcp2k')
 @click.option('--dcp4k',  'format', flag_value='dcp4k',  help='Alias for --format=dcp4k')
-def render(force: bool, dry_run: bool, debug: bool, verbose: bool, id: str, movie: str, property: str, format: str):
+@click.option('--ratio', default='2.10', help='Target aspect ratio: 2.10, 4:3, 16:9... (default 2.10)')
+def render(force: bool, dry_run: bool, debug: bool, verbose: bool, id: str, movie: str, property: str, format: str, ratio: str):
 
     """ Render movie frames. """
     config = RenderConfig(force=force,
                           debug=debug,
                           verbose=verbose,
                           dry_run=dry_run,
-                          format=format)
+                          format=format,
+                          ratio=ratio)
 
     r = Renderer(config, max_workers=6)
 
