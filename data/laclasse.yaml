@@ -302,6 +302,10 @@ chapters:
     - { id: "016240", count: 223, clips: [ { movie: the_train_robbers, segment: "014427", offset: 1 } ] }
     - { id: "016463", count: 359, clips: [ { movie: the_cheyenne_social_club, segment: "132061", offset: 1 } ] }
     - { id: "016822", count: 131, clips: [ { movie: the_train_robbers, segment: "015073", offset: 0, transform: "hflip" } ] }
+
+  - id: 045-indien
+    segments:
+
     - { id: "016953", count:  81, clips: [ { movie: harper, segment: "079707", offset: 0 } ] }
     - { id: "017034", count: 234, clips: [ { movie: battle_of_the_bulge, segment: "034719", offset: 0, transform: "hflip" } ] }
     - { id: "017268", count:  65, clips: [ { movie: harper, segment: "079707", offset: 4 } ] }
@@ -457,6 +461,10 @@ chapters:
         comment: Ping-pong at frame 101 }
     - { id: "028351", count:  51, clips: [ { movie: the_cheyenne_social_club, segment: "078925", offset: 0, transform: "hflip" } ] }
     - { id: "028402", count:  81, clips: [ { movie: chisum, segment: "075469", offset: 0 } ] }
+
+  - id: 055-standoff
+    segments:
+
     # Target segment was found at 1:14:07
     - { id: "028483", count:  72, clips: [ { movie: the_good_guys_and_the_bad_guys, segment: "106593", offset: 2 } ] }
     - { id: "028555", count:  95, clips: [ { movie: the_cheyenne_social_club, segment: "119693", offset: 5 } ] }
@@ -613,6 +621,10 @@ chapters:
     - { id: "041525", count: 126, clips: [ { movie: four_for_texas, segment: "064346", offset: 42, playback: reverse } ] }
     - { id: "041651", count: 243, clips: [ { movie: the_cheyenne_social_club, segment: "102295", offset: 0 } ] }
     - { id: "041894", count: 177, clips: [ { movie: oceans_eleven, segment: "078703", offset: 1 } ] }
+
+  - id: 065-letter
+    segments:
+
     - { id: "042071", count: 240, clips: [ { movie: all_the_presidents_men, segment: "128373", offset: 5 } ] }
     - { id: "042311", count: 189, clips: [ { movie: oceans_eleven, segment: "079840", offset: 1 } ] }
     - { id: "042500", count: 302, clips: [ { movie: all_the_presidents_men, segment: "128695", offset: 0, fade-out: [104, 129], wave-out: 87 },
@@ -1042,7 +1054,7 @@ chapters:
     - { id: "074636", count:  59, clips: [ { movie: all_the_presidents_men, segment: "124486", offset: 0, gravity: u50 } ] }
     - { id: "074695", count: 325, clips: [ { movie: all_the_presidents_men, segment: "125850", offset: 0 } ] }
 
-  - id: 120-joel
+  - id: 120-yves
     segments:
 
     - { id: "075020", count:  73, clips: [ { movie: rampage, segment: "027691", offset: 0, gravity: u50 } ] }
@@ -1079,6 +1091,10 @@ chapters:
     - { id: "078589", count:  91, clips: [ { movie: harper, segment: "056896", offset: 0 } ] }
     - { id: "078680", count:  31, clips: [ { movie: harper, segment: "056987", offset: 0 } ] }
     - { id: "078711", count:  38, clips: [ { movie: harper, segment: "057018", offset: 0 } ] }
+
+  - id: 125-hammond
+    segments:
+
     - { id: "078749", count: 349, clips: [ { movie: when_time_ran_out, segment: "007827", offset: 168 } ] }
     - { id: "079098", count: 381, clips: [ { movie: when_time_ran_out, segment: "007827", offset: 1142 } ] }
     - { id: "079479", count: 167, clips: [ { movie: all_the_presidents_men, segment: "069042", offset: 1194 } ] }
@@ -1171,7 +1187,7 @@ chapters:
     - { id: "084583", count:  99, clips: [ { movie: riding_shotgun, segment: "022749", offset: 3, gravity: u50 } ],
         todo: 'Apply stencil on frames 6-11 to extend explosion area' }
 
-  - id: 130-yves
+  - id: 130-christelle
     segments:
 
     - { id: "084682", count: 118, clips: [ { movie: all_the_presidents_men, segment: "106119", offset: 71 } ] }
@@ -1264,6 +1280,10 @@ chapters:
     - { id: "095174", count: 118, clips: [ { movie: mcq, segment: "041502", offset: 1 } ] }
     - { id: "095292", count:  87, clips: [ { movie: all_the_presidents_men, segment: "083060", offset: 0 } ] }
     - { id: "095379", count: 180, clips: [ { movie: mcq, segment: "041666", offset: 1 } ] }
+
+  - id: 145-huggy
+    segments:
+
     - { id: "095559", count:  58, clips: [ { movie: mcq, segment: "083786", offset: 1 } ] }
     - { id: "095617", count:  55, clips: [ { movie: mcq, segment: "083482", offset: 0, playback: reverse } ] }
     - { id: "095672", count:  36, clips: [ { movie: mcq, segment: "083582", offset: 0, playback: reverse } ] }
