@@ -39,6 +39,18 @@ from pathlib import Path
 logger = logging.getLogger(__name__)
 click_log.basic_config(logger)
 
+Point = namedtuple('Point', 'x, y')
+Rect = namedtuple('Rect', 'w, h')
+Area = namedtuple('Area', 'x, y, w, h')
+
+CONTAINERS = {
+    '2kflat':  Rect(1998, 1080),
+    '2kscope': Rect(2048, 858),
+    '4kflat':  Rect(3996, 2160),
+    '4kscope': Rect(4096, 1716),
+    'bluray':  Rect(1920, 1080),
+}
+
 # To generate a movie after this script has run:
 '''
 ffmpeg -safe 0 -f concat -i list.txt \
@@ -78,7 +90,8 @@ DATA_ROOT = Path.home() / 'laclasse/data'
 DUMP_ROOT = Path.home() / 'laclasse/dump-dvd'
 RENDER_ROOT = Path('D:/render')
 
-SEARCH_ROOT = (
+SEARCH_ROOTS = (
+    'D:/clips/png48-linear',
     'D:/clips/jpeg-best',
     'D:/clips/png-good',
     'D:/clips/jpeg-good',
@@ -94,19 +107,6 @@ PURPLE = (255, 0, 255)
 GREEN = (127, 255, 127)
 YELLOW = (255, 255, 127)
 
-INTRO_COLOR = (251, 238, 98)
-INTRO_SHADOW = (34, 28, 6)
-
-Point = namedtuple('Point', 'x, y')
-Area = namedtuple('Area', 'x, y, w, h')
-
-SRGB_TO_XYZ = np.array(
-    [[0.4124564, 0.3575761, 0.1804375],
-     [0.2126729, 0.7151522, 0.0721750],
-     [0.0193339, 0.1191920, 0.9503041]],
-    dtype=np.float32
-)
-
 def cv2_dither_matrix(width, height):
     bayer = np.array([[ 0, 32,  8, 40,  2, 34, 10, 42],
                       [48, 16, 56, 24, 50, 18, 58, 26],
@@ -118,6 +118,24 @@ def cv2_dither_matrix(width, height):
                       [63, 31, 55, 23, 61, 29, 53, 21]]).astype(np.float32) / 64.0
     return np.tile(bayer, (int(ceil(height / bayer.shape[0])),
                            int(ceil(width / bayer.shape[1]))))[:height,:width]
+
+
+def cv2_color(r, g, b):
+    return (b / 255.0, g / 255.0, r / 255.0)
+
+
+def cv2_to_srgb8(img):
+    img = np.clip(img, 0.0, 1.0)
+    srgb = np.where(img <= 0.0031308,
+                    img * 12.92,
+                    1.055 * np.power(img, 1.0 / 2.4) - 0.055)
+    return np.round(srgb * 255.0).astype(np.uint8)
+
+
+_from_srgb8_lut = np.array([x / 12.92 if x <= 0.04045 else pow((x + 0.055) / 1.055, 2.4) for x in (n / 255.0 for n in range(256))]).astype(np.float32)
+
+def cv2_from_srgb8(img):
+    return _from_srgb8_lut[img]
 
 
 def cv2_blit(bg, fg, x, y, opacity=1.0):
@@ -136,7 +154,7 @@ def cv2_blit(bg, fg, x, y, opacity=1.0):
     src = fg[sy1:sy2, sx1:sx2]
 
     if src.shape[2] == 4:
-        dst += src[...,3:4] / 255.0 * (src[:,:,:3] - dst)
+        dst += src[...,3:4] * (src[:,:,:3] - dst)
         #dst[...] = src[...,3:4]
     else:
         dst += src if opacity == 1.0 else (src * opacity)
@@ -145,21 +163,21 @@ def cv2_blit(bg, fg, x, y, opacity=1.0):
 def cv2_lift_gain_gamma(im, lift, gain, gamma):
     ret = im.copy()
     if lift is not None:
-        ret[...,:3] += np.array(lift[::-1]) * (255.0 - ret[...,:3])
+        ret[...,:3] += np.array(lift[::-1]) * (1.0 - ret[...,:3])
 
     if gain is not None:
         ret[...,:3] *= np.array(gain[::-1])
 
     if gamma is not None:
-        tmp = np.clip(ret[...,:3], 0.0, None) / 255.0
-        ret[...,:3] = 255.0 * np.power(tmp, 1.0 / np.maximum(np.array(gamma[::-1]), 1e-5))
+        tmp = np.clip(ret[...,:3], 0.0, None)
+        ret[...,:3] = np.power(tmp, 1.0 / np.maximum(np.array(gamma[::-1]), 1e-5))
 
-    return np.clip(ret, 0.0, 255.0)
+    return np.clip(ret, 0.0, 1.0)
 
 
 def cv2_tint_midtones(im, colorshift):
     # Compute luma in the 0..1 range
-    gray = np.array([0.0722, 0.7152, 0.2126]) / 255.0
+    gray = np.array([0.0722, 0.7152, 0.2126])
     luma = im[...,:3] @ gray
 
     # Only work in the midtones
@@ -167,12 +185,12 @@ def cv2_tint_midtones(im, colorshift):
 
     ret = im.copy()
     ret[...,:3] += mask[...,np.newaxis] * colorshift[::-1]
-    return np.clip(ret[...,:3], 0.0, 255.0)
+    return np.clip(ret[...,:3], 0.0, 1.0)
 
 
 def cv2_tint_dark(im, color):
     # Compute darkness weight
-    gray = np.array([0.0722, 0.7152, 0.2126]) / 255.0
+    gray = np.array([0.0722, 0.7152, 0.2126])
     luma = im[...,:3] @ gray
 
     w = (1.0 - luma) ** 2.0
@@ -200,7 +218,7 @@ def cv2_emboss(im, shift, strength):
     #ret[...,:3] = bevel[...,np.newaxis]
     #return ret
     #ret[...,:3] = 127.0
-    ret[...,:3] = np.clip(ret[...,:3] + bevel[...,np.newaxis], 0, 255)
+    ret[...,:3] = np.clip(ret[...,:3] + bevel[...,np.newaxis], 0, 1)
     return ret
 
 
@@ -232,13 +250,13 @@ def render_text(text: str, font: str, size: float, border: int=0):
     im = im.resize((im.width // SCALE, im.height // SCALE), Image.LANCZOS)
 
     # Use rendered text image as an alpha layer for a white image
-    return (np.dstack((np.full((im.height, im.width, 3), 255.0),
-                       np.array(im).clip(0.0, 255.0)[...,np.newaxis])),
+    return (np.dstack((np.full((im.height, im.width, 3), 1.0),
+                       (np.array(im) / 255.0).clip(0.0, 1.0)[...,np.newaxis])),
             (anchor_x // SCALE - border, anchor_y // SCALE - border))
 
 
 class RenderConfig:
-    def __init__(self, force, debug, verbose, dry_run, format, ratio):
+    def __init__(self, force, debug, verbose, dry_run, container, ratio):
         self.force = force
         self.debug = debug
         self.verbose = verbose
@@ -251,17 +269,11 @@ class RenderConfig:
         else:
             self.target_ratio = float(ratio)
 
-        # Get media container size from the requested format.
-        match format:
-            case 'dcp4k': # Actually Scope 4K
-                self.media_size = (4096, 1716)
-            case 'dcp2k': # Actually Scope 2K
-                self.media_size = (2048, 858)
-            case 'bluray':
-                self.media_size = (1920, 1080)
-            case _:
-                raise Exception(f'bad format {format}')
-        self.format = format
+        # Get media size from the requested container name.
+        if container not in CONTAINERS:
+            raise Exception(f'Unknown container {container}')
+        self.media_size = CONTAINERS[container]
+        self.container = container
 
         # Compute target image size from the requested container and aspect ratio. Resulting
         # image may be either letterboxed or pillarboxed.
@@ -271,8 +283,8 @@ class RenderConfig:
                            (adjusted_w, self.media_size[1]) if adjusted_w <= self.media_size[0] else \
                            self.media_size
 
-        self.render_root = RENDER_ROOT / format
-        self.debug_root = RENDER_ROOT / f'{format}-debug'
+        self.render_root = RENDER_ROOT / container
+        self.debug_root = RENDER_ROOT / f'{container}-debug'
 
 
 class Renderer:
@@ -336,7 +348,7 @@ class Segment:
         self.count = desc.get('count', 0)
         self.clips = desc.get('clips', [])
 
-        if config.format.startswith('dcp'):
+        if config.container.endswith('scope'):
             self.output_dir = config.render_root / self.chapter_id
         else:
             self.output_dir = config.render_root / self.chapter_id / self.id
@@ -405,7 +417,7 @@ class Frame:
         self.n = n
         self.config = config
         self.segment = segment
-        if config.format.startswith('dcp'):
+        if config.container.endswith('scope'):
             self.output_file = segment.output_dir / f'img{segment.start+n:06d}.j2c'
         else:
             self.output_file = segment.output_dir / f'img{segment.start+n:06d}.jpeg'
@@ -413,28 +425,39 @@ class Frame:
         # These settings should only be used when debugging
         self.debug_file = segment.debug_dir / f'img{segment.start+n:06d}.jpeg'
 
-        self.debug_margin = 20
-        self.debug_info_w = 600
+        # The debug canvas; make sure dimensions are multiples of 4
+        canvas = Rect(1920, 1080)
+        orig = Rect(750, 358)
+        info_w = 600
+        margin = 20
 
+        self.debug_margin = margin
+
+        # Remaining area for the movie media container
+        main_area = Rect(canvas.w - info_w - margin * 3, canvas.h - orig.h - margin * 3)
+        s = min(main_area.w / config.media_size[0], main_area.h / config.media_size[1])
+        dy = int((canvas.h - s * config.media_size[1] - orig.h) / 3)
+
+        self.debug_media = Area(margin + int(round((main_area.w - s * config.media_size[0]) / 2)),
+                                dy,
+                                int(round(s * config.media_size[0])),
+                                int(round(s * config.media_size[1])))
         # Area for the new movie in the debug image
-        self.debug_new = Area(self.debug_margin, self.debug_margin,
-                              1280, int(round(1280 / config.target_ratio)))
+        self.debug_movie = Area(self.debug_media.x + int(round(s / 2 * (config.media_size[0] - config.target_size[0]))),
+                                self.debug_media.y + int(round(s / 2 * (config.media_size[1] - config.target_size[1]))),
+                                int(round(s * config.target_size[0])),
+                                int(round(s * config.target_size[1])))
         # Area for the original movie (letterbox removed)
-        self.debug_orig = Area(self.debug_margin + (self.debug_new.w - 750) // 2,
-                               self.debug_margin + self.debug_new.h + self.debug_margin,
-                               750, 358)
+        self.debug_orig = Area(margin + (main_area.w - orig.w) // 2,
+                               dy + self.debug_media.h + dy,
+                               orig.w, orig.h)
         # Thumbnails on the right
         self.debug_tn_w = 320
         self.debug_tn_h = 240
         self.debug_newline = int(self.debug_tn_h / 8)
-
-        self.debug_x = self.debug_margin + self.debug_new.w + self.debug_margin
-        self.debug_y = self.debug_margin
-        # The debug canvas; make sure dimensions are multiples of 4
-        self.debug_size = (
-            (self.debug_margin + self.debug_new.w + self.debug_margin + self.debug_info_w + self.debug_margin) // 4 * 4,
-            (self.debug_margin + self.debug_new.h + self.debug_margin + self.debug_orig.h + self.debug_margin) // 4 * 4
-        )
+        self.debug_x = margin + main_area.w + margin
+        self.debug_y = margin
+        self.debug_size = canvas
         # Font sizes
         self.debug_font = cv2.FONT_HERSHEY_SIMPLEX
         self.debug_large = self.debug_tn_h / 240
@@ -455,7 +478,7 @@ class Frame:
     def render(self):
 
         if self.config.debug:
-            self.debug_image = np.zeros((self.debug_size[1], self.debug_size[0], 3), np.uint8)
+            self.debug_image = np.zeros((self.debug_size.h, self.debug_size.w, 3), np.uint8)
 
             # Blit original dumped image
             w, h = self.debug_orig.w, self.debug_orig.h
@@ -476,6 +499,9 @@ class Frame:
             self.debug_text(f'S.{self.segment.start:06d} ({self.segment.count})', size=self.debug_large, color=WHITE, newline=False)
             self.debug_text(f'F.{self.segment.start+self.n:06d} (+{self.n})', dx=300, size=self.debug_large, color=GREEN)
 
+            if self.config.target_size != self.config.media_size:
+                w, h = self.config.media_size
+                self.debug_text(f'Media: {w}x{h} ({w/h:.2f}:1) {self.config.container}')
             w, h = self.config.target_size
             self.debug_text(f'Target: {w}x{h} ({w/h:.2f}:1)')
             if scenes := self.segment.desc.get('scenes'):
@@ -508,7 +534,8 @@ class Frame:
                 root.set('width', str(1920))
                 root.set('height', str(800))
                 png = svg2png(bytestring=ET.tostring(root, encoding='utf-8'), scale=self.config.target_size[1] / 800)
-                src = cv2.imdecode(np.frombuffer(png, np.uint8), cv2.IMREAD_UNCHANGED)
+                #src = cv2.imdecode(np.frombuffer(png, np.uint8), cv2.IMREAD_UNCHANGED).astype(np.float32) / 255.0
+                src = cv2_from_srgb8(cv2.imdecode(np.frombuffer(png, np.uint8), cv2.IMREAD_UNCHANGED))
                 clips.append((src, int((self.config.target_size[0] - src.shape[1]) / 2), 0, opacity))
                 continue
 
@@ -549,11 +576,14 @@ class Frame:
                 # list, otherwise opacity will accumulate and will be wrong
                 data[:,:,3] *= opacity
 
+                text_color = cv2_color(181, 158, 28)
+                shadow_color = cv2_color(4, 2, 1)
+
                 # Add a little bit of blur and print a shadow
                 data = cv2.blur(data, (3, 3))
                 shadow = data.copy()
-                shadow[...,:3] = INTRO_SHADOW[::-1]
-                shadow[...,:3] += np.random.normal(0, 6, data[...,:3].shape).astype(float)
+                shadow[...,:3] = shadow_color
+                shadow[...,:3] += np.random.normal(0, 0.005, data[...,:3].shape).astype(float)
                 step = 0.4 * self.config.target_size[1] / 100
                 for k in range(1, 5):
                     clips.append((shadow, int(x + step * k), int(y + step * k), 1.0))
@@ -563,17 +593,17 @@ class Frame:
                 # XXX: just a little test, like embossing
                 #emboss = data.copy()
                 #emboss[...,3] = cv2.blur(emboss[...,3], (3, 3))
-                #emboss[...,:3] = np.array(INTRO_COLOR[::-1]) * 0.25
+                #emboss[...,:3] = np.array(text_color) * 0.25
                 #clips.append((emboss.copy(), int(x + step / 2), int(y + step / 2), 1.0))
-                #emboss[...,:3] = 255.0 - (255.0 - np.array(INTRO_COLOR[::-1])) * 0.25
+                #emboss[...,:3] = 255.0 - (255.0 - np.array(text_color)) * 0.25
                 #clips.append((emboss.copy(), int(x - step / 2), int(y - step / 2), 1.0))
 
-                data[...,:3] = INTRO_COLOR[::-1]
+                data[...,:3] = text_color
                 data = cv2_emboss(data, shift=step * 0.01, strength=0.2)
 
-                data[...,:3] += np.random.normal(0, 10, data[...,:3].shape).astype(float)
+                data[...,:3] += np.random.normal(0, 0.039, data[...,:3].shape).astype(float)
                 data[...,:3] = cv2.blur(data[...,:3], (3, 3))
-                data[...,:3] += np.random.normal(0, 6, data[...,:3].shape).astype(float)
+                data[...,:3] += np.random.normal(0, 0.025, data[...,:3].shape).astype(float)
                 #data = cv2.blur(data, (3, 3))
 
                 clips.append((data, x, y, 1.0))
@@ -622,23 +652,15 @@ class Frame:
             clipinfo.append(f'S.{clip_segment} F.{src_offset}') # use computed values from clip if available
 
             # Find and load image
-            filename = None
-            src = None
-            srcglob = f'{clip_movie}/{clip_segment}/*{int(clip_segment, 10)+src_offset:06d}.*'
-            for rootdir in SEARCH_ROOT:
-                m = glob.glob(f'{rootdir}/{srcglob}')
-                if m and Path(m[0]).is_file():
-                    filename = m[0]
-                    src = cv2.imread(filename).astype(float)
-                    break
+            src, filename = self.load_image(clip_movie, clip_segment, src_offset)
 
             if src is None:
-                errors.append(f'cannot find image for {srcglob} in {', '.join(SEARCH_ROOT)}')
+                errors.append(f'cannot find image {src_offset:+d} for {clip_movie}/{clip_segment} in {', '.join(SEARCH_ROOTS)}')
                 continue
 
             if 'woodpanel' in transforms:
-                stencil = cv2.imread(DATA_ROOT / 'woodstencil.png', cv2.IMREAD_UNCHANGED).astype(float)
-                src = np.dstack((src, 255.0 - stencil[...,3:]))
+                stencil = cv2.imread(DATA_ROOT / 'woodstencil.png', cv2.IMREAD_UNCHANGED).astype(float) / 255.0
+                src = np.dstack((src, 1 - stencil[...,3:]))
 
             # Apply source letterbox cropping if the value is known to us
             if crop := clip_presets.get(f'letterbox-{src.shape[0]}'):
@@ -811,7 +833,7 @@ class Frame:
 
             # Effet spéciau minable 2
             if 'cheesy-2' in transforms:
-                tint = (48.0, 0.0, 0.0)
+                tint = (0.19, 0.0, 0.0)
                 #lift = None #(0.1, 0.0, 0.0)
                 #gain = None #(1.0, 1.0, 1.0)
                 #gamma = (1.0, 0.9, 0.9)
@@ -834,7 +856,7 @@ class Frame:
 
             # Effet spéciau minable 3
             if 'cheesy-3' in transforms:
-                tint = (64.0, 64.0, 0.0)
+                tint = (0.25, 0.25, 0.0)
                 bar_left, bar_right = 0.400, 0.415
                 # Transition happens between 52 and 77
                 if self.n < 77:
@@ -887,7 +909,7 @@ class Frame:
                 thumbscale = min(self.debug_tn_w / display_w, self.debug_tn_h / display_h)
                 thumb = cv2.resize(src, (int(display_w * thumbscale), int(display_h * thumbscale)), interpolation=cv2.INTER_LANCZOS4)
                 #if transform == 'hflip': thumb = cv2.flip(thumb, 1)
-                cv2_blit(self.debug_image, thumb[...,:3].clip(0, 255).astype(np.uint8), xthumb, ythumb)
+                cv2_blit(self.debug_image, cv2_to_srgb8(thumb[...,:3]), xthumb, ythumb)
                 cv2.rectangle(self.debug_image, (xthumb-1, ythumb-1), (xthumb+thumb.shape[1], ythumb+thumb.shape[0]), YELLOW[::-1], 1)
 
                 # FIXME: somewhere on the way we lost rect_ratio and/or the stretch parameters
@@ -984,9 +1006,13 @@ class Frame:
                self.debug_text(f'Error: {e}', color=RED)
 
             # Blit final image to debug canvas
-            x, y = self.debug_new.x, self.debug_new.y
-            cv2_blit(self.debug_image, cv2.resize(self.target_image, (self.debug_new.w, self.debug_new.h), interpolation=cv2.INTER_LANCZOS4).clip(0, 255).astype(np.uint8), x, y)
-            cv2.rectangle(self.debug_image, (x-1, y-1), (x+self.debug_new.w, y+self.debug_new.h), YELLOW[::-1], 1)
+            if self.config.target_size != self.config.media_size:
+                x, y = self.debug_media.x, self.debug_media.y
+                cv2.rectangle(self.debug_image, (x-1, y-1), (x+self.debug_media.w, y+self.debug_media.h), YELLOW[::-1], 1)
+
+            x, y = self.debug_movie.x, self.debug_movie.y
+            cv2_blit(self.debug_image, cv2_to_srgb8(cv2.resize(self.target_image, (self.debug_movie.w, self.debug_movie.h), interpolation=cv2.INTER_LANCZOS4)), x, y)
+            cv2.rectangle(self.debug_image, (x-1, y-1), (x+self.debug_movie.w, y+self.debug_movie.h), PURPLE[::-1], 2)
 
 #            x, y = (CANVAS_WIDTH - WIDTH) // 2, (CANVAS_HEIGHT * 3 // 2 - HEIGHT) // 2
 #            x2, y2 = x + WIDTH, y + HEIGHT
@@ -1007,14 +1033,28 @@ class Frame:
         cv2_blit(media_image, self.target_image, (self.config.media_size[0] - self.config.target_size[0]) // 2, (self.config.media_size[1] - self.config.target_size[1]) // 2)
 
         if self.output_file.name.endswith('.j2c'):
-            # Convert to normalised RGB 0..1
-            rgb = np.clip(media_image[...,2::-1] / 255.0, 0.0, 255.0)
-            # Inverse sRGB transfer function (maybe we should have done that before)
-            linear = np.where(rgb <= 0.04045,
-                              rgb / 12.92,
-                              ((rgb + 0.055) / 1.055) ** 2.4)
-            # Linear RGB to CIE XYZ
-            xyz = linear @ SRGB_TO_XYZ.T
+
+            ## Convert to normalised RGB 0..1
+            #rgb = np.clip(media_image[...,2::-1] / 255.0, 0.0, 255.0)
+            ## Inverse sRGB transfer function (maybe we should have done that before)
+            #linear = np.where(rgb <= 0.04045,
+            #                  rgb / 12.92,
+            #                  ((rgb + 0.055) / 1.055) ** 2.4)
+            #SRGB_TO_XYZ = np.array(
+            #    [[0.4124564, 0.3575761, 0.1804375],
+            #     [0.2126729, 0.7151522, 0.0721750],
+            #     [0.0193339, 0.1191920, 0.9503041]],
+            #    dtype=np.float32
+            #)
+            ## Linear RGB to CIE XYZ
+            # xyz = linear @ SRGB_TO_XYZ.T
+
+            # Convert BT.709 to CIE XYZ (D65)
+            BT709_XYZ = np.array([[0.41239080, 0.35758434, 0.18048079],
+                                  [0.21263901, 0.71516868, 0.07219232],
+                                  [0.01933082, 0.11919478, 0.95053215]], dtype=media_image.dtype)
+            xyz = media_image[...,::-1] @ BT709_XYZ.T
+
             # Scale to DCI white peak (48 cd/m^2 nominal vs 52.37 cd/m^2 max container)
             xyz = np.clip(xyz * (48.0 / 52.37), 0.0, 1.0)
             # Apply DCI 2.6 gamma
@@ -1039,10 +1079,13 @@ class Frame:
                 glymur.Jp2k(self.output_file, data=xyz12b, cinema2k=24)
             else:
                 raise ValueError(f'Can only save 2K or 4K scope images, not {xyz12b.shape}')
-        else:
+
+        elif self.output_file.name.endswith('.jpeg'):
             # FIXME: blue-noise dithering on separate colour layers would be better
-            dither = cv2_dither_matrix(self.config.media_size[0], self.config.media_size[1])
-            cv2.imwrite(self.output_file, (media_image + dither[...,np.newaxis]).clip(0, 255).astype(np.uint8))
+            #dither = cv2_dither_matrix(self.config.media_size[0], self.config.media_size[1])
+            #cv2.imwrite(self.output_file, (media_image * 255 + dither[...,np.newaxis]).clip(0, 255).astype(np.uint8))
+
+            cv2.imwrite(self.output_file, cv2_to_srgb8(media_image), [cv2.IMWRITE_JPEG_QUALITY, 95])
 
         if self.config.debug:
             cv2.imwrite(self.debug_file, self.debug_image)
@@ -1050,27 +1093,56 @@ class Frame:
                 cv2.imwrite(self.config.debug_root / 'debug' / f'{self.segment.start:06d}.jpeg', self.debug_image)
 
 
+    def load_image(self, movie_name, segment_name, offset):
+
+        srcglob = f'{movie_name}/{segment_name}/*{int(segment_name, 10)+offset:06d}.*'
+        for rootdir in SEARCH_ROOTS:
+            m = glob.glob(f'{rootdir}/{srcglob}')
+            if m and Path(m[0]).is_file():
+                file = m[0]
+                break
+        else:
+            return None, None
+
+        # Load image and normalise its pixels
+        img = cv2.imread(m[0], cv2.IMREAD_UNCHANGED)
+        normalised = img.astype(np.float32) / np.iinfo(img.dtype).max
+
+        # If the image uses 16 bits, we know it's already in a nice linear BT.709 scale
+        if img.dtype == np.uint16:
+            return normalised, m[0]
+
+        # If 'best***.jpeg', it's probably a JPEG we stored in full 0-255 scale with BT.709 gamma
+        if 'jpeg-best' in m[0]:
+            return np.where(normalised < 0.081,
+                            normalised / 4.5,
+                            np.power((normalised + 0.0999) / 1.0999, 1.0 / 0.45)), m[0]
+
+        # Otherwise, well, we don't really know... do some gamma correct, too
+        return np.power(normalised, 2.4), m[0]
+
+
 @click.command()
-@click.option('-f', '--force',    is_flag=True, default=False)
-@click.option('-n', '--dry-run',  is_flag=True, default=False)
-@click.option('-d', '--debug',    is_flag=True, default=False, help='Generate images for debugging.')
-@click.option('-v', '--verbose',  is_flag=True, default=False, help='Verbose output.')
-@click.option(      '--id',       default='', help='Only render frames from this segment (comma-separated).')
-@click.option('-m', '--movie',    default='', help='Only render frames from this movie (comma-separated, partial match OK).')
-@click.option('-p', '--property', default='', help='Only render frames with this clip property (comma-separated).')
-@click.option('--format', type=click.Choice(['bluray', 'dcp2k', 'dcp4k']), default='bluray', help='Set the final image format.')
-@click.option('--bluray', 'format', flag_value='bluray', help='Alias for --format=bluray')
-@click.option('--dcp2k',  'format', flag_value='dcp2k',  help='Alias for --format=dcp2k')
-@click.option('--dcp4k',  'format', flag_value='dcp4k',  help='Alias for --format=dcp4k')
-@click.option('--ratio', default='2.10', help='Target aspect ratio: 2.10, 4:3, 16:9... (default 2.10)')
-def render(force: bool, dry_run: bool, debug: bool, verbose: bool, id: str, movie: str, property: str, format: str, ratio: str):
+@click.option('-f', '--force',     is_flag=True, default=False)
+@click.option('-n', '--dry-run',   is_flag=True, default=False)
+@click.option('-d', '--debug',     is_flag=True, default=False, help='Generate images for debugging.')
+@click.option('-v', '--verbose',   is_flag=True, default=False, help='Verbose output.')
+@click.option(      '--id',        default='', help='Only render frames from this segment (comma-separated).')
+@click.option('-m', '--movie',     default='', help='Only render frames from this movie (comma-separated, partial match OK).')
+@click.option('-p', '--property',  default='', help='Only render frames with this clip property (comma-separated).')
+@click.option('-c', '--container', type=click.Choice(list(CONTAINERS.keys())), default='bluray', help='Set the container image size.')
+@click.option('--bluray',  'container', flag_value='bluray',  help='Alias for --container=bluray')
+@click.option('--2kscope', 'container', flag_value='2kscope', help='Alias for --container=2kscope')
+@click.option('--4kscope', 'container', flag_value='4kscope', help='Alias for --container=4kscope')
+@click.option('--ratio', default='2.10', help='Image aspect ratio: 2.10, 4:3, 16:9... (default 2.10)')
+def render(force: bool, dry_run: bool, debug: bool, verbose: bool, id: str, movie: str, property: str, container: str, ratio: str):
 
     """ Render movie frames. """
     config = RenderConfig(force=force,
                           debug=debug,
                           verbose=verbose,
                           dry_run=dry_run,
-                          format=format,
+                          container=container,
                           ratio=ratio)
 
     r = Renderer(config, max_workers=6)

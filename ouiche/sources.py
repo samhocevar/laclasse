@@ -82,6 +82,30 @@ class Source:
         color_space = sinfo.get('color_space', 'unknown')
         color_range = sinfo.get('color_range', 'unknown')
         color_transfer = sinfo.get('color_transfer', 'unknown')
+        color_primaries = sinfo.get('color_primaries', 'unknown')
+
+        lut_min = { 'bt2020nc':  '2020_ncl',
+                    'bt709':     '709',
+                    'smpte170m': 'smpte170m',
+                    'bt470bg':   '470bg' }
+        lut_tin = { 'smpte2084':    'smpte2084',
+                    'arib-std-b67': 'arib-std-b67',
+                    'bt709':        '709',
+                    'smpte170m':    '601',
+                    'bt470bg':      '601' }
+        lut_pin = { 'bt2020':    '2020',
+                    'bt709':     '709',
+                    'smpte170m': 'smpte170m',
+                    'bt470bg':   '470bg' }
+        lut_rin = { 'tv', 'limited',
+                    'pc', 'full' }
+
+        if lines <= 480:
+            def_min, def_pin = 'smpte170m', 'smpte170m' # NTSC DVD
+        elif lines <= 576:
+            def_min, def_pin = '470bg', '470bg' # PAL DVD
+        else:
+            def_min, def_pin = '709', '709' # Blu-ray
 
         if color_transfer in ('arib-std-b67', 'smpte2084'):
             in_transfer = color_transfer
@@ -97,11 +121,28 @@ class Source:
                 color_space = 'bt2020nc'
             elif lines >= 720:
                 color_space = 'bt709'
+            elif lines >= 576:
+                color_space = 'bt470bg'
             else:
-                color_space = 'bt601'
+                color_space = 'smpte170m'
 
         if color_range not in ('pc', 'tv'):
             color_range = 'tv'
+
+        # Our new way to do zscale. We defaulkt to iec61966-2-1 when no transfer
+        # function is provided, because we assume the content was authored with a
+        # display in mind (yes, including Blu-rays).
+        # rin = rangein
+        # pin = primariesin
+        # tin = transferin
+        zmin = lut_min.get(color_space, def_min)
+        ztin = lut_tin.get(color_transfer, 'iec61966-2-1')
+        zpin = lut_pin.get(color_primaries, def_pin)
+        zrin = lut_min.get(color_range, 'limited')
+        # Convert everything to linear Rec. 709, full range
+        ztout = 'linear'
+        zpout = '709'
+        zrout = 'full'
 
         # Ensure correct numbering of output files
         output_options += f' -start_number {start}'
@@ -120,6 +161,9 @@ class Source:
             if is_hdr:
                 # npl=100 is standard for SDR; the other settings are for straightforward
                 # tonemapping to bt709, then gamma correction.
+                #
+                # This will create a JPEG with full 0-255 range (r=pc), bt709 gamma (t=bt709),
+                # no chroma downsampling (format=yuv444p).
                 filters.append(f'zscale=tin={in_transfer}:pin=bt2020:min=bt2020nc:rin=tv:t=linear:npl=100,'
                                 'format=gbrpf32le,'
                                 'zscale=p=bt709,'
@@ -131,13 +175,22 @@ class Source:
                                f'in_range={color_range}:out_range=pc,format=yuv444p')
 
         if output.endswith('.exr'):
+            # Deprecated and probably broken
             output_options += ' -compression zip16'
             if is_hdr:
                 filters.append(f'zscale=tin={in_transfer}:pin=bt2020:min=bt2020nc:rin=tv:t=linear:npl=100,'
                                 'format=gbrpf32le')
             else:
-                filters.append(f'zscale=rin=limited:min={color_space}:pin={color_space}:tin={color_space}:t=linear:p=bt709:r=full,'
-                                'format=gbrpf32le')
+                filters.append(f'zscale=rin=limited:min={color_space}:pin={color_space}:tin={color_space}:'
+                               f't=linear:p=bt709:r=full,'
+                               f'format=gbrpf32le')
+
+        if output.endswith('.png'):
+            f = f'zscale=rin={zrin}:min={zmin}:pin={zpin}:tin={ztin}:m=gbr:t={ztout}:p={zpout}:r={zrout}'
+            if is_hdr:
+                f += ',format=gbrpf32le,tonemap=mobius:desat=0,zscale=r=full'
+            f += ',format=gbrp16le,format=rgb48le'
+            filters.append(f)
 
         if len(filters):
             output_options += ' -vf ' + ','.join(filters)
