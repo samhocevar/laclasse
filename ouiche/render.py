@@ -529,12 +529,14 @@ class Frame:
                 frames = c.get('scrolling', self.segment.count)
                 tree = ET.parse(DATA_ROOT / svg)
                 root = tree.getroot()
-                h = int(root.get('height'))
-                dy = (h - 800) * min(1.0, self.n / (frames - 1)) if frames > 1 else 0
-                root.set('viewBox', f'{0} {dy} {1920} {800}')
-                root.set('width', str(1920))
-                root.set('height', str(800))
-                png = svg2png(bytestring=ET.tostring(root, encoding='utf-8'), scale=self.config.target_size[1] / 800)
+                w, h = float(root.get('width')), float(root.get('height'))
+                scale = self.config.target_size[0] / w
+                # dy starts at -target_size.h/scale (completely hidden), ends at height - target_size.h/scale
+                dy = -self.config.target_size[1] / scale + h * min(1.0, self.n / (frames - 1)) if frames > 1 else 0
+                root.set('viewBox', f'{0} {dy} {w} {w / self.config.target_ratio}')
+                root.set('width', str(w))
+                root.set('height', str(w / self.config.target_ratio))
+                png = svg2png(bytestring=ET.tostring(root, encoding='utf-8'), scale=scale)
                 #src = cv2.imdecode(np.frombuffer(png, np.uint8), cv2.IMREAD_UNCHANGED).astype(np.float32) / 255.0
                 src = cv2_from_srgb8(cv2.imdecode(np.frombuffer(png, np.uint8), cv2.IMREAD_UNCHANGED))
                 clips.append((src, int((self.config.target_size[0] - src.shape[1]) / 2), 0, opacity))
@@ -1129,6 +1131,7 @@ class Frame:
 @click.option('-d', '--debug',     is_flag=True, default=False, help='Generate images for debugging.')
 @click.option('-v', '--verbose',   is_flag=True, default=False, help='Verbose output.')
 @click.option(      '--id',        default='', help='Only render frames from this segment (comma-separated).')
+@click.option(      '--chapter',   default='', help='Only render frames from this chapter (comma-separated).')
 @click.option('-m', '--movie',     default='', help='Only render frames from this movie (comma-separated, partial match OK).')
 @click.option('-p', '--property',  default='', help='Only render frames with this clip property (comma-separated).')
 @click.option('-c', '--container', type=click.Choice(list(CONTAINERS.keys())), default='bluray', help='Set the container image size.')
@@ -1136,7 +1139,7 @@ class Frame:
 @click.option('--2kscope', 'container', flag_value='2kscope', help='Alias for --container=2kscope')
 @click.option('--4kscope', 'container', flag_value='4kscope', help='Alias for --container=4kscope')
 @click.option('--ratio', default='2.10', help='Image aspect ratio: 2.10, 4:3, 16:9... (default 2.10)')
-def render(force: bool, dry_run: bool, debug: bool, verbose: bool, id: str, movie: str, property: str, container: str, ratio: str):
+def render(force: bool, dry_run: bool, debug: bool, verbose: bool, id: str, chapter: str, movie: str, property: str, container: str, ratio: str):
 
     """ Render movie frames. """
     config = RenderConfig(force=force,
@@ -1149,6 +1152,10 @@ def render(force: bool, dry_run: bool, debug: bool, verbose: bool, id: str, movi
     r = Renderer(config, max_workers=6)
 
     for c in r.chapters:
+
+        if chapter and not any(x in c['id'] for x in chapter.split(',')):
+            continue
+
         for d in c['segments']:
 
           s = Segment(config, presets=r.presets, chapter=c, desc=d)
