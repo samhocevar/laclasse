@@ -138,7 +138,7 @@ def cv2_from_srgb8(img):
     return _from_srgb8_lut[img]
 
 
-def cv2_blit(bg, fg, x, y, opacity=1.0):
+def cv2_blend(bg, fg, x, y, opacity=1.0):
     h, w, _ = bg.shape
     sh, sw, _ = fg.shape
 
@@ -154,8 +154,8 @@ def cv2_blit(bg, fg, x, y, opacity=1.0):
     src = fg[sy1:sy2, sx1:sx2]
 
     if src.shape[2] == 4:
-        dst += src[...,3:4] * (src[:,:,:3] - dst)
-        #dst[...] = src[...,3:4]
+        alpha = src[...,3:4] if opacity == 1.0 else src[...,3:4] * opacity
+        dst += alpha * (src[:,:,:3] - dst)
     else:
         dst += src if opacity == 1.0 else (src * opacity)
 
@@ -491,7 +491,7 @@ class Frame:
                 src = cv2.imdecode(np.fromfile(orig, dtype=np.uint8), cv2.IMREAD_COLOR)
                 if src.shape[1] != w or src.shape[0] != h:
                     src = cv2.resize(src, (w, h), interpolation=cv2.INTER_LANCZOS4)
-                cv2_blit(self.debug_image, src, x, y)
+                cv2_blend(self.debug_image, src, x, y)
                 cv2.putText(self.debug_image, f'Original: {self.debug_orig.w}x{self.debug_orig.h} ({self.debug_orig.w/self.debug_orig.h:.2f}:1)',
                             (x + self.debug_orig.w + self.debug_margin, y + self.debug_orig.h), self.debug_font, self.debug_small, GRAY[::-1], 3)
             cv2.rectangle(self.debug_image, (x-1, y-1), (x+w, y+h), YELLOW[::-1], 1)
@@ -537,7 +537,6 @@ class Frame:
                 root.set('width', str(w))
                 root.set('height', str(w / self.config.target_ratio))
                 png = svg2png(bytestring=ET.tostring(root, encoding='utf-8'), scale=scale)
-                #src = cv2.imdecode(np.frombuffer(png, np.uint8), cv2.IMREAD_UNCHANGED).astype(np.float32) / 255.0
                 src = cv2_from_srgb8(cv2.imdecode(np.frombuffer(png, np.uint8), cv2.IMREAD_UNCHANGED))
                 clips.append((src, int((self.config.target_size[0] - src.shape[1]) / 2), 0, opacity))
                 continue
@@ -855,7 +854,7 @@ class Frame:
                 if self.n > 197:
                     dt = min(1.0, (self.n - 197) / (222 - 197))
                     dt = 1.0 - pow(1.0 - dt, 2) # smooth transition
-                    cv2_blit(src, saved, rect_x, int((rect_y-display_h)*(1-dt)))
+                    cv2_blend(src, saved, rect_x, int((rect_y-display_h)*(1-dt)))
 
             # Effet spéciau minable 3
             if 'cheesy-3' in transforms:
@@ -912,7 +911,7 @@ class Frame:
                 thumbscale = min(self.debug_tn_w / display_w, self.debug_tn_h / display_h)
                 thumb = cv2.resize(src, (int(display_w * thumbscale), int(display_h * thumbscale)), interpolation=cv2.INTER_LANCZOS4)
                 #if transform == 'hflip': thumb = cv2.flip(thumb, 1)
-                cv2_blit(self.debug_image, cv2_to_srgb8(thumb[...,:3]), xthumb, ythumb)
+                cv2_blend(self.debug_image, cv2_to_srgb8(thumb[...,:3]), xthumb, ythumb)
                 cv2.rectangle(self.debug_image, (xthumb-1, ythumb-1), (xthumb+thumb.shape[1], ythumb+thumb.shape[0]), YELLOW[::-1], 1)
 
                 # FIXME: somewhere on the way we lost rect_ratio and/or the stretch parameters
@@ -974,7 +973,7 @@ class Frame:
                 self.debug_y = max(self.debug_y, ythumb + thumb.shape[0] + 20)
 
             if 'woodpanel' in transforms:
-                cv2_blit(clips[-1][0], src[final_y:final_y+final_h,final_x:final_x+final_w], 0, 0)
+                cv2_blend(clips[-1][0], src[final_y:final_y+final_h,final_x:final_x+final_w], 0, 0)
             else:
                 clips.append((src[final_y:final_y+final_h,final_x:final_x+final_w], blit_x, blit_y, opacity))
 
@@ -997,10 +996,10 @@ class Frame:
                 # FIXME: do this in linear colorspace one day?
                 opacity = pow(opacity, 1.0)
             if opacity > 0.0:
-                cv2_blit(self.target_image, image, x, y, opacity)
+                cv2_blend(self.target_image, image, x, y, opacity)
 
         if self.config.debug:
-            self.debug_text(f'Total opacity: {total_opacity} ({len(clips)} clip(s))', color=YELLOW)
+            self.debug_text(f'Total opacity: {total_opacity} ({' '.join(f'{t[3]:.3f}' for t in clips)})', color=YELLOW)
 
             if e := self.segment.desc.get('todo'):
                 self.debug_text(f'Todo: {e}', color=RED)
@@ -1014,7 +1013,7 @@ class Frame:
                 cv2.rectangle(self.debug_image, (x-1, y-1), (x+self.debug_media.w, y+self.debug_media.h), YELLOW[::-1], 1)
 
             x, y = self.debug_movie.x, self.debug_movie.y
-            cv2_blit(self.debug_image, cv2_to_srgb8(cv2.resize(self.target_image, (self.debug_movie.w, self.debug_movie.h), interpolation=cv2.INTER_LANCZOS4)), x, y)
+            cv2_blend(self.debug_image, cv2_to_srgb8(cv2.resize(self.target_image, (self.debug_movie.w, self.debug_movie.h), interpolation=cv2.INTER_LANCZOS4)), x, y)
             cv2.rectangle(self.debug_image, (x-1, y-1), (x+self.debug_movie.w, y+self.debug_movie.h), PURPLE[::-1], 2)
 
 #            x, y = (CANVAS_WIDTH - WIDTH) // 2, (CANVAS_HEIGHT * 3 // 2 - HEIGHT) // 2
@@ -1033,7 +1032,7 @@ class Frame:
     def save(self):
         # FIXME: handle gamma, maybe HDR etc.
         media_image = np.zeros((self.config.media_size[1], self.config.media_size[0], 3), float)
-        cv2_blit(media_image, self.target_image, (self.config.media_size[0] - self.config.target_size[0]) // 2, (self.config.media_size[1] - self.config.target_size[1]) // 2)
+        cv2_blend(media_image, self.target_image, (self.config.media_size[0] - self.config.target_size[0]) // 2, (self.config.media_size[1] - self.config.target_size[1]) // 2)
 
         if self.output_file.name.endswith('.j2c'):
 
