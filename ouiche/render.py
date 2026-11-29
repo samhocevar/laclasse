@@ -7,6 +7,7 @@ import yaml
 import glob
 import cv2
 import numpy as np
+import random
 import re
 import sys
 import os
@@ -515,9 +516,13 @@ class Frame:
             # Compute opacity early on; if it is zero, we can bail out quickly
             opacity = 1.0
             if l := c.get('fade-in'):
-                opacity = min(opacity, max(0.0, (self.n - l[0]) / (l[1] - l[0])))
+                t = np.clip((self.n - l[0]) / (l[1] - l[0]), 0.0, 1.0)
+                t = t * t * (3 - 2 * t)
+                opacity = min(opacity, t)
             if l := c.get('fade-out'):
-                opacity = min(opacity, max(0.0, (l[1] - self.n) / (l[1] - l[0])))
+                t = np.clip((l[1] - self.n) / (l[1] - l[0]), 0.0, 1.0)
+                t = t * t * (3 - 2 * t)
+                opacity = min(opacity, t)
             if opacity <= 0.0:
                 continue
 
@@ -528,14 +533,50 @@ class Frame:
                 tree = ET.parse(DATA_ROOT / svg)
                 root = tree.getroot()
                 w, h = float(root.get('width')), float(root.get('height'))
-                scale = self.config.target_size[0] / w
+
+                if 'shake' in transforms:
+                    # Slightly move the viewport
+                    dx, dy = np.random.normal(0, 0.4, 2)
+                    # Excess shaking for frames 41..44
+                    if self.n > 40 and self.n < 45:
+                        dy += (2 - abs(self.n - 42.5)) * 70
+                else:
+                    dx, dy = 0, 0
+
+                scale = max(self.config.target_size[0] / w, self.config.target_size[1] / h)
                 # dy starts at -target_size.h/scale (completely hidden), ends at height - target_size.h/scale
-                dy = -self.config.target_size[1] / scale + h * min(1.0, self.n / (frames - 1)) if frames > 1 else 0
-                root.set('viewBox', f'{0} {dy} {w} {w / self.config.target_ratio}')
+                dy -= self.config.target_size[1] / scale + h * min(1.0, self.n / (frames - 1)) if frames > 1 else 0
+
+                root.set('viewBox', f'{dx} {dy} {w} {w / self.config.target_ratio}')
                 root.set('width', str(w))
                 root.set('height', str(w / self.config.target_ratio))
                 png = svg2png(bytestring=ET.tostring(root, encoding='utf-8'), scale=scale)
                 src = cv2_from_srgb8(cv2.imdecode(np.frombuffer(png, np.uint8), cv2.IMREAD_UNCHANGED))
+
+                if 'shake' in transforms:
+                    # Outline the text (just use the first color component)
+                    _, mask = cv2.threshold(src[...,0], 0.5, 1.0, cv2.THRESH_BINARY)
+                    radius = 6
+                    kernel = cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (radius * 2 + 1, radius * 2 + 1))
+                    dilated = cv2.dilate(mask, kernel, iterations=1)
+                    outline = cv2.subtract(dilated, mask)
+                    dilated = cv2.blur(dilated, (3, 3))
+                    #src[...,:3][outline >= 0.8] *= 0.35
+                    #src[...,:3][outline >= 0.5] *= 0.35
+                    #src[...,:3] = cv2.blur(src[...,:3], (3, 3))
+                    #src[...,:3][outline >= 0.5] *= (1.5 - outline[...,None])
+                    src[...,:3] *= np.clip(1.5 - 1.2 * outline[...,None], None, 1.0)
+
+                    # Slightly rotate the viewport
+                    alpha = np.random.normal(0, 0.05)
+                    m_rot = cv2.getRotationMatrix2D((src.shape[1] / 2, src.shape[0] / 2), alpha, 1.0)
+                    src = cv2.warpAffine(src, m_rot, (src.shape[1], src.shape[0]))
+
+                    # Add noise
+                    src[...,:3] += np.random.normal(0, 0.029, src[...,:3].shape).astype(float)
+                    src[...,:3] = cv2.blur(src[...,:3], (5, 5))
+                    src[...,:3] += np.random.normal(0, 0.015, src[...,:3].shape).astype(float)
+
                 clips.append((src, int((self.config.target_size[0] - src.shape[1]) / 2), 0, opacity))
                 continue
 
@@ -833,7 +874,7 @@ class Frame:
 
             # Effet spéciau minable 2
             if 'cheesy-2' in transforms:
-                tint = (0.19, 0.0, 0.0)
+                tint = (0.06, 0.0, 0.0)
                 #lift = None #(0.1, 0.0, 0.0)
                 #gain = None #(1.0, 1.0, 1.0)
                 #gamma = (1.0, 0.9, 0.9)
@@ -856,7 +897,8 @@ class Frame:
 
             # Effet spéciau minable 3
             if 'cheesy-3' in transforms:
-                tint = (0.25, 0.25, 0.0)
+                # FIXME: we should really tint the midtones
+                tint = (0.08, 0.08, -0.15)
                 bar_left, bar_right = 0.400, 0.415
                 # Transition happens between 52 and 77
                 if self.n < 77:

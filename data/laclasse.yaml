@@ -52,15 +52,8 @@ chapters:
   - id: 000-disclaimer
     segments:
 
-    - id: "200000"
-      # The advisory lasts 12.5 seconds; when remuxing the original audio, we need
-      # to delay it by 12 seconds instead, because of the 25->24fps resampling.
-      count: 300
-      clips:
-      - svg: advisory.svg
-        scrolling: 0
-        fade-in: [0, 25]
-        fade-out: [274, 299]
+    # 12.5 seconds of content advisory
+    - { id: "200000", count: 300, clips: [ { svg: advisory.svg, scrolling: 0, fade-in: [0, 25], fade-out: [274, 299] } ] }
 
   - id: 005-intro
     segments:
@@ -83,13 +76,7 @@ chapters:
           60, 60, 61, 61, 62
       comment: For now, taken from the 'IT' Blu-Ray and played at 2:1 speed
 
-    - id: "000125"
-      count: 177
-      clips:
-      - svg: attention.svg
-        scrolling: 0
-        fade-in: [0, 25]
-        fade-out: [164, 176]
+    - { id: "000125", count: 177, clips: [ { svg: attention.svg, scrolling: 0, fade-in: [0, 25], fade-out: [164, 176], transform: shake } ] }
 
   - id: 010-boat
     segments:
@@ -591,22 +578,11 @@ chapters:
     - { id: "040047", count: 119, clips: [ { movie: four_for_texas, segment: "081839", offset: 0, playback: '2-119, 119' } ],
         comment: Frame 081959 is missing on Apple TV, so we duplicate the last one. }
 
-    - id: "040166"
-      count: 233
-      clips:
-      - movie: four_for_texas
-        segment: "081273"
-        offset: 24
-        gravity: u100
-        fade-out: [134, 149]
-      - movie: four_for_texas
-        segment: "071943"
-        offset: -134
-        fade-in: [134, 149]
-        playback: 0-184, 183-136 # ping-pong to make sequence longer
-        gain: [0.75, 0.72, 0.98]
-        gamma: [0.45, 0.42, 0.68]
-        todo: These values are far from perfect
+    - { id: "040166", count: 233, clips: [ { movie: four_for_texas, segment: "081273", offset: 24, gravity: u100, fade-out: [134, 149] },
+                                           { movie: four_for_texas, segment: "071943", offset: -134, fade-in: [134, 149],
+                                             playback: '0-184, 183-136', # ping-pong to make sequence longer
+                                             gain: [0.65, 0.82, 0.98], gamma: [0.45, 0.52, 0.88] } ],
+        todo: These values are far from perfect }
 
     - { id: "040399", count: 101, clips: [ { movie: the_cheyenne_social_club, segment: "100297", offset: 1 } ] }
     - { id: "040500", count: 126, clips: [ { movie: the_cheyenne_social_club, segment: "100399", offset: 0 } ] }
@@ -1313,7 +1289,7 @@ chapters:
     - { id: "097383", count: 376, clips: [ { movie: all_the_presidents_men, segment: "172814", offset: 420 } ] }
     - { id: "097759", count:  99, clips: [ { movie: all_the_presidents_men, segment: "173610", offset: 1 } ] }
     - { id: "097858", count: 141, clips: [ { movie: all_the_presidents_men, segment: "173710", offset: 0 } ] }
-    - { id: "097999", count:  65, clips: [ { movie: oceans_eleven, segment: "088927", offset: 523, tint: [-50, 50, 200] } ] }
+    - { id: "097999", count:  65, clips: [ { movie: oceans_eleven, segment: "088927", offset: 523, tint: [-0.5, -0.2, 1.0] } ] }
     - { id: "098064", count:  54, clips: [ { movie: rampage, segment: "031515", offset: 1 } ] }
     - { id: "098118", count: 104, clips: [ { movie: mcq, segment: "063766", offset: 61 } ] }
     - { id: "098222", count: 101, clips: [ { movie: rampage, segment: "034008", offset: 58 } ] }

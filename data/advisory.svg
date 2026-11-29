@@ -31,7 +31,7 @@
      id="defs5" />
   <sodipodi:namedview
      inkscape:cy="463.88294"
-     inkscape:cx="1002.72"
+     inkscape:cx="1003.5529"
      inkscape:zoom="0.60036698"
      inkscape:window-height="1701"
      inkscape:window-width="2675"
@@ -44,14 +44,29 @@
      bordercolor="#666666"
      pagecolor="#ffffff"
      id="base"
-     inkscape:window-x="853"
-     inkscape:window-y="135"
-     inkscape:current-layer="layer5"
+     inkscape:window-x="938"
+     inkscape:window-y="133"
+     inkscape:current-layer="layer1"
      inkscape:showpageshadow="2"
      inkscape:pagecheckerboard="0"
      inkscape:deskcolor="#d1d1d1"
      inkscape:window-maximized="0"
-     showguides="true" />
+     showguides="true">
+    <sodipodi:guide
+       position="120,800"
+       orientation="-1,0"
+       id="guide3"
+       inkscape:locked="false"
+       inkscape:label=""
+       inkscape:color="rgb(0,134,229)" />
+    <sodipodi:guide
+       position="1800,800"
+       orientation="-1,0"
+       id="guide4"
+       inkscape:locked="false"
+       inkscape:label=""
+       inkscape:color="rgb(0,134,229)" />
+  </sodipodi:namedview>
   <g
      inkscape:groupmode="layer"
      id="layer5"
@@ -72,7 +87,7 @@
      inkscape:label="Text">
     <g
        id="g1"
-       transform="translate(-0.51652537,-74.417857)"
+       transform="matrix(0.79684455,0,0,0.79684455,194.61765,21.962716)"
        style="display:inline">
       <text
          xml:space="preserve"
@@ -111,7 +126,7 @@
     </g>
     <g
        id="g2"
-       transform="translate(0.83843698,-80.417857)"
+       transform="matrix(0.79684455,0,0,0.79684455,195.69734,17.181649)"
        style="display:inline">
       <text
          xml:space="preserve"
