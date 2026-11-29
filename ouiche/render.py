@@ -348,10 +348,11 @@ class Segment:
         self.count = desc.get('count', 0)
         self.clips = desc.get('clips', [])
 
-        if config.container.endswith('scope'):
-            self.output_dir = config.render_root / self.chapter_id
+        if 'scope' in config.container:
+            self.output_extension = '.j2c'
         else:
-            self.output_dir = config.render_root / self.chapter_id / self.id
+            self.output_extension = '.jpeg'
+        self.output_dir = config.render_root / self.chapter_id / self.id
         self.debug_dir = config.debug_root / self.chapter_id / self.id
         self._orig_files = None # Lazily loaded
 
@@ -366,12 +367,12 @@ class Segment:
             # Find original image
             dumpdir = glob.glob(f'{DUMP_ROOT}/{self.id}-*')
             if not dumpdir:
-                logger.warn(f'{self.chapter_id}.{self.id}: cannot find source directory in {DUMP_ROOT}')
+                logger.warn(f'{self.chapter_id}-{self.id}: cannot find source directory in {DUMP_ROOT}')
                 self._orig_files = []
                 return None
             self._orig_files = glob.glob(f'{dumpdir[0]}/*')
             if len(self._orig_files) != self.count:
-                logger.warn(f'{self.chapter_id}.{self.id}: need {self.count} frames but dump directory has {len(self._orig_files)}')
+                logger.warn(f'{self.chapter_id}-{self.id}: need {self.count} frames but dump directory has {len(self._orig_files)}')
         return self._orig_files[n] if n < len(self._orig_files) else None
 
 
@@ -388,7 +389,7 @@ class Segment:
         self.orig_file(0)
 
         with click.progressbar(renderer.safe_pooled_map(self.render_frame, range(self.count)),
-                               label=f'{self.chapter_id}.{self.id}',
+                               label=f'{self.chapter_id}-{self.id}',
                                show_pos=True,
                                length=self.count) as p:
             for n, ok in enumerate(p):
@@ -418,10 +419,7 @@ class Frame:
         self.n = n
         self.config = config
         self.segment = segment
-        if config.container.endswith('scope'):
-            self.output_file = segment.output_dir / f'img{segment.start+n:06d}.j2c'
-        else:
-            self.output_file = segment.output_dir / f'img{segment.start+n:06d}.jpeg'
+        self.output_file = segment.output_dir / f'img{segment.start+n:06d}{segment.output_extension}'
 
         # These settings should only be used when debugging
         self.debug_file = segment.debug_dir / f'img{segment.start+n:06d}.jpeg'

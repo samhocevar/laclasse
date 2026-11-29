@@ -188,7 +188,10 @@ class Source:
         if output.endswith('.png'):
             f = f'zscale=rin={zrin}:min={zmin}:pin={zpin}:tin={ztin}:m=gbr:t={ztout}:p={zpout}:r={zrout}'
             if is_hdr:
-                f += ',format=gbrpf32le,tonemap=mobius:desat=0,zscale=r=full'
+                f += (',format=gbrpf32le'
+                      ',tonemap=mobius:desat=0'
+                      ',zscale=r=full'
+                      ',zscale=w=1920:h=1080') # Downscale to 1920x1080 to avoid filling up the disk!
             f += ',format=gbrp16le,format=rgb48le'
             filters.append(f)
 

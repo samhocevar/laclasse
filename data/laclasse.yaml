@@ -5,7 +5,9 @@
 #
 
 presets:
-  all_the_presidents_men: { letterbox-2160: 42, gravity: u50 }
+  all_the_presidents_men: { letterbox-2160: 42,
+                            letterbox-1080: 21,
+                            gravity: u50 }
   battle_of_the_bulge: { letterbox-1080: 194 }
   blood_alley: { letterbox-1080: 164 }
   bullitt: { letterbox-1920: 6 } # XXX: Those are vertical bars!
@@ -19,13 +21,16 @@ presets:
   the_good_guys_and_the_bad_guys: { letterbox-1080: 133 }
   harper: { letterbox-1080: 140 }
   jeremiah_johnson: { letterbox-1080: 140 }
-  mad_max: { letterbox-2160: 263 }
+  mad_max: { letterbox-2160: 263,
+             letterbox-1080: 132 }
   mcq: { letterbox-1080: 140 }
   oceans_eleven: { letterbox-1920: 6, letterbox-1080: 140 } # XXX: top value is 142
   the_old_man_and_the_sea: { letterbox-1080: 20 }
-  rio_bravo: { letterbox-2160: 42 }
+  rio_bravo: { letterbox-2160: 42,
+               letterbox-1080: 21 }
   the_sea_chase: { letterbox-1080: 164 }
-  the_searchers: { letterbox-2160: 42 }
+  the_searchers: { letterbox-2160: 42,
+                   letterbox-1080: 21 }
   start_the_revolution_without_me: { letterbox-1080: 22, gravity: u50 }
   straight_time: { letterbox-1080: 28 }
   there_was_a_crooked_man: { letterbox-1080: 130 } # XXX: bottom value is 132, but do we care?
