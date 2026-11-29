@@ -303,7 +303,7 @@ class Renderer:
                                                      initializer=self._init_worker)
 
 
-    def safe_pooled_map(self, num, fn, items):
+    def safe_pooled_map(self, fn, items):
         it = iter(items)
         limit = self._executor._max_workers
         pending = { self._executor.submit(fn, arg) for arg in islice(it, limit) }
@@ -377,9 +377,6 @@ class Segment:
 
     def render_all(self, renderer):
 
-        print(f'{self.chapter_id}.{self.id}: ', end='')
-        sys.stdout.flush()
-
         if not self.config.dry_run:
             self.output_dir.mkdir(parents=True, exist_ok=True)
             if self.config.debug:
@@ -390,10 +387,14 @@ class Segment:
         # pool worker will do it again and again. Not very elegant.
         self.orig_file(0)
 
-        for n, ok in enumerate(renderer.safe_pooled_map(8, self.render_frame, range(self.count))):
-            if not self.config.verbose:
-                print('.' if not n or n % 10 else str(n), end='')
-                sys.stdout.flush()
+        with click.progressbar(renderer.safe_pooled_map(self.render_frame, range(self.count)),
+                               label=f'{self.chapter_id}.{self.id}',
+                               show_pos=True,
+                               length=self.count) as p:
+            for n, ok in enumerate(p):
+                if not self.config.verbose:
+                    #print('.' if not n or n % 10 else str(n), end='')
+                    sys.stdout.flush()
 
 
     def render_frame(self, n: int):
@@ -1161,6 +1162,4 @@ def render(force: bool, dry_run: bool, debug: bool, verbose: bool, id: str, movi
               continue
 
           s.render_all(r)
-
-          print(f' done.')
 
