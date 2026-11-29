@@ -30,6 +30,7 @@ cli.add_command(render.render)
 cli.add_command(sources.info)
 cli.add_command(sources.dump)
 cli.add_command(dumps.sequence)
+cli.add_command(dumps.play)
 
 if __name__ == '__main__':
     cli()
