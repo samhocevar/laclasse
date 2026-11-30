@@ -528,6 +528,9 @@ class Frame:
 
             transforms = tuple(filter(None, re.split('\\s+', c.get('transform', ''))))
 
+            # Seed a reproducible RNG for this specific frame
+            np_rng = np.random.default_rng(self.n)
+
             if svg := c.get('svg'):
                 frames = c.get('scrolling', self.segment.count)
                 tree = ET.parse(DATA_ROOT / svg)
@@ -536,7 +539,7 @@ class Frame:
 
                 if 'shake' in transforms:
                     # Slightly move the viewport
-                    dx, dy = np.random.normal(0, 0.4, 2)
+                    dx, dy = np_rng.normal(0, 0.4, 2)
                     # Excess shaking for frames 41..44
                     if self.n > 40 and self.n < 45:
                         dy += (2 - abs(self.n - 42.5)) * 70
@@ -568,14 +571,42 @@ class Frame:
                     src[...,:3] *= np.clip(1.5 - 1.2 * outline[...,None], None, 1.0)
 
                     # Slightly rotate the viewport
-                    alpha = np.random.normal(0, 0.05)
+                    alpha = np_rng.normal(0, 0.05)
                     m_rot = cv2.getRotationMatrix2D((src.shape[1] / 2, src.shape[0] / 2), alpha, 1.0)
                     src = cv2.warpAffine(src, m_rot, (src.shape[1], src.shape[0]))
 
+                    # Add dust and spots
+                    tmp = np.zeros((int(src.shape[0] / 20), int(src.shape[0] / 20), 4)).astype(np.float32)
+                    count = int(np_rng.uniform(0, 12))
+                    for n in range(count):
+                        line = np.zeros(tmp.shape[:2]).astype(np.float32)
+                        cx, cy = line.shape[1] / 2, line.shape[0] / 2
+                        maxlength = line.shape[1] * min(np_rng.uniform(0.0, 0.5), np_rng.uniform(0.0, 0.5))
+                        stroke = int(np_rng.uniform(1.0, 3.9))
+                        op = np_rng.uniform(0.5, 1.0)
+                        if np_rng.uniform(0.0, 60.0) < 2.0:
+                            stroke = max(stroke, int(maxlength))
+                            maxlength *= 2
+                            op = 0.9
+                        dx, dy = np_rng.uniform(0.0, maxlength), np_rng.uniform(0.0, maxlength)
+                        print((int(cx), int(cy)), (int(cx + dx), int(cy + dy)), op, stroke)
+                        cv2.line(line, (int(cx), int(cy)), (int(cx + dx), int(cy + dy)), op, stroke + 2)
+
+                        x = np_rng.uniform(0, src.shape[1] - line.shape[1])
+                        y = np_rng.uniform(0, src.shape[0] - line.shape[0])
+                        #src[int(y):int(y)+line.shape[0],int(x):int(x)+line.shape[1],:3] = 0.0
+                        #src[int(y):int(y)+line.shape[0],int(x):int(x)+line.shape[1],:3] = line[...,None]
+                        tmp[...,3] = line
+                        cv2_blend(src[...,:3], tmp, int(x), int(y))
+
                     # Add noise
-                    src[...,:3] += np.random.normal(0, 0.029, src[...,:3].shape).astype(float)
+                    src[...,:3] += np_rng.normal(0, 0.029, src[...,:3].shape).astype(float)
                     src[...,:3] = cv2.blur(src[...,:3], (5, 5))
-                    src[...,:3] += np.random.normal(0, 0.015, src[...,:3].shape).astype(float)
+                    src[...,:3] += np_rng.normal(0, 0.015, src[...,:3].shape).astype(float)
+
+                    # Play with brightness
+                    if np_rng.uniform(0, 10) < 1.0:
+                        opacity *= np_rng.uniform(0.8, 1.0)
 
                 clips.append((src, int((self.config.target_size[0] - src.shape[1]) / 2), 0, opacity))
                 continue
