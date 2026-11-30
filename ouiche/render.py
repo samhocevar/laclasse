@@ -574,6 +574,7 @@ class Frame:
 
                 if 'shake' in transforms:
                     # Outline the text (just use the first color component)
+                    # FIXME: this operation is not iamge size independent
                     _, mask = cv2.threshold(src[...,0], 0.5, 1.0, cv2.THRESH_BINARY)
                     radius = 6
                     kernel = cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (radius * 2 + 1, radius * 2 + 1))
@@ -587,33 +588,37 @@ class Frame:
                     src[...,:3] *= np.clip(1.5 - 1.2 * outline[...,None], None, 1.0)
 
                     # Slightly rotate the viewport
-                    alpha = np_rng.normal(0, 0.05)
-                    m_rot = cv2.getRotationMatrix2D((src.shape[1] / 2, src.shape[0] / 2), alpha, 1.0)
+                    angle = np_rng.normal(0, 0.04)
+                    m_rot = cv2.getRotationMatrix2D((src.shape[1] / 2, src.shape[0] / 2), angle, 1.0)
                     src = cv2.warpAffine(src, m_rot, (src.shape[1], src.shape[0]))
 
                     # Add dust and spots
-                    tmp = np.zeros((int(src.shape[0] / 20), int(src.shape[0] / 20), 4)).astype(np.float32)
-                    count = int(np_rng.uniform(0, 12))
-                    for n in range(count):
-                        line = np.zeros(tmp.shape[:2]).astype(np.float32)
-                        cx, cy = line.shape[1] / 2, line.shape[0] / 2
-                        maxlength = line.shape[1] * min(np_rng.uniform(0.0, 0.5), np_rng.uniform(0.0, 0.5))
-                        stroke = int(np_rng.uniform(1.0, 3.9))
-                        op = np_rng.uniform(0.5, 1.0)
-                        if np_rng.uniform(0.0, 60.0) < 2.0:
-                            stroke = max(stroke, int(maxlength))
-                            maxlength *= 2
-                            op = 0.9
-                        dx, dy = np_rng.uniform(0.0, maxlength), np_rng.uniform(0.0, maxlength)
-                        print((int(cx), int(cy)), (int(cx + dx), int(cy + dy)), op, stroke)
-                        cv2.line(line, (int(cx), int(cy)), (int(cx + dx), int(cy + dy)), op, stroke + 2)
+                    tmp = np.zeros((64, 64, 4)).astype(np.float32)
+                    for _ in range(min(np_rng.integers(0, 15, size=3))):
+                        alpha = np.zeros(tmp.shape[:2]).astype(np.float32)
+                        if np_rng.integers(25) > 0:
+                            lx, ly = np_rng.integers(8, 56, size=2)
+                            stroke = np_rng.integers(1, 8)
+                            op = np_rng.uniform(0.5, 1.0)
+                            cv2.line(alpha, (32, 32), (lx, ly), op, stroke)
+                            if np_rng.integers(3) == 0:
+                                stroke = np_rng.integers(1, 8)
+                                cv2.line(alpha, (32, 32), (-lx, -ly), op, stroke)
+                        else:
+                            for _ in range(np_rng.integers(1, 5)):
+                                lx, ly = np_rng.integers(16, 48, size=2)
+                                stroke = np_rng.integers(15, 30)
+                                op = np_rng.uniform(0.9, 1.0)
+                                cv2.line(alpha, (32, 32), (lx, ly), op, stroke)
+                        blur = 1 + 2 * np_rng.integers(10)
+                        tmp[...,3] = cv2.blur(alpha, (blur, blur))
 
-                        x = np_rng.uniform(0, src.shape[1] - line.shape[1])
-                        y = np_rng.uniform(0, src.shape[0] - line.shape[0])
-                        #src[int(y):int(y)+line.shape[0],int(x):int(x)+line.shape[1],:3] = 0.0
-                        #src[int(y):int(y)+line.shape[0],int(x):int(x)+line.shape[1],:3] = line[...,None]
-                        tmp[...,3] = line
-                        cv2_blend(src[...,:3], tmp, int(x), int(y))
+                        w, h = np_rng.integers(src.shape[0] // 80, src.shape[0] // 20, size=2)
+                        tmp = cv2.resize(tmp, (w, h), interpolation=cv2.INTER_LANCZOS4)
+
+                        x = np_rng.integers(0, src.shape[1] - tmp.shape[1])
+                        y = np_rng.integers(0, src.shape[0] - tmp.shape[0])
+                        cv2_blend(src[...,:3], tmp, x, y)
 
                     # Add noise
                     src[...,:3] += np_rng.normal(0, 0.029, src[...,:3].shape).astype(float)
