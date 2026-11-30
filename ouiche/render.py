@@ -87,6 +87,8 @@ find d:/render/bluray-debug -mindepth 2 -type f | sort | awk '{ print "file " $1
 '''
 
 DESC = Path.home() / 'laclasse/data/laclasse.yaml'
+SUBS = Path.home() / 'laclasse/data/subtitles.yaml'
+
 DATA_ROOT = Path.home() / 'laclasse/data'
 DUMP_ROOT = Path.home() / 'laclasse/dump-dvd'
 RENDER_ROOT = Path('D:/render')
@@ -300,6 +302,10 @@ class Renderer:
         self.chapters = data['chapters']
         self.movies = data['movies']
 
+        with open(SUBS, encoding='utf-8') as f:
+            data = yaml.safe_load(f)
+        self.subs = list(sorted((int(s['start']), int(s['end']), list(s.items())) for s in data['subtitles']))
+
         self._executor = futures.ProcessPoolExecutor(max_workers=max_workers,
                                                      initializer=self._init_worker)
 
@@ -336,10 +342,11 @@ class Renderer:
 
 
 class Segment:
-    def __init__(self, config, presets, chapter, desc):
+    def __init__(self, config, subs, presets, chapter, desc):
         self.id = desc.get('id', 'unknown')
         self.chapter_id = chapter.get('id', 'unknown')
         self.config = config
+        self.subs = subs
         self.presets = presets
         if re.match('^[0-9]+$', self.id):
             self.start = int(self.id, 10)
@@ -468,7 +475,7 @@ class Frame:
         size = size or self.debug_small
         cv2.putText(self.debug_image, text, (self.debug_x + dx, self.debug_y + dy + 25), self.debug_font, size, color[::-1], 3)
         if newline:
-            self.debug_y += self.debug_newline
+            self.debug_y += self.debug_newline * (1 + text.count('\n'))
 
 
     def is_uptodate(self):
@@ -506,6 +513,15 @@ class Frame:
             self.debug_text(f'Target: {w}x{h} ({w/h:.2f}:1)')
             if scenes := self.segment.desc.get('scenes'):
                 self.debug_text(f'Scenes: {" ".join(scenes)}')
+
+            for a, b, sub in self.segment.subs:
+                if self.segment.start+self.n < a or self.segment.start+self.n > b:
+                    continue
+                for k, v in sub:
+                    if k in ('start', 'end'):
+                        continue
+                    self.debug_text(f'Subtitles ({k}):')
+                    self.debug_text(v, color=PURPLE)
 
         errors = []
         clips = []
@@ -1228,7 +1244,7 @@ def render(force: bool, dry_run: bool, debug: bool, verbose: bool, id: str, chap
 
         for d in c['segments']:
 
-          s = Segment(config, presets=r.presets, chapter=c, desc=d)
+          s = Segment(config, presets=r.presets, subs=r.subs, chapter=c, desc=d)
 
           # Early checks for requirements so we can skip whole segments
           if movie and not s.has_movie(movie):
