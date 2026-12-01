@@ -548,7 +548,7 @@ class Frame:
             np_rng = np.random.default_rng(self.n)
 
             if svg := c.get('svg'):
-                frames = c.get('scrolling', self.segment.count)
+                scrolling = c.get('scrolling', 0)
                 tree = ET.parse(DATA_ROOT / svg)
                 root = tree.getroot()
                 w, h = float(root.get('width')), float(root.get('height'))
@@ -563,8 +563,22 @@ class Frame:
                     dx, dy = 0, 0
 
                 scale = max(self.config.target_size[0] / w, self.config.target_size[1] / h)
-                # dy starts at -target_size.h/scale (completely hidden), ends at height - target_size.h/scale
-                dy -= self.config.target_size[1] / scale + h * min(1.0, self.n / (frames - 1)) if frames > 1 else 0
+                motion_blur = 0
+
+                if scrolling == 0:
+                    pass
+                elif self.n >= scrolling - 1:
+                    dy -= self.config.target_size[1] / scale
+                    dy += h
+                elif scrolling > 1:
+                    # dy starts at -target_size.h/scale (completely hidden), ends at height - target_size.h/scale
+                    dy -= self.config.target_size[1] / scale
+                    dy += h * self.n / (scrolling - 1)
+
+                    # Scrolling speed (pixels per frame) is: scale * h / (scrolling - 1)
+                    # At 24fps we assume a 48Hz shutter speed, so blur size is half the scrolling speed,
+                    # computed in final image size:
+                    motion_blur = int(round(scale * h / (scrolling - 1) / 2))
 
                 root.set('viewBox', f'{dx} {dy} {w} {w / self.config.target_ratio}')
                 root.set('width', str(w))
@@ -628,6 +642,9 @@ class Frame:
                     # Play with brightness
                     if np_rng.uniform(0, 10) < 1.0:
                         opacity *= np_rng.uniform(0.8, 1.0)
+
+                if motion_blur > 0:
+                    src = cv2.blur(src, (1, 1 + motion_blur))
 
                 clips.append((src, int((self.config.target_size[0] - src.shape[1]) / 2), 0, opacity))
                 continue
