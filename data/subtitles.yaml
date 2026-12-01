@@ -9,7 +9,7 @@ subtitles:
   end:   "000416" # 010-boat 000302 + 114/283
   style: italics
   fr: "Entre l’Australia et la South America,\ndans l’Océan South Pacific…"
-  en: "Between l'Australie and l'Amérique\ndu Sud, in the océan Pacifique Sud:"
+  en: "Between l’Australie and l’Amérique\ndu Sud, in the océan Pacifique Sud:"
 
 - start: "000418" # 010-boat 000302 + 116/283
   end:   "000469" # 010-boat 000302 + 167/283
@@ -27,7 +27,7 @@ subtitles:
 
 - start: "000791" # 010-boat 000691 + 100/214
   end:   "000842" # 010-boat 000691 + 151/214
-  en: "Someone's asking for you on deck."
+  en: "Someone’s asking for you on deck."
 
 - start: "000844" # 010-boat 000691 + 153/214
   end:   "000886" # 010-boat 000691 + 195/214
@@ -54,7 +54,7 @@ subtitles:
 - start: "001107" # 010-boat 001093 + 14/170
   end:   "001218" # 010-boat 001093 + 125/170
   fr: "T’as été élu l’homme le plus classe\ndu monde ? Laisse-moi rire !"
-  en: "So you've been voted classiest man\nin the world! Don't make me laugh!"
+  en: "So you’ve been voted classiest man\nin the world! Don’t make me laugh!"
 
 - start: "001220" # 010-boat 001093 + 127/170
   end:   "001334" # 010-boat 001263 + 71/158
@@ -64,7 +64,7 @@ subtitles:
 - start: "001336" # 010-boat 001263 + 73/158
   end:   "001429" # 010-boat 001421 + 8/159
   fr: "Mais moi je les baise,\nles ménagères. Pas vrai ?"
-  en: "Except I'm the one who screws the\nhousewives, me, right? Isn't that true?"
+  en: "Except I’m the one who screws the\nhousewives, me, right? Isn’t that true?"
 
 - start: "001431" # 010-boat 001421 + 10/159
   end:   "001473" # 010-boat 001421 + 52/159
@@ -80,7 +80,7 @@ subtitles:
 
 - start: "001534" # 010-boat 001421 + 113/159
   end:   "001570" # 010-boat 001421 + 149/159
-  en: "But that's not what we call class."
+  en: "But that’s not what we call class."
 
 - start: "001548" # 010-boat 001421 + 127/159
   end:   "001661" # 010-boat 001580 + 81/180
@@ -88,31 +88,31 @@ subtitles:
 
 - start: "001572" # 010-boat 001421 + 151/159
   end:   "001645" # 010-boat 001580 + 65/180
-  en: "I'm telling you this in my capacity\nas the classiest man in the world."
+  en: "I’m telling you this in my capacity\nas the classiest man in the world."
 
 - start: "001647" # 010-boat 001580 + 67/180
   end:   "001767" # 010-boat 001760 + 7/53
   fr: "Je t’arrête tout de suite !\nLa classe, c’est de s’habiller chic."
-  en: "Hey, I'll stop you right there.\nClass is being chic in the way you dress."
+  en: "Hey, I’ll stop you right there.\nClass is being chic in the way you dress."
 
 - start: "001769" # 010-boat 001760 + 9/53
   end:   "001835" # 010-boat 001813 + 22/94
   fr: "Rien de tel qu’Azzedine Alaïa…"
-  en: "There's nothing like\ngoing to Azzedine Alaia's…"
+  en: "There’s nothing like\ngoing to Azzedine Alaia’s…"
 
 - start: "001837" # 010-boat 001813 + 24/94
   end:   "001916" # 010-boat 001907 + 9/89
   fr: "…ou les sous-puls\nde Yohji Yamamoto."
-  en: "… or even buying mock\nturtlenecks at Yohji Yamamoto's!"
+  en: "… or even buying mock\nturtlenecks at Yohji Yamamoto’s!"
 
 - start: "001918" # 010-boat 001907 + 11/89
   end:   "001998" # 010-boat 001996 + 2/184
   fr: "Mon pauvre José,\ntu confonds un peu tout."
-  en: "Sorry to tell you this, my poor José,\nbut you're getting it all a bit mixed up."
+  en: "Sorry to tell you this, my poor José,\nbut you’re getting it all a bit mixed up."
 
 - start: "002000" # 010-boat 001996 + 4/184
   end:   "002102" # 010-boat 001996 + 106/184
-  en: "You're lumping together vanity\nand class. You're crazy."
+  en: "You’re lumping together vanity\nand class. You’re crazy."
 
 - start: "002020" # 010-boat 001996 + 24/184
   end:   "002103" # 010-boat 001996 + 107/184
@@ -144,7 +144,7 @@ subtitles:
 
 - start: "002287" # 010-boat 002230 + 57/83
   end:   "002404" # 010-boat 002381 + 23/35
-  en: "You're the one wearing them. But if you\nwant my opinion, it's a bit… <i>has-been</i>."
+  en: "You’re the one wearing them. But if you\nwant my opinion, it’s a bit… <i>has-been</i>."
 
 - start: "002406" # 010-boat 002381 + 25/35
   end:   "002448" # 010-boat 002416 + 32/96
@@ -161,11 +161,11 @@ subtitles:
 - start: "002489" # 010-boat 002416 + 73/96
   end:   "002603" # 010-boat 002512 + 91/93
   fr: "Je porte pour plus d’une barre de fringues.\nAlors va te faire mettre !"
-  en: "I'm wearing over ten grand worth\nof threads. So go screw yourself!"
+  en: "I’m wearing over ten grand worth\nof threads. So go screw yourself!"
 
 - start: "002605" # 010-boat 002512 + 93/93
   end:   "002676" # 010-boat 002605 + 71/81
-  en: "You're really not very\nnice. But the train…"
+  en: "You’re really not very\nnice. But the train…"
 
 - start: "002615" # 010-boat 002605 + 10/81
   end:   "002670" # 010-boat 002605 + 65/81
@@ -182,28 +182,27 @@ subtitles:
 - start: "002750" # 010-boat 002686 + 64/126
   end:   "002812" # 010-boat 002686 + 126/126
   fr: "Je préfère partir plutôt que d’entendre ça\nplutôt que d’être sourd."
-  en: "I'd rather go than hear\nthat rather than be deaf."
+  en: "I’d rather go than hear\nthat rather than be deaf."
 
 - start: "002814" # 010-boat 002812 + 2/78
   end:   "002902" # 010-boat 002890 + 12/206
   fr: "On n’est plus amis,\nAbitbol !"
-  en: "Fine! Consider that we're\nnot friends anymore, Abitbol!"
-
-- start: "003161" # 010-boat 003096 + 65/86
-  end:   "003186" # 010-boat 003182 + 4/441
-  en: "Hey, look!"
+  en: "Fine! Consider that we’re\nnot friends anymore, Abitbol!"
 
 - start: "003185" # 010-boat 003182 + 3/441
   end:   "003341" # 010-boat 003182 + 159/441
   fr: "Les Anglais ont débarqué, passons\npar ce tunnel sombre qui sent mauvais."
 
-- start: "003188" # 010-boat 003182 + 6/441
+  # "Les Anglais ont débarqué" is French slang for menstruation, the rest of
+  # the dialogue is innuendo for anal sex. And "Shark week" works well here
+  # since they’re at sea.
+- start: "003161" # 010-boat 003096 + 65/86
   end:   "003261" # 010-boat 003182 + 79/441
-  en: "The redcoats have landed.\nWe'll have to go in through the back."
+  en: "Look, it’s shark week.\nWe’ll have to go through the back."
 
 - start: "003263" # 010-boat 003182 + 81/441
   end:   "003338" # 010-boat 003182 + 156/441
-  en: "You know, through that really dark\ntunnel that doesn't smell too good."
+  en: "You know, through that really dark\nand smelly tunnel."
 
 - start: "003340" # 010-boat 003182 + 158/441
   end:   "003479" # 010-boat 003182 + 297/441
@@ -213,17 +212,17 @@ subtitles:
 - start: "003481" # 010-boat 003182 + 299/441
   end:   "003571" # 010-boat 003182 + 389/441
   fr: "J’ai connu des hommes,\nmais jamais des comme vous."
-  en: "I've known men, but never ones like you!"
+  en: "I’ve known men, but never ones like you!"
 
 - start: "003573" # 010-boat 003182 + 391/441
   end:   "003621" # 010-boat 003182 + 439/441
   fr: "— Eh, tu sais à qui tu parles !\n— Oui !"
-  en: "- Hey, do you know who you're talking to?\n- Yes!"
+  en: "- Hey, do you know who you’re talking to?\n- Yes!"
 
 - start: "003661" # 010-boat 003623 + 38/38
   end:   "003738" # 010-boat 003734 + 4/85
   fr: "— Abritons-nous, ça va péter !\n— Et encore, c’est rien !"
-  en: "- Take cover, it's about to blow!\n- Oh, and that's nothing yet!"
+  en: "- Take cover, it’s about to blow!\n- Oh, and that’s nothing yet!"
 
 - start: "003740" # 010-boat 003734 + 6/85
   end:   "003803" # 010-boat 003734 + 69/85
@@ -232,7 +231,7 @@ subtitles:
 
 - start: "003866" # 010-boat 003846 + 20/174
   end:   "003903" # 010-boat 003846 + 57/174
-  en: "So V12, what's all this mess then?"
+  en: "So V12, what’s all this mess then?"
 
 - start: "003879" # 010-boat 003846 + 33/174
   end:   "003967" # 010-boat 003846 + 121/174
@@ -240,7 +239,7 @@ subtitles:
 
 - start: "003906" # 010-boat 003846 + 60/174
   end:   "003975" # 010-boat 003846 + 129/174
-  en: "Well, the mess is that it's\npissing down like a cow!"
+  en: "Well, the mess is that it’s\npissing down like a cow!"
 
 - start: "003977" # 010-boat 003846 + 131/174
   end:   "004018" # 010-boat 003846 + 172/174
@@ -252,7 +251,7 @@ subtitles:
 
 - start: "004020" # 010-boat 003846 + 174/174
   end:   "004060" # 010-boat 004020 + 40/64
-  en: "- Lucky thing you're here.\n- But boss!"
+  en: "- Lucky thing you’re here.\n- But boss!"
 
 - start: "004059" # 010-boat 004020 + 39/64
   end:   "004173" # 010-boat 004156 + 17/261
@@ -260,15 +259,15 @@ subtitles:
 
 - start: "004062" # 010-boat 004020 + 42/64
   end:   "004129" # 010-boat 004084 + 45/72
-  en: "What boss? You want me to tell\neveryone your real name isn't V12,"
+  en: "What boss? You want me to tell\neveryone your real name isn’t V12,"
 
 - start: "004131" # 010-boat 004084 + 47/72
   end:   "004168" # 010-boat 004156 + 12/261
-  en: "it's salt-and-pepper spare ribs?"
+  en: "it’s salt-and-pepper spare ribs?"
 
 - start: "004170" # 010-boat 004156 + 14/261
   end:   "004318" # 010-boat 004156 + 162/261
-  en: "Right, I'll go get some terry towels\nwith prints on them. Ah, that one. No."
+  en: "Right, I’ll go get some terry towels\nwith prints on them. Ah, that one. No."
 
 - start: "004179" # 010-boat 004156 + 23/261
   end:   "004253" # 010-boat 004156 + 97/261
@@ -286,22 +285,22 @@ subtitles:
 - start: "004447" # 010-boat 004417 + 30/73
   end:   "004488" # 010-boat 004417 + 71/73
   fr: "Ça, c’est bon, c’est épongé."
-  en: "There, that's good, it's mopped up."
+  en: "There, that’s good, it’s mopped up."
 
 - start: "004502" # 010-boat 004490 + 12/85
   end:   "004546" # 010-boat 004490 + 56/85
   fr: "Ça, c’est bon, c’est réparé."
-  en: "There, that's good, it's fixed."
+  en: "There, that’s good, it’s fixed."
 
 - start: "004575" # 010-boat 004490 + 85/85
   end:   "004609" # 010-boat 004598 + 11/85
   fr: "Ça, ça roule."
-  en: "There, that's rolling."
+  en: "There, that’s rolling."
 
 - start: "004611" # 010-boat 004598 + 13/85
   end:   "004704" # 010-boat 004683 + 21/23
   fr: "Putain et ça ?\nFaut pas laisser ça comme ça !"
-  en: "Oh fuck, and that? You can't\nleave that like that, kids!"
+  en: "Oh fuck, and that? You can’t\nleave that like that, kids!"
 
 - start: "004779" # 010-boat 004764 + 15/219
   end:   "004804" # 010-boat 004764 + 40/219
@@ -372,7 +371,7 @@ subtitles:
 
 - start: "007251" # 030-meeting 007132 + 119/152
   end:   "007367" # 030-meeting 007284 + 83/107
-  en: "We're doing a feature on George Abitbol.\nYou're on it, but not alone:"
+  en: "We’re doing a feature on George Abitbol.\nYou’re on it, but not alone:"
 
 - start: "007300" # 030-meeting 007284 + 16/107
   end:   "007415" # 030-meeting 007391 + 24/117
@@ -385,17 +384,17 @@ subtitles:
 - start: "007422" # 030-meeting 007391 + 31/117
   end:   "007506" # 030-meeting 007391 + 115/117
   fr: "Je les aime bien, mais pourquoi\nje peux pas travailler seul ?"
-  en: "Peter and Steven, I like them.\nBut why can't I work alone?"
+  en: "Peter and Steven, I like them.\nBut why can’t I work alone?"
 
 - start: "007508" # 030-meeting 007391 + 117/117
   end:   "007547" # 030-meeting 007508 + 39/69
   fr: "Parce que t’es trop mauvais."
-  en: "Because you're too lousy."
+  en: "Because you’re too lousy."
 
 - start: "007549" # 030-meeting 007508 + 41/69
   end:   "007657" # 030-meeting 007577 + 80/82
   fr: "C’est une bonne raison…\nJe vais travailler avec Peter et Steven."
-  en: "Well boss, you've convinced me, good\nreason. I'll work with Peter and Steven."
+  en: "Well boss, you’ve convinced me, good\nreason. I’ll work with Peter and Steven."
 
 - start: "007698" # 030-meeting 007659 + 39/73
   end:   "007793" # 030-meeting 007785 + 8/103
@@ -407,21 +406,21 @@ subtitles:
 
 - start: "007754" # 030-meeting 007732 + 22/53
   end:   "007783" # 030-meeting 007732 + 51/53
-  en: "OK fine, I'm going."
+  en: "OK fine, I’m going."
 
 - start: "007842" # 030-meeting 007785 + 57/103
   end:   "007899" # 030-meeting 007888 + 11/132
   fr: "Ce charlot ?\nIl existe encore ?"
-  en: "That clown? I didn't\nknow he still existed."
+  en: "That clown? I didn’t\nknow he still existed."
 
 - start: "007901" # 030-meeting 007888 + 13/132
   end:   "007991" # 030-meeting 007888 + 103/132
   fr: "Il va falloir vous y habituer,\nil va travailler avec vous."
-  en: "You'd better get used to it, because he's\ngoing to work with you on this story."
+  en: "You’d better get used to it, because he’s\ngoing to work with you on this story."
 
 - start: "007993" # 030-meeting 007888 + 105/132
   end:   "008037" # 030-meeting 008020 + 17/169
-  en: "It was our friend Callaghan's idea."
+  en: "It was our friend Callaghan’s idea."
 
 - start: "008016" # 030-meeting 007888 + 128/132
   end:   "008106" # 030-meeting 008020 + 86/169
@@ -434,12 +433,12 @@ subtitles:
 - start: "008091" # 030-meeting 008020 + 71/169
   end:   "008187" # 030-meeting 008020 + 167/169
   fr: "Arrêtez vos conneries,\nc’est mon fils, mon fiston."
-  en: "Oh, cut the crap, boss.\nHe's my son, my boy. Pff."
+  en: "Oh, cut the crap, boss.\nHe’s my son, my boy. Pff."
 
 - start: "008189" # 030-meeting 008020 + 169/169
   end:   "008244" # 030-meeting 008189 + 55/127
   fr: "Je sais pas pourquoi, il s’est attaché à moi.\nAlors je l’aide."
-  en: "I don't know why, he got attached\nto me. So I help him out."
+  en: "I don’t know why, he got attached\nto me. So I help him out."
 
 - start: "008246" # 030-meeting 008189 + 57/127
   end:   "008298" # 030-meeting 008189 + 109/127
@@ -453,7 +452,7 @@ subtitles:
 
 - start: "008334" # 030-meeting 008316 + 18/87
   end:   "008376" # 030-meeting 008316 + 60/87
-  en: "I'll tell you what we're talking about."
+  en: "I’ll tell you what we’re talking about."
 
 - start: "008351" # 030-meeting 008316 + 35/87
   end:   "008464" # 030-meeting 008451 + 13/44
@@ -461,7 +460,7 @@ subtitles:
 
 - start: "008378" # 030-meeting 008316 + 62/87
   end:   "008431" # 030-meeting 008403 + 28/48
-  en: "Where are you at with\nGeorge Abitbol's obituary?"
+  en: "Where are you at with\nGeorge Abitbol’s obituary?"
 
 - start: "008433" # 030-meeting 008403 + 30/48
   end:   "008466" # 030-meeting 008451 + 15/44
@@ -473,7 +472,7 @@ subtitles:
 
 - start: "008498" # 030-meeting 008495 + 3/162
   end:   "008561" # 030-meeting 008495 + 66/162
-  en: "We just started, but\nwe've got a few ideas."
+  en: "We just started, but\nwe’ve got a few ideas."
 
 - start: "008506" # 030-meeting 008495 + 11/162
   end:   "008618" # 030-meeting 008495 + 123/162
@@ -481,7 +480,7 @@ subtitles:
 
 - start: "008563" # 030-meeting 008495 + 68/162
   end:   "008633" # 030-meeting 008495 + 138/162
-  en: "We'll interview loads of people,\nall who loved him, who hated him,"
+  en: "We’ll interview loads of people,\nall who loved him, who hated him,"
 
 - start: "008619" # 030-meeting 008495 + 124/162
   end:   "008721" # 030-meeting 008657 + 64/72
@@ -493,11 +492,11 @@ subtitles:
 
 - start: "008671" # 030-meeting 008657 + 14/72
   end:   "008717" # 030-meeting 008657 + 60/72
-  en: "… who knew him. That's\nalready a lot of work."
+  en: "… who knew him. That’s\nalready a lot of work."
 
 - start: "008719" # 030-meeting 008657 + 62/72
   end:   "008757" # 030-meeting 008729 + 28/199
-  en: "- What else?\n- Oh, and that's not all."
+  en: "- What else?\n- Oh, and that’s not all."
 
 - start: "008725" # 030-meeting 008657 + 68/72
   end:   "008745" # 030-meeting 008729 + 16/199
@@ -511,7 +510,7 @@ subtitles:
 - start: "008839" # 030-meeting 008729 + 110/199
   end:   "008880" # 030-meeting 008729 + 151/199
   fr: "‘Monde de merde’ ?\nVous avez raison."
-  en: "Shitty world? You're right."
+  en: "Shitty world? You’re right."
 
 - start: "008882" # 030-meeting 008729 + 153/199
   end:   "008955" # 030-meeting 008928 + 27/87
@@ -528,7 +527,7 @@ subtitles:
 
 - start: "009015" # 030-meeting 008928 + 87/87
   end:   "009088" # 030-meeting 009015 + 73/117
-  en: "… are \"shitty world\". Why?\nThat's what I want to know."
+  en: "… are \"shitty world\". Why?\nThat’s what I want to know."
 
 - start: "009090" # 030-meeting 009015 + 75/117
   end:   "009139" # 030-meeting 009132 + 7/131
@@ -538,7 +537,7 @@ subtitles:
 - start: "009141" # 030-meeting 009132 + 9/131
   end:   "009266" # 030-meeting 009263 + 3/71
   fr: "Si c’est une femme, quelle femme ?\nSi c’est un cheval, dans quelle course ?"
-  en: "It's probably a name. If it's a woman,\nwhich woman, if it's a horse, which race."
+  en: "It’s probably a name. If it’s a woman,\nwhich woman, if it’s a horse, which race."
 
 - start: "009268" # 030-meeting 009263 + 5/71
   end:   "009332" # 030-meeting 009263 + 69/71
@@ -547,7 +546,7 @@ subtitles:
 
 - start: "009389" # 030-meeting 009334 + 55/504
   end:   "009558" # 030-meeting 009334 + 224/504
-  en: "Hello. It's me, Orson Welles, and this is\nmy house that you see, behind me, there."
+  en: "Hello. It’s me, Orson Welles, and this is\nmy house that you see, behind me, there."
 
 - start: "009400" # 030-meeting 009334 + 66/504
   end:   "009488" # 030-meeting 009334 + 154/504
@@ -559,16 +558,16 @@ subtitles:
 
 - start: "009560" # 030-meeting 009334 + 226/504
   end:   "009608" # 030-meeting 009334 + 274/504
-  en: "Not bad, huh? It's French."
+  en: "Not bad, huh? It’s French."
 
 - start: "009610" # 030-meeting 009334 + 276/504
   end:   "009695" # 030-meeting 009334 + 361/504
   fr: "Je me permets d’interrompre ce flim\nparce qu’on se fout de ma gueule."
-  en: "Allow me to interrupt this flim because\nthey're kind of taking the piss out of me."
+  en: "Allow me to interrupt this flim because\nthey’re kind of taking the piss out of me."
 
 - start: "009697" # 030-meeting 009334 + 363/504
   end:   "009840" # 030-meeting 009838 + 2/261
-  en: "It's theft and plagiarism. I don't\nmuch like thieves and sons of bitches."
+  en: "It’s theft and plagiarism. I don’t\nmuch like thieves and sons of bitches."
 
 - start: "009706" # 030-meeting 009334 + 372/504
   end:   "009761" # 030-meeting 009334 + 427/504
@@ -608,7 +607,7 @@ subtitles:
 
 - start: "010182" # 030-meeting 010099 + 83/217
   end:   "010322" # 030-meeting 010316 + 6/8
-  en: "You'll see, the testimonies will be\nflashbacks. I can totally see it coming."
+  en: "You’ll see, the testimonies will be\nflashbacks. I can totally see it coming."
 
 - start: "010303" # 030-meeting 010099 + 204/217
   end:   "010335" # 030-meeting 010324 + 11/43
@@ -629,7 +628,7 @@ subtitles:
 
 - start: "010458" # 030-meeting 010427 + 31/208
   end:   "010539" # 030-meeting 010427 + 112/208
-  en: "Well, apart from that we're kind of stuck,\nwe haven't got the shadow of a lead."
+  en: "Well, apart from that we’re kind of stuck,\nwe haven’t got the shadow of a lead."
 
 - start: "010541" # 030-meeting 010427 + 114/208
   end:   "010645" # 030-meeting 010635 + 10/127
@@ -638,7 +637,7 @@ subtitles:
 
 - start: "010647" # 030-meeting 010635 + 12/127
   end:   "010734" # 030-meeting 010635 + 99/127
-  en: "Look over there, look over there… You've\ngot some nerve, you. Look over there."
+  en: "Look over there, look over there… You’ve\ngot some nerve, you. Look over there."
 
 - start: "010658" # 030-meeting 010635 + 23/127
   end:   "010778" # 030-meeting 010762 + 16/172
@@ -658,7 +657,7 @@ subtitles:
 
 - start: "010860" # 030-meeting 010762 + 98/172
   end:   "010954" # 030-meeting 010934 + 20/146
-  en: "he's been paid to do fuck all here\nfor ages, he might as well be useful…"
+  en: "he’s been paid to do fuck all here\nfor ages, he might as well be useful…"
 
 - start: "010910" # 030-meeting 010762 + 148/172
   end:   "010990" # 030-meeting 010934 + 56/146
@@ -676,7 +675,7 @@ subtitles:
 - start: "011080" # 030-meeting 010934 + 146/146
   end:   "011173" # 030-meeting 011080 + 93/95
   fr: "Comprenez-moi, c’est mon fils, ma\nbataille, c’est le fruit de mes entrailles."
-  en: "But understand, friends, he's my son,\nmy battle, the fruit of my loins."
+  en: "But understand, friends, he’s my son,\nmy battle, the fruit of my loins."
 
 - start: "011175" # 030-meeting 011080 + 95/95
   end:   "011223" # 030-meeting 011175 + 48/50
@@ -709,22 +708,22 @@ subtitles:
 
 - start: "011459" # 040-hugues 011302 + 157/399
   end:   "011520" # 040-hugues 011302 + 218/399
-  en: "- No, of course not.\n- You know, it's not very nice."
+  en: "- No, of course not.\n- You know, it’s not very nice."
 
 - start: "011624" # 040-hugues 011302 + 322/399
   end:   "011670" # 040-hugues 011302 + 368/399
   fr: "Bonjour. Je viens voir M. Hugues."
-  en: "Hello, I'm here to see\na certain Mr. Hugues."
+  en: "Hello, I’m here to see\na certain Mr. Hugues."
 
 - start: "011672" # 040-hugues 011302 + 370/399
   end:   "011715" # 040-hugues 011701 + 14/93
   fr: "— C’est quoi ça ?\n— Oh, va te faire foutre."
-  en: "- Uh, what's that?\n- Oh, go fuck yourself."
+  en: "- Uh, what’s that?\n- Oh, go fuck yourself."
 
 - start: "011717" # 040-hugues 011701 + 16/93
   end:   "011776" # 040-hugues 011701 + 75/93
   fr: "Me faire foutre ?\nOK, j’y vais."
-  en: "You're telling me to go fuck\nmyself? Uh, OK, I'm going."
+  en: "You’re telling me to go fuck\nmyself? Uh, OK, I’m going."
 
 - start: "011809" # 040-hugues 011794 + 15/65
   end:   "011845" # 040-hugues 011794 + 51/65
@@ -754,7 +753,7 @@ subtitles:
 
 - start: "012020" # 040-hugues 011972 + 48/145
   end:   "012092" # 040-hugues 011972 + 120/145
-  en: "Before you show it to me,\nI'd like to ask you a question."
+  en: "Before you show it to me,\nI’d like to ask you a question."
 
 - start: "012094" # 040-hugues 011972 + 122/145
   end:   "012123" # 040-hugues 012117 + 6/43
@@ -763,7 +762,7 @@ subtitles:
 - start: "012125" # 040-hugues 012117 + 8/43
   end:   "012164" # 040-hugues 012160 + 4/104
   fr: "Dave,\nle fils de M. Callaghan."
-  en: "Dave, Mr. Callaghan's son."
+  en: "Dave, Mr. Callaghan’s son."
 
 - start: "012166" # 040-hugues 012160 + 6/104
   end:   "012202" # 040-hugues 012160 + 42/104
@@ -775,17 +774,17 @@ subtitles:
 
 - start: "012204" # 040-hugues 012160 + 44/104
   end:   "012279" # 040-hugues 012264 + 15/83
-  en: "You're investigating George Abitbol,\nthe classiest man in the world?"
+  en: "You’re investigating George Abitbol,\nthe classiest man in the world?"
 
 - start: "012281" # 040-hugues 012264 + 17/83
   end:   "012356" # 040-hugues 012347 + 9/605
   fr: "Oui.\nVous l’avez connu ?"
-  en: "Yes! You knew him, didn't you? Mmh?"
+  en: "Yes! You knew him, didn’t you? Mmh?"
 
 - start: "012395" # 040-hugues 012347 + 48/605
   end:   "012503" # 040-hugues 012347 + 156/605
   fr: "Je l’ai connu au temps du Texas,\nil était encore cowboy."
-  en: "You know, I knew George back in the\nTexas days. He's still a cowboy."
+  en: "I knew George back in the Texas days.\nHe was still a cowboy."
 
 - start: "012505" # 040-hugues 012347 + 158/605
   end:   "012592" # 040-hugues 012347 + 245/605
@@ -806,7 +805,7 @@ subtitles:
   end:   "012846" # 040-hugues 012347 + 499/605
   style: italics
   fr: "C’est facile de traiter\nles gens de pédés…"
-  en: "… it's easy to call people queers,"
+  en: "… it’s easy to call people queers,"
 
 - start: "012848" # 040-hugues 012347 + 501/605
   end:   "012940" # 040-hugues 012347 + 593/605
@@ -823,7 +822,7 @@ subtitles:
 - start: "013009" # 040-hugues 012952 + 57/57
   end:   "013099" # 040-hugues 013009 + 90/105
   fr: "Eh les pédés, une lettre pour vous !\nTenez. Bonne bourre !"
-  en: "Hey, queers, there's a letter\nfor you! Here. Have a good bang!"
+  en: "Hey, queers, there’s a letter\nfor you! Here. Have a good bang!"
 
 - start: "013101" # 040-hugues 013009 + 92/105
   end:   "013132" # 040-hugues 013114 + 18/447
@@ -843,7 +842,7 @@ subtitles:
 - start: "013419" # 040-hugues 013114 + 305/447
   end:   "013480" # 040-hugues 013114 + 366/447
   style: italics
-  en: "No idea. I'm not the one\nwho read it, Jacques did."
+  en: "No idea. I’m not the one\nwho read it, Jacques did."
 
 - start: "013482" # 040-hugues 013114 + 368/447
   end:   "013544" # 040-hugues 013114 + 430/447
@@ -859,7 +858,7 @@ subtitles:
 - start: "013579" # 040-hugues 013561 + 18/358
   end:   "013683" # 040-hugues 013561 + 122/358
   style: italics
-  en: "Don't know what was in the letter,\nbut then we rode off to George's town."
+  en: "Don’t know what was in the letter,\nbut then we rode off to George’s town."
 
 - start: "013581" # 040-hugues 013561 + 20/358
   end:   "013676" # 040-hugues 013561 + 115/358
@@ -869,16 +868,16 @@ subtitles:
 - start: "013752" # 040-hugues 013561 + 191/358
   end:   "013856" # 040-hugues 013561 + 295/358
   fr: "J’en ai marre. Les voyages\nà cheval me fatiguent."
-  en: "Ah, I'm fed up. I swear,\nthese horse trips wear me out."
+  en: "Ah, I’m fed up. I swear,\nthese horse trips wear me out."
 
 - start: "013858" # 040-hugues 013561 + 297/358
   end:   "013888" # 040-hugues 013561 + 327/358
   fr: "Qu’est-ce que t’as ?"
-  en: "What's up with you?"
+  en: "What’s up with you?"
 
 - start: "013912" # 040-hugues 013561 + 351/358
   end:   "013982" # 040-hugues 013919 + 63/133
-  en: "Oh, the matter is I'm getting\nreally fed up with traveling."
+  en: "Oh, the matter is I’m getting\nreally fed up with traveling."
 
 - start: "013952" # 040-hugues 013919 + 33/133
   end:   "014062" # 040-hugues 014052 + 10/551
@@ -891,7 +890,7 @@ subtitles:
 - start: "014094" # 040-hugues 014052 + 42/551
   end:   "014183" # 040-hugues 014052 + 131/551
   fr: "Ah je te jure,\nj’ai les pastèques."
-  en: "Ah, I swear. I've got the watermelons."
+  en: "Ah, I swear. I’ve got the watermelons."
 
 - start: "014325" # 040-hugues 014052 + 273/551
   end:   "014444" # 040-hugues 014052 + 392/551
@@ -907,7 +906,7 @@ subtitles:
 
 - start: "014446" # 040-hugues 014052 + 394/551
   end:   "014525" # 040-hugues 014052 + 473/551
-  en: "What's got into you,\nsaying \"yep\" like that?"
+  en: "What’s got into you,\nsaying \"yep\" like that?"
 
 - start: "014477" # 040-hugues 014052 + 425/551
   end:   "014569" # 040-hugues 014052 + 517/551
@@ -915,16 +914,16 @@ subtitles:
 
 - start: "014527" # 040-hugues 014052 + 475/551
   end:   "014553" # 040-hugues 014052 + 501/551
-  en: "Well, it's to say \"yep\"."
+  en: "Well, it’s to say \"yep\"."
 
 - start: "014555" # 040-hugues 014052 + 503/551
   end:   "014601" # 040-hugues 014052 + 549/551
   fr: "C’est pas banal, ça."
-  en: "Ah, that's not something\nyou see every day."
+  en: "Ah, that’s not something\nyou see every day."
 
 - start: "014603" # 040-hugues 014052 + 551/551
   end:   "014703" # 040-hugues 014603 + 100/259
-  en: "Hot stuff coming through!\nAnd there you go, the chef's specialty."
+  en: "Hot stuff coming through!\nAnd there you go, the chef’s specialty."
 
 - start: "014622" # 040-hugues 014603 + 19/259
   end:   "014767" # 040-hugues 014603 + 164/259
@@ -937,7 +936,7 @@ subtitles:
 - start: "014767" # 040-hugues 014603 + 164/259
   end:   "014860" # 040-hugues 014603 + 257/259
   fr: "Et maintenant, tu vas me dire\npourquoi on est là ?"
-  en: "Right, now that we're here,\nmaybe you'll tell me why we came?"
+  en: "Right, now that we’re here,\nmaybe you’ll tell me why we came?"
 
 - start: "014862" # 040-hugues 014603 + 259/259
   end:   "014935" # 040-hugues 014929 + 6/379
@@ -946,7 +945,7 @@ subtitles:
 
 - start: "014937" # 040-hugues 014929 + 8/379
   end:   "014977" # 040-hugues 014929 + 48/379
-  en: "I'd really like to know what was in it."
+  en: "I’d really like to know what was in it."
 
 - start: "014966" # 040-hugues 014929 + 37/379
   end:   "015058" # 040-hugues 014929 + 129/379
@@ -954,16 +953,16 @@ subtitles:
 
 - start: "014979" # 040-hugues 014929 + 50/379
   end:   "015046" # 040-hugues 014929 + 117/379
-  en: "Ah, it's a long epistolary\nletter from my friend Dino,"
+  en: "Ah, it’s a long epistolary\nletter from my friend Dino,"
 
 - start: "015048" # 040-hugues 014929 + 119/379
   end:   "015154" # 040-hugues 014929 + 225/379
   fr: "Il m’appelle à la rescousse pour\nme demander de l’aide pour George."
-  en: "who calls me to the rescue to ask me for\nhelp, for George, who's not doing well."
+  en: "who calls me to the rescue to ask me for\nhelp, for George, who’s not doing well."
 
 - start: "015156" # 040-hugues 014929 + 227/379
   end:   "015230" # 040-hugues 014929 + 301/379
-  en: "What the hell do you care if he's\ndoing well or badly, that hack?"
+  en: "What the hell do you care if he’s\ndoing well or badly, that hack?"
 
 - start: "015166" # 040-hugues 014929 + 237/379
   end:   "015271" # 040-hugues 014929 + 342/379
@@ -991,7 +990,7 @@ subtitles:
 
 - start: "015452" # 040-hugues 015308 + 144/188
   end:   "015492" # 040-hugues 015308 + 184/188
-  en: "Do you know what you're eating there?"
+  en: "Do you know what you’re eating there?"
 
 - start: "015494" # 040-hugues 015308 + 186/188
   end:   "015519" # 040-hugues 015496 + 23/166
@@ -1000,12 +999,12 @@ subtitles:
 - start: "015521" # 040-hugues 015496 + 25/166
   end:   "015609" # 040-hugues 015496 + 113/166
   fr: "Du steak avec des boulettes\nd’entre les doigts de pied. C’est bon !"
-  en: "It's steak with meatballs made from\nbetween the toes. It tastes good."
+  en: "It’s steak with meatballs made from\nbetween the toes. It tastes good."
 
 - start: "015611" # 040-hugues 015496 + 115/166
   end:   "015660" # 040-hugues 015496 + 164/166
   fr: "C’est très agréable,\nmerci !"
-  en: "It's very pleasant, Sir, thank you."
+  en: "It’s very pleasant, Sir, thank you."
 
 - start: "015662" # 040-hugues 015496 + 166/166
   end:   "015715" # 040-hugues 015662 + 53/242
@@ -1017,7 +1016,7 @@ subtitles:
 
 - start: "015717" # 040-hugues 015662 + 55/242
   end:   "015800" # 040-hugues 015662 + 138/242
-  en: "Shut up, you're a pain in the ass.\nYou'll end up grossing them out."
+  en: "Shut up, you’re a pain in the ass.\nYou’ll end up grossing them out."
 
 - start: "015802" # 040-hugues 015662 + 140/242
   end:   "015890" # 040-hugues 015662 + 228/242
@@ -1033,7 +1032,7 @@ subtitles:
 
 - start: "015957" # 040-hugues 015904 + 53/183
   end:   "015988" # 040-hugues 015904 + 84/183
-  en: "That's disgusting, dammit!"
+  en: "That’s disgusting, dammit!"
 
 - start: "015967" # 040-hugues 015904 + 63/183
   end:   "016053" # 040-hugues 015904 + 149/183
@@ -1041,7 +1040,7 @@ subtitles:
 
 - start: "015990" # 040-hugues 015904 + 86/183
   end:   "016085" # 040-hugues 015904 + 181/183
-  en: "Wait, he's supposed to be the classiest\nman, he'll surely apologize to us."
+  en: "Wait, he’s supposed to be the classiest\nman, he’ll surely apologize to us."
 
 - start: "016054" # 040-hugues 015904 + 150/183
   end:   "016099" # 040-hugues 016087 + 12/27
@@ -1074,7 +1073,7 @@ subtitles:
 - start: "016275" # 040-hugues 016240 + 35/223
   end:   "016347" # 040-hugues 016240 + 107/223
   fr: "Ah non, le patron\ncrache pas dans les plats !"
-  en: "Ah no, not spat. The owner\ndoesn't spit in the dishes."
+  en: "Ah no, not spat. The owner\ndoesn’t spit in the dishes."
 
 - start: "016349" # 040-hugues 016240 + 109/223
   end:   "016408" # 040-hugues 016240 + 168/223
@@ -1089,7 +1088,7 @@ subtitles:
 - start: "016485" # 040-hugues 016463 + 22/359
   end:   "016549" # 040-hugues 016463 + 86/359
   fr: "Je vous laisse manger.\nBon appétit !"
-  en: "Well, I'll let you eat, enjoy your meal."
+  en: "Well, I’ll let you eat, enjoy your meal."
 
 - start: "016571" # 040-hugues 016463 + 108/359
   end:   "016665" # 040-hugues 016463 + 202/359
@@ -1099,7 +1098,7 @@ subtitles:
 - start: "016791" # 040-hugues 016463 + 328/359
   end:   "016911" # 040-hugues 016822 + 89/131
   fr: "Ah, encore une chose.\nÉvitez la mousse au chocolat du patron."
-  en: "Ah, one more thing. I'd advise you to\navoid the owner's chocolate mousse."
+  en: "Ah, one more thing. I’d advise you to\navoid the owner’s chocolate mousse."
 
 - start: "016972" # 045-indien 016953 + 19/81
   end:   "017056" # 045-indien 017034 + 22/234
@@ -1114,7 +1113,7 @@ subtitles:
 - start: "017196" # 045-indien 017034 + 162/234
   end:   "017279" # 045-indien 017268 + 11/65
   fr: "J’étais amnésique,\nje ne me souviens plus de rien."
-  en: "So I woke up with amnesia and I\ncouldn't remember nothing anymore."
+  en: "So I woke up with amnesia and I\ncouldn’t remember nothing anymore."
 
 - start: "017281" # 045-indien 017268 + 13/65
   end:   "017355" # 045-indien 017333 + 22/376
@@ -1129,7 +1128,7 @@ subtitles:
 - start: "017512" # 045-indien 017333 + 179/376
   end:   "017619" # 045-indien 017333 + 286/376
   fr: "Elle s’est fait refaire les nichons.\nJe sais de quoi je parle !"
-  en: "She had her tits redone, she did.\nAnd I know what I'm talking about."
+  en: "She had her tits redone, she did.\nAnd I know what I’m talking about."
 
 - start: "017621" # 045-indien 017333 + 288/376
   end:   "017647" # 045-indien 017333 + 314/376
@@ -1170,11 +1169,11 @@ subtitles:
 - start: "017927" # 045-indien 017903 + 24/24
   end:   "017980" # 045-indien 017927 + 53/136
   fr: "Salut les gars !\nJe suis content de vous voir."
-  en: "Hi, guys, I'm happy to see you."
+  en: "Hi, guys, I’m happy to see you."
 
 - start: "017982" # 045-indien 017927 + 55/136
   end:   "018061" # 045-indien 017927 + 134/136
-  en: "Since I was passing by, I thought I'd\nstop for a bit, unless you'd rather I…"
+  en: "Since I was passing by, I thought I’d\nstop for a bit, unless you’d rather I…"
 
 - start: "017991" # 045-indien 017927 + 64/136
   end:   "018131" # 045-indien 018124 + 7/133
@@ -1187,12 +1186,14 @@ subtitles:
 - start: "018133" # 045-indien 018124 + 9/133
   end:   "018304" # 045-indien 018257 + 47/64
   fr: "Tu peux rester, pas de problème.\nJe suis content que tu sois venu."
-  en: "You can stay. No problem.\nI'm even glad you came to our place."
+  en: "You can stay. No problem.\nI’m even glad you came to our place."
 
+  # "eat chips" rather than "eat potato chips" is perfectly clear
+  # for an American speaker.
 - start: "018306" # 045-indien 018257 + 49/64
   end:   "018407" # 045-indien 018321 + 86/103
   fr: "J’aimerais que tu restes.\nOn va manger des chips."
-  en: "I'd really like you to stay.\nWe're going to eat potato chips."
+  en: "I’d really like you to stay.\nWe’re going to eat chips."
 
 - start: "018433" # 045-indien 018424 + 9/106
   end:   "018478" # 045-indien 018424 + 54/106
@@ -1204,12 +1205,12 @@ subtitles:
 
 - start: "018480" # 045-indien 018424 + 56/106
   end:   "018560" # 045-indien 018530 + 30/154
-  en: "That's all it does for you when I\ntell you we're going to eat chips?"
+  en: "That’s all it does for you when I\ntell you we’re going to eat chips?"
 
 - start: "018574" # 045-indien 018530 + 44/154
   end:   "018699" # 045-indien 018684 + 15/33
   fr: "Qu’est-ce qui t’arrive ? Tu dis rien.\nTu fais la tronche ou quoi ?"
-  en: "What's wrong with you? Why aren't you\nsaying anything, are you sulking or what?"
+  en: "What’s wrong with you? Why aren’t you\nsaying anything, are you sulking or what?"
 
 - start: "018701" # 045-indien 018684 + 17/33
   end:   "018748" # 045-indien 018717 + 31/139
@@ -1224,7 +1225,7 @@ subtitles:
 - start: "018869" # 045-indien 018856 + 13/90
   end:   "018959" # 045-indien 018946 + 13/103
   fr: "Parce que si on réfléchit bien,\nje suis un vrai démocrate."
-  en: "Because if you really think about\nit, me, I'm a true democrat."
+  en: "Because if you really think about\nit, me, I’m a true democrat."
 
 - start: "018961" # 045-indien 018946 + 15/103
   end:   "019066" # 045-indien 019049 + 17/176
@@ -1233,7 +1234,7 @@ subtitles:
 
 - start: "019068" # 045-indien 019049 + 19/176
   end:   "019100" # 045-indien 019049 + 51/176
-  en: "That's right."
+  en: "That’s right."
 
 - start: "019077" # 045-indien 019049 + 28/176
   end:   "019197" # 045-indien 019049 + 148/176
@@ -1251,7 +1252,7 @@ subtitles:
 - start: "019309" # 045-indien 019278 + 31/185
   end:   "019413" # 045-indien 019278 + 135/185
   fr: "Il a fait justicier dans la ville,\nmais là il a fini de frimer."
-  en: "After that, he became a vigilante in the\ncity. But today, he's done showing off."
+  en: "After that, he became a vigilante in the\ncity. But today, he’s done showing off."
 
 - start: "019415" # 045-indien 019278 + 137/185
   end:   "019493" # 045-indien 019463 + 30/272
@@ -1260,7 +1261,7 @@ subtitles:
 
 - start: "019509" # 045-indien 019463 + 46/272
   end:   "019586" # 045-indien 019463 + 123/272
-  en: "Pfft! Tell me, your friend Jacques's\nnumber, is it the one written here?"
+  en: "Pfft! Tell me, your friend Jacques’s\nnumber, is it the one written here?"
 
 - start: "019527" # 045-indien 019463 + 64/272
   end:   "019622" # 045-indien 019463 + 159/272
@@ -1273,7 +1274,7 @@ subtitles:
 - start: "019615" # 045-indien 019463 + 152/272
   end:   "019677" # 045-indien 019463 + 214/272
   fr: "Je vais le donner à mes collègues.\nIl faut qu’on l’interroge."
-  en: "I'll give it to my colleagues.\nWe have to interview him."
+  en: "I’ll give it to my colleagues.\nWe have to interview him."
 
 - start: "019722" # 045-indien 019463 + 259/272
   end:   "019747" # 050-jacques 019735 + 12/656
@@ -1285,11 +1286,11 @@ subtitles:
 
 - start: "019749" # 050-jacques 019735 + 14/656
   end:   "019828" # 050-jacques 019735 + 93/656
-  en: "Grab some paper, I'm going to give you\nthe number of some guy named Jacques,"
+  en: "Grab some paper, I’m going to give you\nthe number of some guy named Jacques,"
 
 - start: "019830" # 050-jacques 019735 + 95/656
   end:   "020182" # 050-jacques 019735 + 447/656
-  en: "we should interview him. So it's 19 94\n0 18 13 24 32 49 26 24 40 4 16 70933,"
+  en: "we should interview him. So it’s 19 94\n0 18 13 24 32 49 26 24 40 4 16 70933,"
 
 - start: "019854" # 050-jacques 019735 + 119/656
   end:   "019996" # 050-jacques 019735 + 261/656
@@ -1305,7 +1306,7 @@ subtitles:
 
 - start: "020206" # 050-jacques 019735 + 471/656
   end:   "020289" # 050-jacques 019735 + 554/656
-  en: "16 minus 4, uh, careful, there's a trick…"
+  en: "16 minus 4, uh, careful, there’s a trick…"
 
 - start: "020206" # 050-jacques 019735 + 471/656
   end:   "020354" # 050-jacques 019735 + 619/656
@@ -1313,7 +1314,7 @@ subtitles:
 
 - start: "020291" # 050-jacques 019735 + 556/656
   end:   "020366" # 050-jacques 019735 + 631/656
-  en: "16 minus 4, 12. Right, uh,\nthanks, we'll call him. <i>Ciao</i>."
+  en: "16 minus 4, 12. Right, uh,\nthanks, we’ll call him. <i>Ciao</i>."
 
 - start: "020368" # 050-jacques 019735 + 633/656
   end:   "020405" # 050-jacques 020391 + 14/709
@@ -1322,7 +1323,7 @@ subtitles:
 
 - start: "020601" # 050-jacques 020391 + 210/709
   end:   "020641" # 050-jacques 020391 + 250/709
-  en: "Hello, you've reached Steven,"
+  en: "Hello, you’ve reached Steven,"
 
 - start: "020609" # 050-jacques 020391 + 218/709
   end:   "020753" # 050-jacques 020391 + 362/709
@@ -1330,21 +1331,21 @@ subtitles:
 
 - start: "020643" # 050-jacques 020391 + 252/709
   end:   "020759" # 050-jacques 020391 + 368/709
-  en: "I'm not here, but you can leave a message\nafter the beep. Thank you, goodbye."
+  en: "I’m not here, but you can leave a message\nafter the beep. Thank you, goodbye."
 
 - start: "020761" # 050-jacques 020391 + 370/709
   end:   "020840" # 050-jacques 020391 + 449/709
   fr: "J’ai eu un coup de fil de Dave.\nTiens, le numéro de Jacques."
-  en: "I just got a phone call from Dave.\nHere, it's Jacques's number."
+  en: "I just got a phone call from Dave.\nHere, it’s Jacques’s number."
 
 - start: "020911" # 050-jacques 020391 + 520/709
   end:   "020982" # 050-jacques 020391 + 591/709
   fr: "Ça c’est le numéro de Jacques,\nje l’ai trouvé aux archives."
-  en: "Here, look, this is Jacques's number.\nI found it in the archives."
+  en: "Here, look, this is Jacques’s number.\nI found it in the archives."
 
 - start: "020984" # 050-jacques 020391 + 593/709
   end:   "021093" # 050-jacques 020391 + 702/709
-  en: "The number Dave gave you is bullshit.\nHe's really starting to piss me off, Dave."
+  en: "The number Dave gave you is bullshit.\nHe’s really starting to piss me off, Dave."
 
 - start: "020992" # 050-jacques 020391 + 601/709
   end:   "021069" # 050-jacques 020391 + 678/709
@@ -1357,12 +1358,12 @@ subtitles:
 - start: "021095" # 050-jacques 020391 + 704/709
   end:   "021171" # 050-jacques 021100 + 71/102
   fr: "Ce qui me fait chier\nc’est les effets spéciaux minables."
-  en: "What pisses me off is the crappy special\neffects. I can't stand them anymore."
+  en: "What pisses me off is the crappy special\neffects. I can’t stand them anymore."
 
 - start: "021173" # 050-jacques 021100 + 73/102
   end:   "021238" # 050-jacques 021202 + 36/311
   fr: "On croirait un pro des effets spéciaux."
-  en: "Oh, that's a bit harsh, you'd think\nyou were a special effects pro."
+  en: "Oh, that’s a bit harsh, you’d think\nyou were a special effects pro."
 
 - start: "021240" # 050-jacques 021202 + 38/311
   end:   "021308" # 050-jacques 021202 + 106/311
@@ -1391,7 +1392,7 @@ subtitles:
 - start: "021438" # 050-jacques 021202 + 236/311
   end:   "021525" # 050-jacques 021513 + 12/43
   fr: "— Putain je suis épaté.\n— Un dernier dring et tu appelles Jacques !"
-  en: "- Fuck, I'm impressed.\n- One last one, riiing! Now, call Jacques."
+  en: "- Fuck, I’m impressed.\n- One last one, riiing! Now, call Jacques."
 
 - start: "021540" # 050-jacques 021513 + 27/43
   end:   "021585" # 050-jacques 021556 + 29/120
@@ -1408,7 +1409,7 @@ subtitles:
 
 - start: "021676" # 050-jacques 021556 + 120/120
   end:   "021735" # 050-jacques 021676 + 59/131
-  en: "… I'm calling because I'm\ninvestigating George Abitbol"
+  en: "… I’m calling because I’m\ninvestigating George Abitbol"
 
 - start: "021682" # 050-jacques 021676 + 6/131
   end:   "021794" # 050-jacques 021676 + 118/131
@@ -1416,7 +1417,7 @@ subtitles:
 
 - start: "021737" # 050-jacques 021676 + 61/131
   end:   "021817" # 050-jacques 021807 + 10/146
-  en: "and I'd very much like to get\nyour testimony. It's fine!"
+  en: "and I’d very much like to get\nyour testimony. It’s fine!"
 
 - start: "021801" # 050-jacques 021676 + 125/131
   end:   "021836" # 050-jacques 021807 + 29/146
@@ -1424,7 +1425,7 @@ subtitles:
 
 - start: "021847" # 050-jacques 021807 + 40/146
   end:   "021912" # 050-jacques 021807 + 105/146
-  en: "Listen, don't take this as\nany ill will on my part,"
+  en: "Listen, don’t take this as\nany ill will on my part,"
 
 - start: "021852" # 050-jacques 021807 + 45/146
   end:   "022012" # 050-jacques 021953 + 59/201
@@ -1432,11 +1433,11 @@ subtitles:
 
 - start: "021914" # 050-jacques 021807 + 107/146
   end:   "021966" # 050-jacques 021953 + 13/201
-  en: "but I must tell you that I don't have…"
+  en: "but I must tell you that I don’t have…"
 
 - start: "021968" # 050-jacques 021953 + 15/201
   end:   "022071" # 050-jacques 021953 + 118/201
-  en: "… much time. So for George Abitbol,\nI'm willing to make an effort."
+  en: "… much time. So for George Abitbol,\nI’m willing to make an effort."
 
 - start: "022018" # 050-jacques 021953 + 65/201
   end:   "022138" # 050-jacques 021953 + 185/201
@@ -1444,16 +1445,16 @@ subtitles:
 
 - start: "022073" # 050-jacques 021953 + 120/201
   end:   "022123" # 050-jacques 021953 + 170/201
-  en: "But don't take me for a sucker."
+  en: "But don’t take me for a sucker."
 
 - start: "022147" # 050-jacques 021953 + 194/201
   end:   "022255" # 050-jacques 022154 + 101/236
   fr: "Merci, vous êtes très gentil. Attention,\nj’ai bien dit gentil, pas homosexuel."
-  en: "Thank you, you're very nice. Mind you,\nI said nice, I didn't say homosexual, huh."
+  en: "Thank you, you’re very nice. Mind you,\nI said nice, I didn’t say homosexual, huh."
 
 - start: "022257" # 050-jacques 022154 + 103/236
   end:   "022327" # 050-jacques 022154 + 173/236
-  en: "I said nice because in\nHugues's testimony it says that"
+  en: "I said nice because in\nHugues’s testimony it says that"
 
 - start: "022266" # 050-jacques 022154 + 112/236
   end:   "022381" # 050-jacques 022154 + 227/236
@@ -1461,7 +1462,7 @@ subtitles:
 
 - start: "022329" # 050-jacques 022154 + 175/236
   end:   "022376" # 050-jacques 022154 + 222/236
-  en: "you left for George's\ntown after receiving…"
+  en: "you left for George’s\ntown after receiving…"
 
 - start: "022378" # 050-jacques 022154 + 224/236
   end:   "022431" # 050-jacques 022390 + 41/138
@@ -1524,7 +1525,7 @@ subtitles:
 
 - start: "023052" # 050-jacques 022971 + 81/270
   end:   "023178" # 050-jacques 022971 + 207/270
-  en: "Oh, you're tiring, what now?\nYou never stop complaining!"
+  en: "Oh, you’re tiring, what now?\nYou never stop complaining!"
 
 - start: "023064" # 050-jacques 022971 + 93/270
   end:   "023152" # 050-jacques 022971 + 181/270
@@ -1536,7 +1537,7 @@ subtitles:
 
 - start: "023180" # 050-jacques 022971 + 209/270
   end:   "023211" # 050-jacques 022971 + 240/270
-  en: "I'm hungry."
+  en: "I’m hungry."
 
 - start: "023235" # 050-jacques 022971 + 264/270
   end:   "023272" # 050-jacques 023241 + 31/128
@@ -1548,7 +1549,7 @@ subtitles:
 
 - start: "023274" # 050-jacques 023241 + 33/128
   end:   "023377" # 050-jacques 023369 + 8/119
-  en: "just a few more kilometers\nand we'll be at a nice inn."
+  en: "just a few more kilometers\nand we’ll be at a nice inn."
 
 - start: "023456" # 050-jacques 023369 + 87/119
   end:   "023486" # 050-jacques 023369 + 117/119
@@ -1566,7 +1567,7 @@ subtitles:
 
 - start: "023656" # 050-jacques 023639 + 17/254
   end:   "023703" # 050-jacques 023639 + 64/254
-  en: "I'm sorry to interrupt\nyou, but this episode"
+  en: "I’m sorry to interrupt\nyou, but this episode"
 
 - start: "023705" # 050-jacques 023639 + 66/254
   end:   "023745" # 050-jacques 023639 + 106/254
@@ -1600,7 +1601,7 @@ subtitles:
 - start: "024183" # 050-jacques 024142 + 41/175
   end:   "024315" # 050-jacques 024142 + 173/175
   fr: "Dino, mon pauvre ami.\nÇa n’a pas l’air d’aller bien fort."
-  en: "Well, Dino, my poor friend!\nYou don't look too good."
+  en: "Well, Dino, my poor friend!\nYou don’t look too good."
 
 - start: "024372" # 050-jacques 024317 + 55/196
   end:   "024465" # 050-jacques 024317 + 148/196
@@ -1615,11 +1616,11 @@ subtitles:
 - start: "024549" # 050-jacques 024513 + 36/407
   end:   "024653" # 050-jacques 024513 + 140/407
   fr: "Ça va plus du tout.\nJ’ai plus envie de boire ni de manger."
-  en: "I'm not okay at all. I don't feel\nlike drinking or eating anymore."
+  en: "I’m not okay at all. I don’t feel\nlike drinking or eating anymore."
 
 - start: "024702" # 050-jacques 024513 + 189/407
   end:   "024802" # 050-jacques 024513 + 289/407
-  en: "I don't feel like combing my hair.\nI'm borderline <i>nervous breakdown</i>."
+  en: "I don’t feel like combing my hair.\nI’m borderline <i>nervous breakdown</i>."
 
 - start: "024708" # 050-jacques 024513 + 195/407
   end:   "024761" # 050-jacques 024513 + 248/407
@@ -1632,22 +1633,22 @@ subtitles:
 - start: "024839" # 050-jacques 024513 + 326/407
   end:   "024918" # 050-jacques 024513 + 405/407
   fr: "Et puis merde !\nJ’ai même plus envie de me laver."
-  en: "Bah, screw it, I don't even\nfeel like washing anymore!"
+  en: "Bah, screw it, I don’t even\nfeel like washing anymore!"
 
 - start: "024920" # 050-jacques 024513 + 407/407
   end:   "024979" # 050-jacques 024961 + 18/185
   fr: "C’est pas à cause de George,\nquand même ?"
-  en: "Don't tell me it's\nbecause of George, though?"
+  en: "Don’t tell me it’s\nbecause of George, though?"
 
 - start: "024981" # 050-jacques 024961 + 20/185
   end:   "025144" # 050-jacques 024961 + 183/185
   fr: "Vous pouvez pas savoir.\nIl est devenu insupportable."
-  en: "George? You can't imagine.\nHe's become unbearable."
+  en: "George? You can’t imagine.\nHe’s become unbearable."
 
 - start: "025146" # 050-jacques 024961 + 185/185
   end:   "025209" # 050-jacques 025146 + 63/64
   fr: "C’est pas une raison pour\nplus vous laver les joues."
-  en: "That's no reason to stop washing\nyour cheeks, are you sick?"
+  en: "That’s no reason to stop washing\nyour cheeks, are you sick?"
 
 - start: "025211" # 050-jacques 025210 + 1/130
   end:   "025247" # 050-jacques 025210 + 37/130
@@ -1659,7 +1660,7 @@ subtitles:
 
 - start: "025249" # 050-jacques 025210 + 39/130
   end:   "025353" # 050-jacques 025340 + 13/165
-  en: "What I'm stopping is the pins,\nman. It's not fun anymore."
+  en: "What I’m stopping is the pins,\nman. It’s not fun anymore."
 
 - start: "025324" # 050-jacques 025210 + 114/130
   end:   "025379" # 050-jacques 025340 + 39/165
@@ -1696,11 +1697,11 @@ subtitles:
 
 - start: "025736" # 050-jacques 025677 + 59/148
   end:   "025823" # 050-jacques 025677 + 146/148
-  en: "I've had it for a while, and\nit's not a queer's collection!"
+  en: "I’ve had it for a while, and\nit’s not a queer’s collection!"
 
 - start: "025825" # 050-jacques 025677 + 148/148
   end:   "025876" # 050-jacques 025825 + 51/53
-  en: "Except this one I don't know. Sheraf."
+  en: "Except this one I don’t know. Sheraf."
 
 - start: "025836" # 050-jacques 025825 + 11/53
   end:   "025923" # 050-jacques 025878 + 45/194
@@ -1712,7 +1713,7 @@ subtitles:
 
 - start: "025914" # 050-jacques 025878 + 36/194
   end:   "026070" # 050-jacques 025878 + 192/194
-  en: "Sheraf. You don't know Sheraf?\nIt's a band, they were <i>numéro un</i>."
+  en: "Sheraf. You don’t know Sheraf?\nIt’s a band, they were <i>numéro un</i>."
 
 - start: "025929" # 050-jacques 025878 + 51/194
   end:   "026004" # 050-jacques 025878 + 126/194
@@ -1725,7 +1726,7 @@ subtitles:
 - start: "026080" # 050-jacques 026072 + 8/83
   end:   "026182" # 050-jacques 026155 + 27/178
   fr: "C’est pas une raison pour vous\nlaisser aller et ressembler à une larve."
-  en: "That's no reason to let yourself\ngo and look like a slug."
+  en: "That’s no reason to let yourself\ngo and look like a slug."
 
 - start: "026176" # 050-jacques 026155 + 21/178
   end:   "026343" # 050-jacques 026333 + 10/43
@@ -1737,11 +1738,11 @@ subtitles:
 
 - start: "026252" # 050-jacques 026155 + 97/178
   end:   "026331" # 050-jacques 026155 + 176/178
-  en: "Look, I've wrecked my hands, me,\nwith this damn stupid pin collection."
+  en: "Look, I’ve wrecked my hands, me,\nwith this damn stupid pin collection."
 
 - start: "026333" # 050-jacques 026155 + 178/178
   end:   "026374" # 050-jacques 026333 + 41/43
-  en: "Right, uh, I'm off. Thanks for the pins."
+  en: "Right, uh, I’m off. Thanks for the pins."
 
 - start: "026349" # 050-jacques 026333 + 16/43
   end:   "026444" # 050-jacques 026376 + 68/155
@@ -1749,19 +1750,19 @@ subtitles:
 
 - start: "026376" # 050-jacques 026333 + 43/43
   end:   "026428" # 050-jacques 026376 + 52/155
-  en: "And don't you worry, uh,\neverything will work out."
+  en: "And don’t you worry, uh,\neverything will work out."
 
 - start: "026430" # 050-jacques 026376 + 54/155
   end:   "026475" # 050-jacques 026376 + 99/155
-  en: "And as we say back home, <i>l'chaim</i>!"
+  en: "And as we say back home, <i>l’chaim</i>!"
 
 - start: "026451" # 050-jacques 026376 + 75/155
   end:   "026538" # 050-jacques 026531 + 7/124
-  fr: "— Comme on dit chez nous, Lehaïm !\n— Lehaïm."
+  fr: "— Comme on dit chez nous, lehaïm !\n— Lehaïm."
 
 - start: "026477" # 050-jacques 026376 + 101/155
   end:   "026502" # 050-jacques 026376 + 126/155
-  en: "<i>L'chaim</i>!"
+  en: "<i>L’chaim</i>!"
 
 - start: "026646" # 050-jacques 026531 + 115/124
   end:   "026671" # 050-jacques 026655 + 16/64
@@ -1776,7 +1777,7 @@ subtitles:
 - start: "026827" # 050-jacques 026719 + 108/226
   end:   "026890" # 050-jacques 026719 + 171/226
   fr: "C’est pas banal."
-  en: "Well! Well, that's not\nsomething you see every day."
+  en: "Well! Well, that’s not\nsomething you see every day."
 
 - start: "026955" # 050-jacques 026945 + 10/459
   end:   "027012" # 050-jacques 026945 + 67/459
@@ -1788,7 +1789,7 @@ subtitles:
 
 - start: "027014" # 050-jacques 026945 + 69/459
   end:   "027072" # 050-jacques 026945 + 127/459
-  en: "Everybody's on our backs\nand we're not even queer."
+  en: "Everybody’s on our backs\nand we’re not even queer."
 
 - start: "027064" # 050-jacques 026945 + 119/459
   end:   "027122" # 050-jacques 026945 + 177/459
@@ -1801,7 +1802,7 @@ subtitles:
 - start: "027183" # 050-jacques 026945 + 238/459
   end:   "027255" # 050-jacques 026945 + 310/459
   fr: "T’inquiète pas, dès demain\nje vais voir George."
-  en: "Don't worry, I'll go see him\nfirst thing tomorrow, George."
+  en: "Don’t worry, I’ll go see him\nfirst thing tomorrow, George."
 
 - start: "027331" # 050-jacques 026945 + 386/459
   end:   "027374" # 050-jacques 026945 + 429/459
@@ -1825,7 +1826,7 @@ subtitles:
 
 - start: "027646" # 050-jacques 027597 + 49/49
   end:   "027770" # 050-jacques 027646 + 124/132
-  en: "Just because I'm nice, people often\ntake me for a dimwad. So be it."
+  en: "Just because I’m nice, people often\ntake me for a dimwad. So be it."
 
 - start: "027713" # 050-jacques 027646 + 67/132
   end:   "027828" # 050-jacques 027820 + 8/100
@@ -1841,7 +1842,7 @@ subtitles:
 
 - start: "027835" # 050-jacques 027820 + 15/100
   end:   "027884" # 050-jacques 027820 + 64/100
-  en: "Clearly, you're not well. Let me help you."
+  en: "Clearly, you’re not well. Let me help you."
 
 - start: "027886" # 050-jacques 027820 + 66/100
   end:   "027918" # 050-jacques 027820 + 98/100
@@ -1850,11 +1851,11 @@ subtitles:
 - start: "027920" # 050-jacques 027820 + 100/100
   end:   "027971" # 050-jacques 027967 + 4/140
   fr: "Vous refusez le dialogue ?"
-  en: "Oh, what's this, you refuse dialogue?"
+  en: "Oh, what’s this, you refuse dialogue?"
 
 - start: "027973" # 050-jacques 027967 + 6/140
   end:   "028049" # 050-jacques 027967 + 82/140
-  en: "Exactly, I don't want us to talk.\nI want you to leave town."
+  en: "Exactly, I don’t want us to talk.\nI want you to leave town."
 
 - start: "027987" # 050-jacques 027967 + 20/140
   end:   "028112" # 050-jacques 028107 + 5/42
@@ -1862,7 +1863,7 @@ subtitles:
 
 - start: "028051" # 050-jacques 027967 + 84/140
   end:   "028105" # 050-jacques 027967 + 138/140
-  en: "You'd better get lost before nine o'clock."
+  en: "You’d better get lost before nine o’clock."
 
 - start: "028107" # 050-jacques 027967 + 140/140
   end:   "028147" # 050-jacques 028107 + 40/42
@@ -1874,7 +1875,7 @@ subtitles:
 
 - start: "028149" # 050-jacques 028107 + 42/42
   end:   "028213" # 050-jacques 028149 + 64/202
-  en: "You wouldn't by any chance be\ntaking me for a fool, would you?"
+  en: "You wouldn’t by any chance be\ntaking me for a fool, would you?"
 
 - start: "028215" # 050-jacques 028149 + 66/202
   end:   "028259" # 050-jacques 028149 + 110/202
@@ -1903,7 +1904,7 @@ subtitles:
 
 - start: "028550" # 055-standoff 028483 + 67/72
   end:   "028596" # 055-standoff 028555 + 41/95
-  en: "Staying in town despite George's threats,"
+  en: "Staying in town despite George’s threats,"
 
 - start: "028563" # 055-standoff 028555 + 8/95
   end:   "028658" # 055-standoff 028650 + 8/130
@@ -1915,7 +1916,7 @@ subtitles:
 
 - start: "028654" # 055-standoff 028650 + 4/130
   end:   "028719" # 055-standoff 028650 + 69/130
-  en: "Hey, OK, that's enough,\nalright? That's a rumor."
+  en: "Hey, OK, that’s enough,\nalright? That’s a rumor."
 
 - start: "028664" # 055-standoff 028650 + 14/130
   end:   "028789" # 055-standoff 028780 + 9/46
@@ -1923,12 +1924,12 @@ subtitles:
 
 - start: "028721" # 055-standoff 028650 + 71/130
   end:   "028781" # 055-standoff 028780 + 1/46
-  en: "I've never been a homosexual,\nlet alone a pederast."
+  en: "I’ve never been a homosexual,\nlet alone a pederast."
 
 - start: "028783" # 055-standoff 028780 + 3/46
   end:   "028837" # 055-standoff 028826 + 11/97
   fr: "C’est fou que vous ayez\ntant de complexes."
-  en: "It's crazy that you have so many hang-ups."
+  en: "It’s crazy that you have so many hang-ups."
 
 - start: "029002" # 055-standoff 028992 + 10/38
   end:   "029102" # 055-standoff 029092 + 10/70
@@ -1936,16 +1937,16 @@ subtitles:
 
 - start: "029004" # 055-standoff 028992 + 12/38
   end:   "029037" # 055-standoff 029030 + 7/62
-  en: "Come on, just say you're queer!"
+  en: "Come on, just say you’re queer!"
 
 - start: "029039" # 055-standoff 029030 + 9/62
   end:   "029096" # 055-standoff 029092 + 4/70
-  en: "Admit it, you're getting all embarrassed."
+  en: "Admit it, you’re getting all embarrassed."
 
 - start: "029098" # 055-standoff 029092 + 6/70
   end:   "029162" # 055-standoff 029092 + 70/70
   fr: "Et quand bien même,\nje vois pas ce que ça change."
-  en: "And even if I were gay, I don't\nsee what difference it makes."
+  en: "And even if I were gay, I don’t\nsee what difference it makes."
 
 - start: "029164" # 055-standoff 029162 + 2/34
   end:   "029210" # 055-standoff 029196 + 14/144
@@ -1954,7 +1955,7 @@ subtitles:
 
 - start: "029359" # 055-standoff 029340 + 19/195
   end:   "029484" # 055-standoff 029340 + 144/195
-  en: "Be ready. It's almost time. Cigarette?"
+  en: "Be ready. It’s almost time. Cigarette?"
 
 - start: "029363" # 055-standoff 029340 + 23/195
   end:   "029438" # 055-standoff 029340 + 98/195
@@ -1967,35 +1968,35 @@ subtitles:
 - start: "029722" # 055-standoff 029650 + 72/72
   end:   "029780" # 055-standoff 029772 + 8/27
   fr: "Très bien, je vais\ntout vous dire, puisque…"
-  en: "Right, very well, I'll\ntell you everything since…"
+  en: "Right, very well, I’ll\ntell you everything since…"
 
 - start: "029816" # 055-standoff 029799 + 17/53
   end:   "029869" # 055-standoff 029852 + 17/84
   fr: "Oh ! Il est 9h."
-  en: "Oh! It's nine o'clock!"
+  en: "Oh! It’s nine o’clock!"
 
 - start: "029896" # 055-standoff 029852 + 44/84
   end:   "029923" # 055-standoff 029852 + 71/84
-  en: "Nine o'clock!"
+  en: "Nine o’clock!"
 
 - start: "030332" # 055-standoff 030284 + 48/48
   end:   "030381" # 055-standoff 030374 + 7/110
   fr: "Il est déjà 9h, là ?"
-  en: "It's already nine o'clock?"
+  en: "It’s already nine o’clock?"
 
 - start: "030398" # 055-standoff 030374 + 24/110
   end:   "030454" # 055-standoff 030374 + 80/110
   fr: "Sur mon front y’a pas\nmarqué radio-réveil."
-  en: "It doesn't say \"clock\nradio\" on my forehead."
+  en: "It doesn’t say \"clock\nradio\" on my forehead."
 
 - start: "030544" # 055-standoff 030534 + 10/91
   end:   "030604" # 055-standoff 030534 + 70/91
   fr: "À part ça, vous avez la classe !"
-  en: "Apart from that, you've got class!"
+  en: "Apart from that, you’ve got class!"
 
 - start: "030625" # 055-standoff 030534 + 91/91
   end:   "030743" # 055-standoff 030725 + 18/65
-  en: "I'll show you class. Fucking zen. Nardine."
+  en: "I’ll show you class. Fucking zen. Nardine."
 
 - start: "030640" # 055-standoff 030625 + 15/100
   end:   "030685" # 055-standoff 030625 + 60/100
@@ -2008,7 +2009,7 @@ subtitles:
 - start: "030837" # 055-standoff 030822 + 15/95
   end:   "030931" # 055-standoff 030917 + 14/105
   fr: "Où nous mène la folie des hommes ?\nOn court droit à notre perte."
-  en: "Where the madness of men leads us.\nWe're running straight to our doom."
+  en: "Where the madness of men leads us.\nWe’re running straight to our doom."
 
 - start: "030933" # 055-standoff 030917 + 16/105
   end:   "031020" # 055-standoff 030917 + 103/105
@@ -2025,11 +2026,11 @@ subtitles:
 
 - start: "031061" # 055-standoff 031022 + 39/130
   end:   "031170" # 055-standoff 031152 + 18/104
-  en: "I'm not the only queer, there's\nanother one and his name is George!"
+  en: "I’m not the only queer, there’s\nanother one and his name is George!"
 
 - start: "031172" # 055-standoff 031152 + 20/104
   end:   "031254" # 055-standoff 031152 + 102/104
-  en: "That's it, keep talking,\nkeep talking. Bastard!"
+  en: "That’s it, keep talking,\nkeep talking. Bastard!"
 
 - start: "031174" # 055-standoff 031152 + 22/104
   end:   "031231" # 055-standoff 031152 + 79/104
@@ -2047,12 +2048,12 @@ subtitles:
 - start: "031315" # 055-standoff 031307 + 8/72
   end:   "031354" # 055-standoff 031307 + 47/72
   fr: "— Ça il va le payer !\n— Ouais."
-  en: "- He's gonna pay for that!\n- Yeah."
+  en: "- He’s gonna pay for that!\n- Yeah."
 
 - start: "031514" # 055-standoff 031502 + 12/101
   end:   "031582" # 055-standoff 031502 + 80/101
   fr: "Il devait être nerveux, le George,\npour s’énerver comme ça."
-  en: "He must've been nervous, that George,\nto get worked up like that."
+  en: "He must’ve been nervous, that George,\nto get worked up like that."
 
 - start: "031584" # 055-standoff 031502 + 82/101
   end:   "031635" # 055-standoff 031603 + 32/219
@@ -2127,12 +2128,12 @@ subtitles:
 - start: "032316" # 055-standoff 032293 + 23/111
   end:   "032413" # 055-standoff 032404 + 9/230
   fr: "Il fallait y penser avant, au lieu de\nvenir pleurer dans ma chambre."
-  en: "You should've thought of that before,\ninstead of coming to cry in my bedroom."
+  en: "You should’ve thought of that before,\ninstead of coming to cry in my bedroom."
 
 - start: "032438" # 055-standoff 032404 + 34/230
   end:   "032538" # 055-standoff 032404 + 134/230
-  fr: "C'est vrai, cest minable.\nC’est tout moi, ça."
-  en: "Yeah, it's true, it's pathetic.\nThat's me all over."
+  fr: "C’est vrai, cest minable.\nC’est tout moi, ça."
+  en: "Yeah, it’s true, it’s pathetic.\nThat’s me all over."
 
 - start: "032559" # 055-standoff 032404 + 155/230
   end:   "032646" # 055-standoff 032634 + 12/88
@@ -2158,11 +2159,11 @@ subtitles:
   end:   "033066" # 055-standoff 033041 + 25/361
   style: italics
   fr: "Vous êtes drôlement gentil, vous."
-  en: "Say, you're awfully nice, you."
+  en: "Say, you’re awfully nice, you."
 
 - start: "033068" # 055-standoff 033041 + 27/361
   end:   "033145" # 055-standoff 033041 + 104/361
-  en: "Stop saying that.\nI'm not nice, it's not true."
+  en: "Stop saying that.\nI’m not nice, it’s not true."
 
 - start: "033086" # 055-standoff 033041 + 45/361
   end:   "033113" # 055-standoff 033041 + 72/361
@@ -2170,12 +2171,12 @@ subtitles:
 
 - start: "033119" # 055-standoff 033041 + 78/361
   end:   "033140" # 055-standoff 033041 + 99/361
-  fr: "Je ne suis pas gentil, c'est pas vrai."
+  fr: "Je ne suis pas gentil, c’est pas vrai."
 
 - start: "033147" # 055-standoff 033041 + 106/361
   end:   "033223" # 055-standoff 033041 + 182/361
-  fr: "Quand je m'énerve je me mets dans des\nétats dingues, je suis méconnaissable."
-  en: "When I get angry, I get into\ncrazy states. I'm unrecognizable."
+  fr: "Quand je m’énerve je me mets dans des\nétats dingues, je suis méconnaissable."
+  en: "When I get angry, I get into\ncrazy states. I’m unrecognizable."
 
 - start: "033225" # 055-standoff 033041 + 184/361
   end:   "033273" # 055-standoff 033041 + 232/361
@@ -2206,7 +2207,7 @@ subtitles:
 
 - start: "033460" # 060-dino 033402 + 58/317
   end:   "033551" # 060-dino 033402 + 149/317
-  en: "Well, if I'm a journalist it's obviously\nto be famous. Me, I want to be known."
+  en: "Well, if I’m a journalist it’s obviously\nto be famous. Me, I want to be known."
 
 - start: "033481" # 060-dino 033402 + 79/317
   end:   "033548" # 060-dino 033402 + 146/317
@@ -2218,7 +2219,7 @@ subtitles:
 
 - start: "033553" # 060-dino 033402 + 151/317
   end:   "033656" # 060-dino 033402 + 254/317
-  en: "You know why? To bang chicks. When\nyou're famous, you bang loads of chicks."
+  en: "You know why? To bang chicks. When\nyou’re famous, you bang loads of chicks."
 
 - start: "033588" # 060-dino 033402 + 186/317
   end:   "033600" # 060-dino 033402 + 198/317
@@ -2240,7 +2241,7 @@ subtitles:
 
 - start: "033827" # 060-dino 033719 + 108/445
   end:   "033944" # 060-dino 033719 + 225/445
-  en: "But the food, I don't see what you mean.\nWhat exactly would you want to eat?"
+  en: "But the food, I don’t see what you mean.\nWhat exactly would you want to eat?"
 
 - start: "033849" # 060-dino 033719 + 130/445
   end:   "033880" # 060-dino 033719 + 161/445
@@ -2253,11 +2254,11 @@ subtitles:
 - start: "033984" # 060-dino 033719 + 265/445
   end:   "034038" # 060-dino 033719 + 319/445
   fr: "Ben je sais pas,\npar exemple une quiche lorraine."
-  en: "Well, I don't know, for\nexample a quiche Lorraine."
+  en: "Well, I don’t know, for\nexample a quiche Lorraine."
 
 - start: "034040" # 060-dino 033719 + 321/445
   end:   "034074" # 060-dino 033719 + 355/445
-  en: "- An <i>ouiche</i>.\n- What?"
+  en: "- A <i>ouiche</i>.\n- What?"
 
 - start: "034048" # 060-dino 033719 + 329/445
   end:   "034072" # 060-dino 033719 + 353/445
@@ -2269,7 +2270,7 @@ subtitles:
 
 - start: "034076" # 060-dino 033719 + 357/445
   end:   "034136" # 060-dino 033719 + 417/445
-  en: "- It's \"<i>ouiche</i> Lorraine\".\n- Are you sure?"
+  en: "- It’s \"<i>ouiche</i> Lorraine\".\n- Are you sure?"
 
 - start: "034088" # 060-dino 033719 + 369/445
   end:   "034112" # 060-dino 033719 + 393/445
@@ -2292,7 +2293,7 @@ subtitles:
 - start: "034403" # 060-dino 034164 + 239/523
   end:   "034477" # 060-dino 034164 + 313/523
   fr: "On va voir Dino, le mec\nqui a écrit la lettre à Jacques."
-  en: "Well, we're going to see Dino, the\nguy who wrote the letter to Jacques."
+  en: "Well, we’re going to see Dino, the\nguy who wrote the letter to Jacques."
 
 - start: "034479" # 060-dino 034164 + 315/523
   end:   "034527" # 060-dino 034164 + 363/523
@@ -2319,7 +2320,7 @@ subtitles:
 - start: "034640" # 060-dino 034164 + 476/523
   end:   "034710" # 060-dino 034687 + 23/170
   fr: "Je sais pas toi,\nmais moi le mystère s’épaissit."
-  en: "I don't know about you, but for\nme the mystery is thickening."
+  en: "I don’t know about you, but for\nme the mystery is thickening."
 
 - start: "034712" # 060-dino 034687 + 25/170
   end:   "034773" # 060-dino 034687 + 86/170
@@ -2328,18 +2329,18 @@ subtitles:
 
 - start: "034775" # 060-dino 034687 + 88/170
   end:   "034870" # 060-dino 034857 + 13/45
-  fr: "D'ailleurs, il faut pas rester debout,\nasseyez-vous, mettez-vous à l’aise."
-  en: "And besides, you shouldn't stand,\nsit down, make yourselves comfortable."
+  fr: "D’ailleurs, il faut pas rester debout,\nasseyez-vous, mettez-vous à l’aise."
+  en: "And besides, you shouldn’t stand,\nsit down, make yourselves comfortable."
 
 - start: "034872" # 060-dino 034857 + 15/45
   end:   "034908" # 060-dino 034902 + 6/60
   fr: "Merci Monsieur, c’est très gentil."
-  en: "Thank you, Sir, that's very kind."
+  en: "Thank you, Sir, that’s very kind."
 
 - start: "034910" # 060-dino 034902 + 8/60
   end:   "034960" # 060-dino 034902 + 58/60
   fr: "C’est une leçon de savoir-vivre."
-  en: "Now that's a lesson in good manners."
+  en: "Now that’s a lesson in good manners."
 
 - start: "034968" # 060-dino 034962 + 6/83
   end:   "034997" # 060-dino 034962 + 35/83
@@ -2347,7 +2348,7 @@ subtitles:
 
 - start: "034976" # 060-dino 034962 + 14/83
   end:   "035065" # 060-dino 035045 + 20/233
-  en: "It's only natural. But tell me\ninstead what I can do for you."
+  en: "It’s only natural. But tell me\ninstead what I can do for you."
 
 - start: "034998" # 060-dino 034962 + 36/83
   end:   "035062" # 060-dino 035045 + 17/233
@@ -2356,7 +2357,7 @@ subtitles:
 - start: "035067" # 060-dino 035045 + 22/233
   end:   "035152" # 060-dino 035045 + 107/233
   fr: "Nous sommes journalistes. Nous\nvoudrions savoir où vous avez connu…"
-  en: "Yes, so here it is. We're journalists\nand we'd like to know where you met…"
+  en: "Yes, so here it is. We’re journalists\nand we’d like to know where you met…"
 
 - start: "035154" # 060-dino 035045 + 109/233
   end:   "035225" # 060-dino 035045 + 180/233
@@ -2368,31 +2369,26 @@ subtitles:
   fr: "Où j’ai connu George ?"
   en: "Where I met George?"
 
+  # This joke is hard. Opted for a deez nuts construction.
 - start: "035278" # 060-dino 035045 + 233/233
   end:   "035379" # 060-dino 035278 + 101/261
   fr: "C’est une excellente question. À la ferme."
-  en: "That's an excellent question.\nAt Shuddup Farm."
+  en: "That’s an excellent question.\nAt Shattya Farm."
 
 - start: "035381" # 060-dino 035278 + 103/261
   end:   "035417" # 060-dino 035278 + 139/261
   fr: "La ferme ? Quelle ferme ?"
-  en: "Shuddup Farm? What Shuddup Farm?"
+  en: "Shattya Farm? Who’s Shattya?"
 
 - start: "035419" # 060-dino 035278 + 141/261
-  end:   "035502" # 060-dino 035278 + 224/261
-  en: "Ah, shut up, you, dumbass, you moron.\nWhat do you want, to do our"
-
-- start: "035422" # 060-dino 035278 + 144/261
   end:   "035479" # 060-dino 035278 + 201/261
   fr: "Ah la ferme ta gueule toi,\nducon, espèce de crétin."
+  en: "Shattya fucking mouth, you dumbass, goddamn moron."
 
 - start: "035483" # 060-dino 035278 + 205/261
   end:   "035554" # 060-dino 035539 + 15/116
+  en: "What do you want, to do\nour heads in? Stupid jerk."
   fr: "Qu’est-ce que tu veux,\nnous prendre la tête, là ? Pauvre con."
-
-- start: "035504" # 060-dino 035278 + 226/261
-  end:   "035548" # 060-dino 035539 + 9/116
-  en: "heads in? Stupid jerk."
 
 - start: "035550" # 060-dino 035539 + 11/116
   end:   "035595" # 060-dino 035539 + 56/116
@@ -2407,12 +2403,12 @@ subtitles:
 - start: "035655" # 060-dino 035539 + 116/116
   end:   "035696" # 060-dino 035655 + 41/146
   fr: "Merci, c’est très agréable."
-  en: "Thanks, that's very pleasant."
+  en: "Thanks, that’s very pleasant."
 
 - start: "035698" # 060-dino 035655 + 43/146
   end:   "035808" # 060-dino 035801 + 7/218
   fr: "Non mais c’est vrai, je me fais engueuler\ndevant des journalistes qu’on connaît même pas."
-  en: "No, but really, I get yelled at in\nfront of journalists we don't even know."
+  en: "No, but really, I get yelled at in\nfront of journalists we don’t even know."
 
 - start: "035810" # 060-dino 035801 + 9/218
   end:   "035841" # 060-dino 035801 + 40/218
@@ -2435,7 +2431,7 @@ subtitles:
 
 - start: "036044" # 060-dino 036019 + 25/189
   end:   "036169" # 060-dino 036019 + 150/189
-  en: "Well, that letter, it's really very\nsimple. I had a problem with George."
+  en: "Well, that letter, it’s really very\nsimple. I had a problem with George."
 
 - start: "036114" # 060-dino 036019 + 95/189
   end:   "036211" # 060-dino 036208 + 3/235
@@ -2448,7 +2444,7 @@ subtitles:
 - start: "036223" # 060-dino 036208 + 15/235
   end:   "036296" # 060-dino 036208 + 88/235
   fr: "Mais si vous le voulez bien,\nje vais tout vous raconter depuis le début."
-  en: "But if you don't mind, I'll tell\nyou everything from the beginning."
+  en: "But if you don’t mind, I’ll tell\nyou everything from the beginning."
 
 - start: "036290" # 060-dino 036208 + 82/235
   end:   "036417" # 060-dino 036208 + 209/235
@@ -2456,16 +2452,18 @@ subtitles:
 
 - start: "036298" # 060-dino 036208 + 90/235
   end:   "036362" # 060-dino 036208 + 154/235
-  en: "You know, I'd just arrived\nfrom Italy, from Turin."
+  en: "You know, I’d just arrived\nfrom Italy, from Turin."
 
 - start: "036364" # 060-dino 036208 + 156/235
   end:   "036422" # 060-dino 036208 + 214/235
   en: "At the time I was a Juventus fan."
 
+  # Deciding on pig latin (e-may / ou-yay for me / you) because like French verlan
+  # it’s both slightly outdated and used to be a bit cool.
 - start: "036614" # 060-dino 036443 + 171/261
   end:   "036702" # 060-dino 036443 + 259/261
   fr: "OK, j’arrive !\nArrête de tirer sur oim."
-  en: "OK, I'm coming! Stop shooting at <i>em</i>."
+  en: "OK, I’m coming! Stop shooting at e-may."
 
 - start: "036730" # 060-dino 036704 + 26/49
   end:   "036762" # 060-dino 036753 + 9/80
@@ -2478,27 +2476,24 @@ subtitles:
   en: "Come here."
 
 - start: "036828" # 060-dino 036753 + 75/80
-  end:   "036910" # 060-dino 036900 + 10/104
-  fr: "Qu’est-ce que tu fous avec les bras en l’air ?\nJe t’ai dit de les lever ?"
-
-- start: "036833" # 060-dino 036753 + 80/80
   end:   "036912" # 060-dino 036900 + 12/104
+  fr: "Qu’est-ce que tu fous avec les bras en l’air ?\nJe t’ai dit de les lever ?"
   en: "Why are your arms up?\nDid I tell you to raise them?"
 
 - start: "036914" # 060-dino 036900 + 14/104
   end:   "036964" # 060-dino 036900 + 64/104
   fr: "Baisse tes bras,\nc’est moi qui les lève."
-  en: "Put your arms down, I'm\nthe one who raises them."
+  en: "Put your arms down, I’m\nthe one who raises them."
 
 - start: "036966" # 060-dino 036900 + 66/104
   end:   "037002" # 060-dino 036900 + 102/104
   fr: "Ah non,\nc’est à moi de les lever."
-  en: "Ah no, it's my turn to raise them."
+  en: "Ah no, it’s my turn to raise them."
 
 - start: "037004" # 060-dino 036900 + 104/104
   end:   "037060" # 060-dino 037055 + 5/69
   fr: "Non, c’est à moi de les lever.\nC’est moi qui décide."
-  en: "No, it's my turn to raise them.\nI'm the one who decides."
+  en: "No, it’s my turn to raise them.\nI’m the one who decides."
 
 - start: "037062" # 060-dino 037055 + 7/69
   end:   "037115" # 060-dino 037055 + 60/69
@@ -2518,17 +2513,17 @@ subtitles:
 - start: "037266" # 060-dino 037235 + 31/228
   end:   "037340" # 060-dino 037235 + 105/228
   fr: "Tout compte fait, je préfère\ngarder mon flingue. Désolé."
-  en: "All things considered, I'd\nrather keep my gun. Sorry."
+  en: "All things considered,\nI’d rather keep my gun. Sorry."
 
 - start: "037408" # 060-dino 037235 + 173/228
   end:   "037461" # 060-dino 037235 + 226/228
   fr: "Et je vais partir\navec mon cheval, vieux."
-  en: "And I'm going to leave with my horse, man."
+  en: "And I’m going to leave with my horse, man."
 
 - start: "037463" # 060-dino 037235 + 228/228
   end:   "037547" # 060-dino 037463 + 84/103
   fr: "Pas de problème, comme tu veux.\nJe vais juste le préparer pour toi."
-  en: "No problem, as you like.\nI'll just get it ready for you."
+  en: "No problem, as you like.\nI’ll just get it ready for you."
 
 - start: "037587" # 060-dino 037566 + 21/99
   end:   "037663" # 060-dino 037566 + 97/99
@@ -2543,13 +2538,13 @@ subtitles:
 - start: "037761" # 060-dino 037750 + 11/368
   end:   "037858" # 060-dino 037750 + 108/368
   fr: "Putain je me suis mal démerdé !\nPourtant, j’ai pas fait une concession !"
-  en: "Damn, I really screwed that up!\nAnd yet I didn't make a single concession!"
+  en: "Damn, I really screwed that up!\nAnd yet I didn’t make a single concession!"
 
 - start: "037876" # 060-dino 037750 + 126/368
   end:   "037951" # 060-dino 037750 + 201/368
   style: italics
   fr: "Le temps a passé…\nJe pensais ne plus jamais revoir ce type."
-  en: "Time went by… I thought I'd\nnever see that guy again,"
+  en: "Time went by… I thought I’d\nnever see that guy again,"
 
 - start: "037953" # 060-dino 037750 + 203/368
   end:   "038037" # 060-dino 037750 + 287/368
@@ -2575,24 +2570,22 @@ subtitles:
 - start: "038144" # 060-dino 038118 + 26/49
   end:   "038172" # 060-dino 038167 + 5/654
   style: italics
-  en: "… the Orlando's."
+  en: "… the Orlando’s."
 
 - start: "038174" # 060-dino 038167 + 7/654
   end:   "038231" # 060-dino 038167 + 64/654
-  en: "Hey, I recognize you, I've\nseen you somewhere before."
-
-- start: "038178" # 060-dino 038167 + 11/654
-  end:   "038267" # 060-dino 038167 + 100/654
-  fr: "Mais je te reconnais, toi.\nJe t’ai déjà vu quelque part.\nJe suis sûr que je te reconnais."
+  fr: "Mais je te reconnais, toi.\nJe t’ai déjà vu quelque part."
+  en: "Hey, I recognize you, I’ve\nseen you somewhere before."
 
 - start: "038233" # 060-dino 038167 + 66/654
   end:   "038265" # 060-dino 038167 + 98/654
-  en: "I'm sure I recognize you."
+  fr: "Je suis sûr que je te reconnais."
+  en: "I’m sure I recognize you."
 
 - start: "038267" # 060-dino 038167 + 100/654
   end:   "038380" # 060-dino 038167 + 213/654
   fr: "Désolé, mais c’est moi qui te reconnais.\nJe t’ai vu le premier.\nToi tu m’as vu en deuxième, vu ?"
-  en: "Sorry, but I'm the one who recognizes you.\nI saw you first. You saw me second, see?"
+  en: "Sorry, but I’m the one who recognizes you.\nI saw you first. You saw me second, see?"
 
 - start: "038393" # 060-dino 038167 + 226/654
   end:   "038448" # 060-dino 038167 + 281/654
@@ -2602,36 +2595,36 @@ subtitles:
 - start: "038450" # 060-dino 038167 + 283/654
   end:   "038545" # 060-dino 038167 + 378/654
   fr: "Perdu !\nC’est aussi moi qui t’ai vu le deuxième."
-  en: "Wrong! I'm also the\none who saw you second."
+  en: "Wrong! I’m also the\none who saw you second."
 
 - start: "038560" # 060-dino 038167 + 393/654
   end:   "038599" # 060-dino 038167 + 432/654
   fr: "Oh dis donc, tu es super fort."
-  en: "Oh wow, you're super strong."
+  en: "Oh wow, you’re super strong."
 
 - start: "038601" # 060-dino 038167 + 434/654
   end:   "038688" # 060-dino 038167 + 521/654
   fr: "Je suis pas super fort,\nje suis mieux que ça, même,\nje suis surpuissant."
-  en: "But I'm not super strong, I'm even\nbetter than that, I'm all-powerful."
+  en: "But I’m not super strong, I’m even\nbetter than that, I’m all-powerful."
 
 - start: "038746" # 060-dino 038167 + 579/654
   end:   "038802" # 060-dino 038167 + 635/654
   fr: "Bon, lui, il va\nme prendre la tête."
-  en: "Right, well, this guy's\ngoing to do my head in."
+  en: "Right, well, this guy’s\ngoing to do my head in."
 
 - start: "038821" # 060-dino 038167 + 654/654
   end:   "038938" # 060-dino 038821 + 117/310
   fr: "Ça fait plusieurs fois que je te croise.\nTu es toujours sur mon chemin, tu veux quoi ?"
-  en: "I keep running into you. You're\nalways in my way, what do you want?"
+  en: "I keep running into you. You’re\nalways in my way, what do you want?"
 
 - start: "038940" # 060-dino 038821 + 119/310
   end:   "038999" # 060-dino 038821 + 178/310
   fr: "Mais c’est peut-être toi qui es sur mon chemin, pas moi."
-  en: "But maybe you're the one\nwho's in my way, not me."
+  en: "But maybe you’re the one\nwho’s in my way, not me."
 
 - start: "039001" # 060-dino 038821 + 180/310
   end:   "039103" # 060-dino 038821 + 282/310
-  en: "- Not bad, that, the pin on the tie.\n- That's class."
+  en: "- Not bad, that, the pin on the tie.\n- That’s class."
 
 - start: "039007" # 060-dino 038821 + 186/310
   end:   "039052" # 060-dino 038821 + 231/310
@@ -2651,7 +2644,7 @@ subtitles:
 
 - start: "039132" # 060-dino 039131 + 1/151
   end:   "039215" # 060-dino 039131 + 84/151
-  en: "- … where are you from?\n- Me, I'm Jewish."
+  en: "- … where are you from?\n- Me, I’m Jewish."
 
 - start: "039175" # 060-dino 039131 + 44/151
   end:   "039211" # 060-dino 039131 + 80/151
@@ -2660,12 +2653,12 @@ subtitles:
 - start: "039217" # 060-dino 039131 + 86/151
   end:   "039247" # 060-dino 039131 + 116/151
   fr: "Tu es juif, toi ?"
-  en: "You're Jewish, you?"
+  en: "You’re Jewish, you?"
 
 - start: "039263" # 060-dino 039131 + 132/151
   end:   "039385" # 060-dino 039282 + 103/364
   fr: "Oh oui je suis juif. Et si tu veux\ntout savoir, je suis même juif arabe."
-  en: "Oh yes, I'm Jewish. And if you want to\nknow everything, I'm even an Arab Jew."
+  en: "Oh yes, I’m Jewish. And if you want to\nknow everything, I’m even an Arab Jew."
 
 - start: "039382" # 060-dino 039282 + 100/364
   end:   "039507" # 060-dino 039282 + 225/364
@@ -2682,12 +2675,12 @@ subtitles:
 - start: "039646" # 060-dino 039282 + 364/364
   end:   "039689" # 060-dino 039646 + 43/401
   fr: "Moi j’aime pas les gens bizarres."
-  en: "Me, I don't like weird people."
+  en: "Me, I don’t like weird people."
 
 - start: "039691" # 060-dino 039646 + 45/401
   end:   "039805" # 060-dino 039646 + 159/401
   fr: "Merde, je peux pas encadrer les nazis.\nMais laisse tomber."
-  en: "Oh shit. I can't stand\nNazis. But forget it."
+  en: "Oh shit. I can’t stand\nNazis. But forget it."
 
 - start: "039806" # 060-dino 039646 + 160/401
   end:   "039845" # 060-dino 039646 + 199/401
@@ -2705,55 +2698,57 @@ subtitles:
   end:   "039905" # 060-dino 039646 + 259/401
   en: "Yes?"
 
+  # "Ouf malade" is really a crazy motherfucker, but it’s probably too
+  # long for this subtitle. Absolute fruitloop was funny, too.
 - start: "039907" # 060-dino 039646 + 261/401
   end:   "039962" # 060-dino 039646 + 316/401
   fr: "Je pense que tu es un ouf, toi.\nUn ouf malade."
-  en: "I think you're a nutjob,\nyou. A sick nutjob."
+  en: "I think you’re a nutjob,\nyou. An apeshit nutjob."
 
 - start: "039964" # 060-dino 039646 + 318/401
   end:   "040066" # 060-dino 040047 + 19/119
   fr: "En plus, c’est du racisme."
-  en: "- Mmh.\n- What's more, that's racism."
+  en: "- Mmh.\n- What’s more, that’s racism."
 
 - start: "040068" # 060-dino 040047 + 21/119
   end:   "040141" # 060-dino 040047 + 94/119
   fr: "C’est ton opinion personnelle,\nque je suis raciste."
-  en: "That's your personal\nopinion, that I'm racist."
+  en: "That’s your personal\nopinion, that I’m racist."
 
 - start: "040157" # 060-dino 040047 + 110/119
   end:   "040249" # 060-dino 040166 + 83/233
   fr: "À mon avis, s’il y a\nun raciste ici, c’est oit."
-  en: "If you want my opinion,\nif there's a racist here, it's <i>uoy</i>."
+  en: "If you want my opinion,\nif there’s a racist here, it’s ou-yay."
 
 - start: "040251" # 060-dino 040166 + 85/233
   end:   "040324" # 060-dino 040166 + 158/233
   fr: "Ça sert à rien de discuter avec toi,\ntu as toujours raison."
-  en: "Anyway, there's no point discussing\nwith you, you're always right."
+  en: "Anyway, there’s no point discussing\nwith you, you’re always right."
 
 - start: "040326" # 060-dino 040166 + 160/233
   end:   "040413" # 060-dino 040399 + 14/101
   fr: "Si, ça sert de discuter.\nC’est toi qui as toujours raison."
-  en: "Yes, there's a point discussing.\nYou're the one who's always right."
+  en: "Yes, there’s a point discussing.\nYou’re the one who’s always right."
 
 - start: "040415" # 060-dino 040399 + 16/101
   end:   "040498" # 060-dino 040399 + 99/101
   fr: "Qu’est-ce que j’apprends, Frankie ?\nEspèce de malhonnête."
-  en: "What's this I hear, Frankie?\nYou dishonest swine."
+  en: "What’s this I hear, Frankie?\nYou dishonest swine."
 
 - start: "040500" # 060-dino 040399 + 101/101
   end:   "040624" # 060-dino 040500 + 124/126
   fr: "Il paraît que tu as des propos\nintolérables, où il y a pas de tolérance ?"
-  en: "It seems you've been making intolerable\nremarks, where there's no tolerance?"
+  en: "It seems you’ve been making intolerable\nremarks, where there’s no tolerance?"
 
 - start: "040626" # 060-dino 040500 + 126/126
   end:   "040720" # 060-dino 040626 + 94/163
   fr: "Tu sais donc pas que c’est pas bien,\nd’être raciste ? Que c’est mal ?"
-  en: "Don't you know it's not good\nto be racist? That it's bad?"
+  en: "Don’t you know it’s not good\nto be racist? That it’s bad?"
 
 - start: "040722" # 060-dino 040626 + 96/163
   end:   "040798" # 060-dino 040789 + 9/160
   fr: "Qu’on ne doit pas faire de\ndiscrimination raciale, c’est mal."
-  en: "That we must not practice\nracial discrimination, it's bad."
+  en: "That we must not practice\nracial discrimination, it’s bad."
 
 - start: "040815" # 060-dino 040789 + 26/160
   end:   "040896" # 060-dino 040789 + 107/160
@@ -2765,7 +2760,7 @@ subtitles:
 
 - start: "040862" # 060-dino 040789 + 73/160
   end:   "040970" # 060-dino 040949 + 21/147
-  en: "By the color of their skin, their social\nbackground or their nationality, it's bad."
+  en: "By the color of their skin, their social\nbackground or their nationality, it’s bad."
 
 - start: "040902" # 060-dino 040789 + 113/160
   end:   "040964" # 060-dino 040949 + 15/147
@@ -2774,7 +2769,7 @@ subtitles:
 - start: "040972" # 060-dino 040949 + 23/147
   end:   "041094" # 060-dino 040949 + 145/147
   fr: "OK, puisqu’on peut pas discuter,\non va faire un duel."
-  en: "OK, since I see we can't\ndiscuss, we'll have a duel."
+  en: "OK, since I see we can’t\ndiscuss, we’ll have a duel."
 
 - start: "041327" # 060-dino 041267 + 60/60
   end:   "041372" # 060-dino 041364 + 8/22
@@ -2794,7 +2789,7 @@ subtitles:
 - start: "041551" # 060-dino 041525 + 26/126
   end:   "041672" # 060-dino 041651 + 21/243
   fr: "La prochaine fois, je m’occuperai\nde toi avec de vraies balles."
-  en: "Next time, I'll take care\nof you with real bullets."
+  en: "Next time, I’ll take care\nof you with real bullets."
 
 - start: "041690" # 060-dino 041651 + 39/243
   end:   "041768" # 060-dino 041651 + 117/243
@@ -2807,7 +2802,7 @@ subtitles:
 
 - start: "041795" # 060-dino 041651 + 144/243
   end:   "041909" # 060-dino 041894 + 15/177
-  en: "- Oh, I'm not even French. I'm American.\n- No, you're French. Me, I'm American!"
+  en: "- Oh, I’m not even French. I’m American.\n- No, you’re French. Me, I’m American!"
 
 - start: "041859" # 060-dino 041651 + 208/243
   end:   "041921" # 060-dino 041894 + 27/177
@@ -2816,17 +2811,17 @@ subtitles:
 - start: "041929" # 060-dino 041894 + 35/177
   end:   "041989" # 060-dino 041894 + 95/177
   fr: "Et voilà, c’est pour ça que je l’ai\nappelé mon vieil ami Jacques."
-  en: "And that's why I called him,\nmy old friend Jacques."
+  en: "And that’s why I called him,\nmy old friend Jacques."
 
 - start: "041991" # 060-dino 041894 + 97/177
   end:   "042087" # 065-letter 042071 + 16/240
   fr: "Je veux pas dire, mais c’est un mec\nqui a vraiment plein de qualités."
-  en: "Not to brag, but he's a guy\nwith a whole lot of qualities."
+  en: "Not to brag, but he’s a guy\nwith a whole lot of qualities."
 
 - start: "042089" # 065-letter 042071 + 18/240
   end:   "042164" # 065-letter 042071 + 93/240
   fr: "Je me demande quand même\ns’il était pas un peu con."
-  en: "Yeah, still, I wonder\nif he wasn't a bit dumb."
+  en: "Yeah, still, I wonder\nif he wasn’t a bit dumb."
 
 - start: "042202" # 065-letter 042071 + 131/240
   end:   "042247" # 065-letter 042071 + 176/240
@@ -2836,7 +2831,7 @@ subtitles:
 - start: "042249" # 065-letter 042071 + 178/240
   end:   "042333" # 065-letter 042311 + 22/189
   fr: "Oui s’il vous plaît. À moins que ça soit\nprivé et que vous ayez des principes."
-  en: "Uh yes, please. Unless it's\nprivate and you have principles."
+  en: "Uh yes, please. Unless it’s\nprivate and you have principles."
 
 - start: "042335" # 065-letter 042311 + 24/189
   end:   "042417" # 065-letter 042311 + 106/189
@@ -2846,11 +2841,11 @@ subtitles:
 - start: "042419" # 065-letter 042311 + 108/189
   end:   "042509" # 065-letter 042500 + 9/302
   fr: "Mais vous m’êtes sympathiques,\nje vais vous raconter."
-  en: "But since I like you guys, I'll\ntell you what was in the letter."
+  en: "But since I like you guys, I’ll\ntell you what was in the letter."
 
 - start: "042511" # 065-letter 042500 + 11/302
   end:   "042610" # 065-letter 042500 + 110/302
-  en: "- Thank you, that's nice of you.\n- No harm done, I like you guys."
+  en: "- Thank you, that’s nice of you.\n- No harm done, I like you guys."
 
 - start: "042516" # 065-letter 042500 + 16/302
   end:   "042570" # 065-letter 042500 + 70/302
@@ -2874,18 +2869,18 @@ subtitles:
 - start: "042796" # 065-letter 042500 + 296/302
   end:   "042889" # 065-letter 042802 + 87/281
   fr: "C’est George qui a besoin d’aide.\nIl ne supporte plus la vie au Texas."
-  en: "It's George who needs help.\nHe can't stand life in Texas anymore,"
+  en: "It’s George who needs help.\nHe can’t stand life in Texas anymore,"
 
 - start: "042891" # 065-letter 042802 + 89/281
   end:   "042980" # 065-letter 042802 + 178/281
   fr: "Pas de clim’, pas de téléphone,\npas de télé, pas de chauffage…"
-  en: "no A/C when it's hot,\nno phone, no TV, no heating…"
+  en: "no A/C when it’s hot,\nno phone, no TV, no heating…"
 
 - start: "042982" # 065-letter 042802 + 180/281
   end:   "043096" # 065-letter 043083 + 13/136
   style: italics
   fr: "Bref, il supporte mal de ne pas avoir\nune vie moderne. Ça le rend irritable."
-  en: "In short, he can't handle not having\na modern life. It makes him irritable."
+  en: "In short, he can’t handle not having\na modern life. It makes him irritable."
 
 - start: "043098" # 065-letter 043083 + 15/136
   end:   "043128" # 065-letter 043083 + 45/136
@@ -2896,7 +2891,7 @@ subtitles:
 - start: "043130" # 065-letter 043083 + 47/136
   end:   "043197" # 065-letter 043083 + 114/136
   fr: "Bonsoir George, j’aimerais\nbeaucoup vous parler."
-  en: "Good evening, George, I'd\nvery much like to talk to you."
+  en: "Good evening, George, I’d\nvery much like to talk to you."
 
 - start: "043260" # 065-letter 043219 + 41/96
   end:   "043313" # 065-letter 043219 + 94/96
@@ -2911,11 +2906,11 @@ subtitles:
 - start: "043433" # 065-letter 043315 + 118/118
   end:   "043479" # 065-letter 043433 + 46/295
   fr: "Avant c’était pas comme ça."
-  en: "And besides, it wasn't like that before."
+  en: "And besides, it wasn’t like that before."
 
 - start: "043481" # 065-letter 043433 + 48/295
   end:   "043635" # 065-letter 043433 + 202/295
-  en: "With George, I remember, we'd spend whole\nafternoons in our room squabbling sweetly,"
+  en: "With George, I remember, we’d spend whole\nafternoons in our room squabbling sweetly,"
 
 - start: "043489" # 065-letter 043433 + 56/295
   end:   "043619" # 065-letter 043433 + 186/295
@@ -2947,11 +2942,11 @@ subtitles:
 - start: "043838" # 065-letter 043828 + 10/59
   end:   "043906" # 065-letter 043887 + 19/264
   fr: "Oh non je me fous pas de\nvotre gueule, jamais de la vie."
-  en: "Oh no, I'm not making fun\nof you, never in my life."
+  en: "Oh no, I’m not making fun\nof you, never in my life."
 
 - start: "043908" # 065-letter 043887 + 21/264
   end:   "043960" # 065-letter 043887 + 73/264
-  en: "Well then, I'll tell you\nthe story of this nutcase"
+  en: "Well then, I’ll tell you\nthe story of this nutcase"
 
 - start: "043917" # 065-letter 043887 + 30/264
   end:   "044039" # 065-letter 043887 + 152/264
@@ -2959,7 +2954,7 @@ subtitles:
 
 - start: "043962" # 065-letter 043887 + 75/264
   end:   "044077" # 065-letter 043887 + 190/264
-  en: "who showed up one night in my\nhotel room. A goddamn weirdo."
+  en: "who showed up one night in my\nhotel room. A fucking weirdo."
 
 - start: "044034" # 065-letter 043887 + 147/264
   end:   "044091" # 065-letter 043887 + 204/264
@@ -2975,44 +2970,55 @@ subtitles:
   fr: "Vous avez un truc\nà me demander ?"
   en: "Do you have something to ask me?"
 
+  # Prefer to keep the exact Elvis lyrics for "Love Me Tender"
 - start: "044268" # 065-letter 044250 + 18/94
   end:   "044342" # 065-letter 044250 + 92/94
   fr: "Aime-moi tendre,\naime-moi vrai."
-  en: "Love me tenderly, love me truly."
+  en: "Love me tender, love me true."
 
 - start: "044344" # 065-letter 044250 + 94/94
   end:   "044387" # 065-letter 044382 + 5/93
   fr: "Ça veut dire quoi\nces conneries ?"
-  en: "What's that bullshit supposed to mean?"
+  en: "What’s that bullshit supposed to mean?"
 
+  # Prefer to keep the exact Elvis lyrics for "Love Me Tender"
 - start: "044389" # 065-letter 044382 + 7/93
   end:   "044473" # 065-letter 044382 + 91/93
   fr: "Ça veut dire aime-moi tendre\net aime-moi vrai."
-  en: "It means love me tenderly\nand love me truly."
+  en: "It means love me tender\nand love me true."
 
 - start: "044487" # 065-letter 044475 + 12/70
   end:   "044545" # 065-letter 044475 + 70/70
   fr: "Ce que je vois, c’est que je vais\nte botter le cul dans deux secondes."
-  en: "What I see is that in two\nseconds I'll kick your ass."
+  en: "What I see is that in two\nseconds I’ll kick your ass."
 
+  # Exact Elvis lyrics (Blue Suede Shoes) are:
+  #   | But don’t you step on my blue suede shoes
+  #   | Well, you can do anything, but stay off of my blue suede shoes
+  # So I decided to just go for the second sentence. Also later the song
+  # also says "lay off of my blue suede shoes", but it doesn’t convey
+  # the meaning of "don’t step" as much as "stay off of".
 - start: "044547" # 065-letter 044545 + 2/41
   end:   "044592" # 065-letter 044586 + 6/64
   fr: "Écoute, tu peux faire\ntout ce que tu veux…"
-  en: "OK, listen, you can do whatever you want…"
+  en: "Well, you can do anything…"
 
 - start: "044594" # 065-letter 044586 + 8/64
   end:   "044658" # 065-letter 044650 + 8/97
   fr: "… mais ne marche pas sur mes\nchaussures en suédine bleue."
-  en: "… but try not to step on\nmy blue suedette shoes."
+  en: "… but stay off of my blue suede shoes."
 
 - start: "044720" # 065-letter 044650 + 70/97
   end:   "044745" # 065-letter 044650 + 95/97
   fr: "C’est quoi ça ?"
-  en: "What's that?"
+  en: "What’s that?"
 
+  # "Don’t Be Cruel" is the title of an Elvis song, and "One for the money,
+  # two for the show" is from the Elvis song "Blue Suede Shoes" (actually
+  # a cover). But the rest doesn’t seem to be an actual Elvis reference.
 - start: "044767" # 065-letter 044747 + 20/572
   end:   "045011" # 065-letter 044747 + 264/572
-  en: "Don't be cruel. One for the cash, two\nfor the show, and three for the pebble."
+  en: "Don’t be cruel. One for the money,\ntwo for the show, and three for the rock."
 
 - start: "044777" # 065-letter 044747 + 30/572
   end:   "044815" # 065-letter 044747 + 68/572
@@ -3042,7 +3048,7 @@ subtitles:
 
 - start: "045177" # 065-letter 044747 + 430/572
   end:   "045291" # 065-letter 044747 + 544/572
-  en: "There. Sadly, today it's all over.\nGeorge isn't the same man anymore."
+  en: "There. Sadly, today it’s all over.\nGeorge isn’t the same man anymore."
 
 - start: "045183" # 065-letter 044747 + 436/572
   end:   "045258" # 065-letter 044747 + 511/572
@@ -3076,7 +3082,7 @@ subtitles:
 - start: "045617" # 065-letter 045605 + 12/516
   end:   "045679" # 065-letter 045605 + 74/516
   fr: "Tu peux me dire ce qu’on fait\ndans ce flim, Bob ?"
-  en: "Can you tell me what we're\ndoing in this flim, Bob?"
+  en: "Can you tell me what we’re\ndoing in this flim, Bob?"
 
 - start: "045678" # 065-letter 045605 + 73/516
   end:   "045738" # 065-letter 045605 + 133/516
@@ -3092,7 +3098,7 @@ subtitles:
 
 - start: "045838" # 065-letter 045605 + 233/516
   end:   "045959" # 065-letter 045605 + 354/516
-  en: "We've got no business here, it must be\na mistake in the sequence of flashbacks."
+  en: "We’ve got no business here, it must be\na mistake in the sequence of flashbacks."
 
 - start: "045879" # 065-letter 045605 + 274/516
   end:   "045965" # 065-letter 045605 + 360/516
@@ -3101,7 +3107,7 @@ subtitles:
 - start: "045961" # 065-letter 045605 + 356/516
   end:   "045998" # 065-letter 045605 + 393/516
   fr: "Ça devrait pas trop durer."
-  en: "It shouldn't last too long."
+  en: "It shouldn’t last too long."
 
 - start: "046048" # 065-letter 045605 + 443/516
   end:   "046089" # 065-letter 045605 + 484/516
@@ -3110,7 +3116,7 @@ subtitles:
 
 - start: "046121" # 065-letter 045605 + 516/516
   end:   "046266" # 065-letter 046121 + 145/194
-  en: "Careful, we're turning right.\nOne, two, three. Restabilization."
+  en: "Careful, we’re turning right.\nOne, two, three. Restabilization."
 
 - start: "046132" # 065-letter 046121 + 11/194
   end:   "046212" # 065-letter 046121 + 91/194
@@ -3123,7 +3129,7 @@ subtitles:
 - start: "046352" # 065-letter 046315 + 37/78
   end:   "046391" # 065-letter 046315 + 76/78
   fr: "Attention, on va plonger."
-  en: "Careful, we're going to dive."
+  en: "Careful, we’re going to dive."
 
 - start: "046500" # 065-letter 046457 + 43/54
   end:   "046540" # 065-letter 046511 + 29/31
@@ -3133,27 +3139,27 @@ subtitles:
 - start: "046593" # 070-waters 046582 + 11/482
   end:   "046677" # 070-waters 046582 + 95/482
   fr: "J’ai un de ces mals de bide, moi.\nÇa c’est le hamburger, ça."
-  en: "I've got one of them bellyaches, me.\nThat's the hamburger, that is."
+  en: "I’ve got one of them bellyaches, me.\nThat’s the hamburger, that is."
 
 - start: "046679" # 070-waters 046582 + 97/482
   end:   "046754" # 070-waters 046582 + 172/482
   fr: "J’arrive pas à le digérer. Tu avais raison,\non aurait dû prendre une ouiche lorraine."
-  en: "I can't digest it. You were right,\nwe should've had an <i>ouiche</i> Lorraine."
+  en: "I can’t digest it. You were right,\nwe should’ve had a <i>ouiche</i> Lorraine."
 
 - start: "046756" # 070-waters 046582 + 174/482
   end:   "046803" # 070-waters 046582 + 221/482
   fr: "Je suis sûr qu’on dit « quiche »."
-  en: "I'm sure it's pronounced \"quiche\". Anyway…"
+  en: "I’m sure it’s pronounced \"quiche\". Anyway…"
 
 - start: "046805" # 070-waters 046582 + 223/482
   end:   "046869" # 070-waters 046582 + 287/482
   fr: "M’emmerde pas avec tes histoires,\nje te dis que j’ai mal au bide."
-  en: "Don't bug me with your stories,\nI'm telling you I've got a bellyache,"
+  en: "Don’t bug me with your stories,\nI’m telling you I’ve got a bellyache,"
 
 - start: "046871" # 070-waters 046582 + 289/482
   end:   "046916" # 070-waters 046582 + 334/482
   fr: "J’ai la méga chiasse,\nputain, la méga chiasse !"
-  en: "I've got the mega-runs,\ndammit, the mega-runs!"
+  en: "I’ve got the mega-runs,\ndammit, the mega-runs!"
 
 - start: "046918" # 070-waters 046582 + 336/482
   end:   "046940" # 070-waters 046582 + 358/482
@@ -3191,16 +3197,16 @@ subtitles:
 - start: "047202" # 070-waters 047099 + 103/103
   end:   "047279" # 070-waters 047202 + 77/91
   fr: "Et deux, on pourrait savoir\nce que tu fais dans mon bureau ?"
-  en: "And two, may we know what you're\ndoing in my office, please?"
+  en: "And two, may we know what you’re\ndoing in my office, please?"
 
 - start: "047319" # 070-waters 047293 + 26/113
   end:   "047409" # 070-waters 047406 + 3/41
   fr: "Rien. À part que j’ai une\ninformation qui mérite la une."
-  en: "Nothing. Except I've just got a piece of\ninformation that deserves the front page."
+  en: "Nothing. Except I’ve just got a piece of\ninformation that deserves the front page."
 
 - start: "047411" # 070-waters 047406 + 5/41
   end:   "047440" # 070-waters 047406 + 34/41
-  en: "George's death…"
+  en: "George’s death…"
 
 - start: "047432" # 070-waters 047406 + 26/41
   end:   "047481" # 070-waters 047447 + 34/74
@@ -3208,7 +3214,7 @@ subtitles:
 
 - start: "047442" # 070-waters 047406 + 36/41
   end:   "047519" # 070-waters 047447 + 72/74
-  en: "… wasn't an accident, he was murdered."
+  en: "… wasn’t an accident, he was murdered."
 
 - start: "047481" # 070-waters 047447 + 34/74
   end:   "047517" # 070-waters 047447 + 70/74
@@ -3222,22 +3228,22 @@ subtitles:
 - start: "047577" # 070-waters 047573 + 4/70
   end:   "047655" # 070-waters 047643 + 12/115
   fr: "C’est très simple, j’ai eu le tuyau\npar un dénommé Gorge Profonde."
-  en: "Ah, well, it's very simple, I got the\ntip from some guy called Deep Throat."
+  en: "Ah, well, it’s very simple, I got the\ntip from some guy called Deep Throat."
 
 - start: "047657" # 070-waters 047643 + 14/115
   end:   "047737" # 070-waters 047643 + 94/115
   fr: "Merde alors, Gorge Profonde ?\nMais c’est incroyable, ça."
-  en: "Ah, well, damn, Deep Throat?\nThat's incredible."
+  en: "Ah, well, damn, Deep Throat?\nThat’s incredible."
 
 - start: "047758" # 070-waters 047643 + 115/115
   end:   "047830" # 070-waters 047758 + 72/74
   fr: "Maintenant de toute façon\nj’ai fait avancer l’enquête."
-  en: "Anyway, now I've moved\nthe investigation forward."
+  en: "Anyway, now I’ve moved\nthe investigation forward."
 
 - start: "047846" # 070-waters 047832 + 14/52
   end:   "047902" # 070-waters 047884 + 18/101
   fr: "Et on peut savoir,\nça veut dire quoi ça ?"
-  en: "And may we know, uh, what\nthat's supposed to mean?"
+  en: "And may we know, uh, what\nthat’s supposed to mean?"
 
 - start: "047904" # 070-waters 047884 + 20/101
   end:   "047988" # 070-waters 047985 + 3/130
@@ -3247,21 +3253,21 @@ subtitles:
 - start: "047990" # 070-waters 047985 + 5/130
   end:   "048076" # 070-waters 047985 + 91/130
   fr: "Mais t’es un minable ! Tu te crois\nle meilleur journaliste du monde ?"
-  en: "Hey, but you're a loser! And you think\nyou're the best journalist in the world?"
+  en: "Hey, but you’re a loser! And you think\nyou’re the best journalist in the world?"
 
 - start: "048078" # 070-waters 047985 + 93/130
   end:   "048113" # 070-waters 047985 + 128/130
   fr: "Mais c’est incroyable, ça."
-  en: "That's incredible."
+  en: "That’s incredible."
 
 - start: "048125" # 070-waters 048115 + 10/56
   end:   "048181" # 070-waters 048171 + 10/12
   fr: "« Meilleur journaliste du monde,\nincroyable ça ! »"
-  en: "\"Best journalist in the\nworld, that's incredible!\""
+  en: "\"Best journalist in the\nworld, that’s incredible!\""
 
 - start: "048183" # 070-waters 048171 + 12/12
   end:   "048285" # 070-waters 048183 + 102/104
-  en: "Now stop! Because I'll have you know,\nwhile we talk, Peter's got the mega-runs."
+  en: "Now stop! Because I’ll have you know,\nwhile we talk, Peter’s got the mega-runs."
 
 - start: "048195" # 070-waters 048183 + 12/104
   end:   "048212" # 070-waters 048183 + 29/104
@@ -3274,17 +3280,19 @@ subtitles:
 - start: "048287" # 070-waters 048183 + 104/104
   end:   "048325" # 070-waters 048287 + 38/40
   fr: "Alors un peu de dignité !"
-  en: "So a little dignity, please!"
+  en: "So show some dignity, please!"
 
 - start: "048337" # 070-waters 048327 + 10/91
   end:   "048416" # 070-waters 048327 + 89/91
   fr: "Et je voulais te dire un truc\nà propos de Gorge Profonde."
   en: "Ah, and I also wanted to tell\nyou something about Deep Throat."
 
+  # "Dick-beaters" is slang for hands. This makes the comeback both
+  # vulgar and immature, which is what "Touche à ton cul" conveys..
 - start: "048418" # 070-waters 048327 + 91/91
   end:   "048483" # 070-waters 048473 + 10/53
   fr: "C’est mon indicateur !\nAlors, touche à ton cul."
-  en: "He's my informant!\nSo go touch your own ass."
+  en: "He’s my informant!\nSo keep your dick-beaters off him."
 
 - start: "048499" # 070-waters 048473 + 26/53
   end:   "048533" # 070-waters 048526 + 7/50
@@ -3302,7 +3310,7 @@ subtitles:
 
 - start: "048778" # 070-waters 048576 + 202/796
   end:   "048928" # 070-waters 048576 + 352/796
-  en: "Steven! You won't believe me.\nMy bellyache's gone. I'm cured."
+  en: "Steven! You won’t believe me.\nMy bellyache’s gone. I’m cured."
 
 - start: "048783" # 070-waters 048576 + 207/796
   end:   "048801" # 070-waters 048576 + 225/796
@@ -3315,7 +3323,7 @@ subtitles:
 - start: "048930" # 070-waters 048576 + 354/796
   end:   "049004" # 070-waters 048576 + 428/796
   fr: "Par contre, on ne peut plus rentrer\ndans les chiottes, il y en a partout."
-  en: "On the other hand, we can't go into\nthe john anymore, it's everywhere."
+  en: "On the other hand, we can’t go into\nthe john anymore, it’s everywhere."
 
 - start: "049006" # 070-waters 048576 + 430/796
   end:   "049040" # 070-waters 048576 + 464/796
@@ -3341,7 +3349,7 @@ subtitles:
 
 - start: "049382" # 070-waters 049372 + 10/99
   end:   "049486" # 070-waters 049471 + 15/148
-  en: "- No, about the john. Peter clogged it.\n- It's not my fault, boss."
+  en: "- No, about the john. Peter clogged it.\n- It’s not my fault, boss."
 
 - start: "049384" # 070-waters 049372 + 12/99
   end:   "049436" # 070-waters 049372 + 64/99
@@ -3365,7 +3373,7 @@ subtitles:
 
 - start: "049662" # 080-jose 049619 + 43/965
   end:   "049745" # 080-jose 049619 + 126/965
-  en: "Hello, Peter? It's Steven. So, listen\ncarefully to what I'm about to tell you."
+  en: "Hello, Peter? It’s Steven. So, listen\ncarefully to what I’m about to tell you."
 
 - start: "049679" # 080-jose 049619 + 60/965
   end:   "049714" # 080-jose 049619 + 95/965
@@ -3377,7 +3385,7 @@ subtitles:
 
 - start: "049747" # 080-jose 049619 + 128/965
   end:   "049794" # 080-jose 049619 + 175/965
-  en: "You're going to go\ninterview a certain José."
+  en: "You’re going to go\ninterview a certain José."
 
 - start: "049796" # 080-jose 049619 + 177/965
   end:   "049905" # 080-jose 049619 + 286/965
@@ -3387,31 +3395,31 @@ subtitles:
 - start: "049907" # 080-jose 049619 + 288/965
   end:   "049986" # 080-jose 049619 + 367/965
   fr: "Par contre, il supporte pas les journalistes.\nC’est bon, là, tu notes, là ?"
-  en: "However, he can't stand journalists.\nAlright, are you writing this down?"
+  en: "However, he can’t stand journalists.\nAlright, are you writing this down?"
 
 - start: "049988" # 080-jose 049619 + 369/965
   end:   "050051" # 080-jose 049619 + 432/965
   fr: "Ben oui, je note."
-  en: "Well, yes, I'm writing it down. So…"
+  en: "Well, yes, I’m writing it down. So…"
 
 - start: "050070" # 080-jose 049619 + 451/965
   end:   "050150" # 080-jose 049619 + 531/965
   fr: "S’il sait que tu es journaliste,\nil te recevra pas."
-  en: "So since if he knows you're a\njournalist, he won't see you."
+  en: "So since if he knows you’re a\njournalist, he won’t see you."
 
 - start: "050152" # 080-jose 049619 + 533/965
   end:   "050218" # 080-jose 049619 + 599/965
   fr: "S’il sait…\njournaliste… pas."
-  en: "If he knows… journalist… won't."
+  en: "If he knows… journalist… won’t."
 
 - start: "050220" # 080-jose 049619 + 601/965
   end:   "050281" # 080-jose 049619 + 662/965
   fr: "Ce que tu vas faire,\nc’est que tu vas te déguiser."
-  en: "What you're going to do is,\nyou're going to go in disguise."
+  en: "What you’re going to do is,\nyou’re going to go in disguise."
 
 - start: "050283" # 080-jose 049619 + 664/965
   end:   "050355" # 080-jose 049619 + 736/965
-  en: "- What I'm going to do… disguise.\n- Hey, did you get all that?"
+  en: "- What I’m going to do… disguise.\n- Hey, did you get all that?"
 
 - start: "050294" # 080-jose 049619 + 675/965
   end:   "050349" # 080-jose 049619 + 730/965
@@ -3424,7 +3432,7 @@ subtitles:
 - start: "050357" # 080-jose 049619 + 738/965
   end:   "050391" # 080-jose 049619 + 772/965
   fr: "Oui. Mais mon téléphone\nil marche pas."
-  en: "Yes. But my phone doesn't work."
+  en: "Yes. But my phone doesn’t work."
 
 - start: "050393" # 080-jose 049619 + 774/965
   end:   "050436" # 080-jose 049619 + 817/965
@@ -3434,17 +3442,17 @@ subtitles:
 - start: "050438" # 080-jose 049619 + 819/965
   end:   "050462" # 080-jose 049619 + 843/965
   fr: "Je sais pas encore."
-  en: "Ah, I don't know yet."
+  en: "Ah, I don’t know yet."
 
 - start: "050464" # 080-jose 049619 + 845/965
   end:   "050546" # 080-jose 049619 + 927/965
   fr: "Tu as intérêt à trouver un truc bien.\nJe te fais confiance."
-  en: "Well, you'd better come up with something\ngood, huh. No, but, uh, I trust you, huh."
+  en: "Well, you’d better come up with something\ngood, huh. No, but, uh, I trust you, huh."
 
 - start: "050548" # 080-jose 049619 + 929/965
   end:   "050597" # 080-jose 050584 + 13/344
   fr: "T’inquiète !\nJe vais trouver un truc bien."
-  en: "Don't worry! I'll come\nup with something good."
+  en: "Don’t worry! I’ll come\nup with something good."
 
 - start: "050928" # 080-jose 050584 + 344/344
   end:   "051046" # 080-jose 050928 + 118/120
@@ -3470,7 +3478,7 @@ subtitles:
 
 - start: "051183" # 080-jose 051141 + 42/228
   end:   "051257" # 080-jose 051141 + 116/228
-  en: "And you think you impress me? I can\nsay \"let's go to the beach, Mr. Fox\":"
+  en: "And you think you impress me? I can\nsay \"let’s go to the beach, Mr. Fox\":"
 
 - start: "051193" # 080-jose 051141 + 52/228
   end:   "051225" # 080-jose 051141 + 84/228
@@ -3493,16 +3501,16 @@ subtitles:
 - start: "051386" # 080-jose 051369 + 17/88
   end:   "051455" # 080-jose 051369 + 86/88
   fr: "Non, merci.\nJe suis un peu ballonné."
-  en: "No, thanks, I… I'm a little bloated."
+  en: "No, thanks, I… I’m a little bloated."
 
 - start: "051457" # 080-jose 051369 + 88/88
   end:   "051548" # 080-jose 051457 + 91/93
   fr: "Je suis pas trop bien."
-  en: "- I'm not… I'm not feeling too good.\n- Mmpf."
+  en: "- I’m not… I’m not feeling too good.\n- Mmpf."
 
 - start: "051550" # 080-jose 051457 + 93/93
   end:   "051708" # 080-jose 051550 + 158/469
-  en: "I'm sorry, huh. No offense?\nBut next time, with pleasure."
+  en: "I’m sorry, huh. No offense?\nBut next time, with pleasure."
 
 - start: "051565" # 080-jose 051550 + 15/469
   end:   "051624" # 080-jose 051550 + 74/469
@@ -3515,12 +3523,12 @@ subtitles:
 - start: "051728" # 080-jose 051550 + 178/469
   end:   "051804" # 080-jose 051550 + 254/469
   fr: "Un bon chili con carne,\nd’habitude, je suis partant."
-  en: "A good chili con carne, usually,\nI'm up for it. But right now, I…"
+  en: "A good chili con carne, usually,\nI’m up for it. But right now, I…"
 
 - start: "051865" # 080-jose 051550 + 315/469
   end:   "052017" # 080-jose 051550 + 467/469
   fr: "Mais là, je fais un régime,\nà base de ouiches lorraines."
-  en: "I'm on a diet, based on…\nbased on <i>ouiches</i> Lorraine."
+  en: "I’m on a diet, based on…\nbased on <i>ouiches</i> Lorraine."
 
 - start: "052093" # 080-jose 052019 + 74/438
   end:   "052119" # 080-jose 052019 + 100/438
@@ -3530,7 +3538,7 @@ subtitles:
 - start: "052121" # 080-jose 052019 + 102/438
   end:   "052185" # 080-jose 052019 + 166/438
   fr: "À base de ouiches lorraines.\nC’est des petites tartes."
-  en: "Based on <i>ouiches</i> Lorraine.\nThey're little tarts."
+  en: "Based on <i>ouiches</i> Lorraine.\nThey’re little tarts."
 
 - start: "052187" # 080-jose 052019 + 168/438
   end:   "052257" # 080-jose 052019 + 238/438
@@ -3555,7 +3563,7 @@ subtitles:
 - start: "052496" # 080-jose 052457 + 39/74
   end:   "052569" # 080-jose 052531 + 38/306
   fr: "Tu as devant toi le spécialiste\nde la ouiche lorraine."
-  en: "You're looking at the\n<i>ouiche</i> Lorraine specialist."
+  en: "You’re looking at the\n<i>ouiche</i> Lorraine specialist."
 
 - start: "052630" # 080-jose 052531 + 99/306
   end:   "052703" # 080-jose 052531 + 172/306
@@ -3577,7 +3585,7 @@ subtitles:
 - start: "052851" # 080-jose 052837 + 14/90
   end:   "052936" # 080-jose 052927 + 9/373
   fr: "Un méchoui ?\nTu pipeautes pas un peu ?"
-  en: "A méchoui? Aren't you\nkinda bullshitting there?"
+  en: "A méchoui? Aren’t you\nkinda bullshitting there?"
 
 - start: "052938" # 080-jose 052927 + 11/373
   end:   "052968" # 080-jose 052927 + 41/373
@@ -3587,7 +3595,7 @@ subtitles:
 - start: "052970" # 080-jose 052927 + 43/373
   end:   "053033" # 080-jose 052927 + 106/373
   fr: "Puisque c’est ça,\nparle-moi de George Abitbol."
-  en: "Well, since that's the case,\ntell me about George Abitbol."
+  en: "Well, since that’s the case,\ntell me about George Abitbol."
 
 - start: "053035" # 080-jose 052927 + 108/373
   end:   "053111" # 080-jose 052927 + 184/373
@@ -3600,7 +3608,7 @@ subtitles:
 
 - start: "053113" # 080-jose 052927 + 186/373
   end:   "053230" # 080-jose 052927 + 303/373
-  en: "He'd never have bragged like I just did\nabout cooking. Humanly, he had class."
+  en: "He’d never have bragged like I just did\nabout cooking. Humanly, he had class."
 
 - start: "053192" # 080-jose 052927 + 265/373
   end:   "053232" # 080-jose 052927 + 305/373
@@ -3609,11 +3617,11 @@ subtitles:
 - start: "053232" # 080-jose 052927 + 305/373
   end:   "053305" # 080-jose 053300 + 5/93
   fr: "Je préfèrerais avoir sa classe\nplutôt que la mienne."
-  en: "Me, I'd rather have his\nclass than have mine."
+  en: "Me, I’d rather have his\nclass than have mine."
 
 - start: "053307" # 080-jose 053300 + 7/93
   end:   "053380" # 080-jose 053300 + 80/93
-  en: "- Me, I'm kinda <i>meh</i>.\n- You liked him a lot."
+  en: "- Me, I’m kinda <i>meh</i>.\n- You liked him a lot."
 
 - start: "053315" # 080-jose 053300 + 15/93
   end:   "053345" # 080-jose 053300 + 45/93
@@ -3649,7 +3657,7 @@ subtitles:
 
 - start: "053875" # 080-jose 053842 + 33/83
   end:   "053923" # 080-jose 053842 + 81/83
-  en: "- Mmyeah.\n- No, no, I'm telling you."
+  en: "- Mmyeah.\n- No, no, I’m telling you."
 
 - start: "053893" # 080-jose 053842 + 51/83
   end:   "053923" # 080-jose 053842 + 81/83
@@ -3673,7 +3681,7 @@ subtitles:
 
 - start: "054305" # 080-jose 053925 + 380/692
   end:   "054488" # 080-jose 053925 + 563/692
-  en: "Off the port of Valparaiso…\nAh, it's beautiful!"
+  en: "Off the port of Valparaiso…\nAh, it’s beautiful!"
 
 - start: "054356" # 080-jose 053925 + 431/692
   end:   "054438" # 080-jose 053925 + 513/692
@@ -3690,7 +3698,7 @@ subtitles:
 
 - start: "054846" # 080-jose 054819 + 27/254
   end:   "055076" # 080-jose 055073 + 3/228
-  en: "<i>Wah-pa-pa-doo-ah</i>. Anguish, false anguish.\nI've lost my bearings for now…"
+  en: "<i>Wah-pa-pa-doo-ah</i>. Anguish, false anguish.\nI’ve lost my bearings for now…"
 
 - start: "054896" # 080-jose 054819 + 77/254
   end:   "054984" # 080-jose 054819 + 165/254
@@ -3720,16 +3728,16 @@ subtitles:
 - start: "055364" # 080-jose 055301 + 63/82
   end:   "055439" # 080-jose 055383 + 56/58
   fr: "J’aime pas comme tu conduis,\nje sais pas, j’ai pas confiance."
-  en: "I don't like the way you drive,\nI don't know, I don't trust it."
+  en: "I don’t like the way you drive,\nI don’t know, I don’t trust it."
 
 - start: "055496" # 080-jose 055485 + 11/56
   end:   "055556" # 080-jose 055541 + 15/69
   fr: "Tais-toi, tu m’empêches\nde me concentrer."
-  en: "Shut up, you're stopping\nme from concentrating."
+  en: "Shut up, you’re stopping\nme from concentrating."
 
 - start: "055610" # 080-jose 055541 + 69/69
   end:   "055882" # 080-jose 055863 + 19/77
-  en: "When I'm famous, I'll score me some\nchicks! Mmh, I'll go wild! Lalalalalalala…"
+  en: "When I’m famous, I’ll score me some\nchicks! Mmh, I’ll go wild! Lalalalalalala…"
 
 - start: "055623" # 080-jose 055610 + 13/253
   end:   "055693" # 080-jose 055610 + 83/253
@@ -3742,7 +3750,7 @@ subtitles:
 - start: "055884" # 080-jose 055863 + 21/77
   end:   "055961" # 080-jose 055940 + 21/86
   fr: "Steven, arrête-toi\nc’est insupportable."
-  en: "Steven, stop, it's unbearable."
+  en: "Steven, stop, it’s unbearable."
 
 - start: "056019" # 080-jose 055940 + 79/86
   end:   "056105" # 080-jose 056077 + 28/30
@@ -3756,12 +3764,12 @@ subtitles:
 - start: "056260" # 090-frederic 056247 + 13/236
   end:   "056333" # 090-frederic 056247 + 86/236
   fr: "… c’est encore plus balaise\nque mon déguisement."
-  en: "… he's even tougher than\nme with my disguise."
+  en: "… he’s even tougher than\nme with my disguise."
 
 - start: "056335" # 090-frederic 056247 + 88/236
   end:   "056397" # 090-frederic 056247 + 150/236
   fr: "Il traverse tout le pays\npour une interview."
-  en: "He's crossing the whole\ncountry for an interview."
+  en: "He’s crossing the whole\ncountry for an interview."
 
 - start: "056418" # 090-frederic 056247 + 171/236
   end:   "056492" # 090-frederic 056483 + 9/147
@@ -3776,17 +3784,17 @@ subtitles:
 - start: "056649" # 090-frederic 056630 + 19/231
   end:   "056699" # 090-frederic 056630 + 69/231
   fr: "C’est du journalisme total."
-  en: "It's total journalism."
+  en: "It’s total journalism."
 
 - start: "056720" # 090-frederic 056630 + 90/231
   end:   "056770" # 090-frederic 056630 + 140/231
   fr: "Il passe par l’Alaska, ce con !"
-  en: "Hey, he's going through Alaska, the idiot!"
+  en: "Hey, he’s going through Alaska, the idiot!"
 
 - start: "056772" # 090-frederic 056630 + 142/231
   end:   "056859" # 090-frederic 056630 + 229/231
   fr: "Monter à pied là-haut,\nputain faut être con !"
-  en: "Plus, walking all the way up there,\ndamn, you've got to be an idiot!"
+  en: "Plus, walking all the way up there,\ndamn, you’ve got to be an idiot!"
 
 - start: "056885" # 090-frederic 056861 + 24/472
   end:   "056985" # 090-frederic 056861 + 124/472
@@ -3795,17 +3803,17 @@ subtitles:
 
 - start: "056987" # 090-frederic 056861 + 126/472
   end:   "057082" # 090-frederic 056861 + 221/472
-  fr: "Mais vous m’avez donné envie.\nSauf qu'on va pas me reconnaître."
-  en: "now you've made me want to.\nExcept me, nobody will recognize me."
+  fr: "Mais vous m’avez donné envie.\nSauf qu’on va pas me reconnaître."
+  en: "now you’ve made me want to.\nExcept me, nobody will recognize me."
 
 - start: "057084" # 090-frederic 056861 + 223/472
   end:   "057170" # 090-frederic 056861 + 309/472
   fr: "C’est comme ça.\nUn vrai petit caméléon le Dave."
-  en: "That's just how it is.\nA real little chameleon, the Dave."
+  en: "That’s just how it is.\nA real little chameleon, the Dave."
 
 - start: "057197" # 090-frederic 056861 + 336/472
   end:   "057308" # 090-frederic 056861 + 447/472
-  en: "Don't you think I've bulked up\nlately? Want to see my disguise?"
+  en: "Don’t you think I’ve bulked up\nlately? Want to see my disguise?"
 
 - start: "057206" # 090-frederic 056861 + 345/472
   end:   "057271" # 090-frederic 056861 + 410/472
@@ -3834,7 +3842,7 @@ subtitles:
 
 - start: "057599" # 090-frederic 057581 + 18/299
   end:   "057729" # 090-frederic 057581 + 148/299
-  en: "That's barely believable.\nI find myself a super nice outfit."
+  en: "That’s barely believable.\nI find myself a super nice outfit."
 
 - start: "057599" # 090-frederic 057581 + 18/299
   end:   "057652" # 090-frederic 057581 + 71/299
@@ -3847,16 +3855,16 @@ subtitles:
 - start: "057779" # 090-frederic 057581 + 198/299
   end:   "057878" # 090-frederic 057581 + 297/299
   fr: "Une chemise dont je suis hyper fier,\net voilà comment on le félicite, le Dave."
-  en: "A shirt I'm super proud of, and that's\nhow the Dave gets congratulated."
+  en: "A shirt I’m super proud of, and that’s\nhow the Dave gets congratulated."
 
 - start: "057901" # 090-frederic 057880 + 21/236
   end:   "057960" # 090-frederic 057880 + 80/236
   fr: "Excuse-moi, mais là je pense à Steven."
-  en: "Sorry, but right now\nI'm thinking of Steven."
+  en: "Sorry, but right now\nI’m thinking of Steven."
 
 - start: "057975" # 090-frederic 057880 + 95/236
   end:   "058028" # 090-frederic 057880 + 148/236
-  en: "I tell myself that even\nthough he's on foot,"
+  en: "I tell myself that even\nthough he’s on foot,"
 
 - start: "057978" # 090-frederic 057880 + 98/236
   end:   "058118" # 090-frederic 058116 + 2/155
@@ -3869,7 +3877,7 @@ subtitles:
 - start: "058129" # 090-frederic 058116 + 13/155
   end:   "058240" # 090-frederic 058116 + 124/155
   style: italics
-  en: "My dear Peter, I've made it, though\nmy disguise isn't quite finished:"
+  en: "My dear Peter, I’ve made it, though\nmy disguise isn’t quite finished:"
 
 - start: "058132" # 090-frederic 058116 + 16/155
   end:   "058179" # 090-frederic 058116 + 63/155
@@ -3915,23 +3923,23 @@ subtitles:
 
 - start: "058644" # 090-frederic 058531 + 113/113
   end:   "058741" # 090-frederic 058698 + 43/109
-  fr: "Bonjour, je suis journaliste et j'enquête\nsur la mort de George Abitbol."
-  en: "Hello, Sir, I'm a journalist\ninvestigating George Abitbol's death."
+  fr: "Bonjour, je suis journaliste et j’enquête\nsur la mort de George Abitbol."
+  en: "Hello, Sir, I’m a journalist\ninvestigating George Abitbol’s death."
 
 - start: "058743" # 090-frederic 058698 + 45/109
   end:   "058830" # 090-frederic 058807 + 23/138
   fr: "Vous avez vécu au Texas.\nJe voudrais recueillir votre témoignage."
-  en: "I know you lived in Texas.\nI'd like to get your testimony."
+  en: "I know you lived in Texas.\nI’d like to get your testimony."
 
 - start: "058832" # 090-frederic 058807 + 25/138
   end:   "058861" # 090-frederic 058807 + 54/138
   fr: "Je vous arrête tout de suite."
-  en: "I'll stop you right there."
+  en: "I’ll stop you right there."
 
 - start: "058863" # 090-frederic 058807 + 56/138
   end:   "058943" # 090-frederic 058807 + 136/138
   fr: "Il y a erreur, je n’ai jamais\nmis les pieds au Texas."
-  en: "You must have the wrong person,\nI've never set foot in Texas."
+  en: "You must have the wrong person,\nI’ve never set foot in Texas."
 
 - start: "058945" # 090-frederic 058807 + 138/138
   end:   "059000" # 090-frederic 058945 + 55/68
@@ -3940,11 +3948,11 @@ subtitles:
 
 - start: "059002" # 090-frederic 058945 + 57/68
   end:   "059118" # 090-frederic 059013 + 105/225
-  en: "OK, fine. But then, I have to tell\nyou, I don't remember much anymore."
+  en: "OK, fine. But then, I have to tell\nyou, I don’t remember much anymore."
 
 - start: "059021" # 090-frederic 059013 + 8/225
   end:   "059041" # 090-frederic 059013 + 28/225
-  fr: "OK, c'est bon."
+  fr: "OK, c’est bon."
 
 - start: "059047" # 090-frederic 059013 + 34/225
   end:   "059117" # 090-frederic 059013 + 104/225
@@ -3981,13 +3989,13 @@ subtitles:
   end:   "059450" # 090-frederic 059375 + 75/129
   style: italics
   fr: "D’autant que je ne suis pas\nresté longtemps au Texas."
-  en: "Especially since I didn't\nstay long in Texas."
+  en: "Especially since I didn’t\nstay long in Texas."
 
 - start: "059452" # 090-frederic 059375 + 77/129
   end:   "059510" # 090-frederic 059504 + 6/286
   style: italics
   fr: "En fait, je ne vois pas\nce que je pourrais vous raconter."
-  en: "Actually, I don't see\nwhat I could tell you,"
+  en: "Actually, I don’t see\nwhat I could tell you,"
 
 - start: "059512" # 090-frederic 059504 + 8/286
   end:   "059613" # 090-frederic 059504 + 109/286
@@ -4001,7 +4009,7 @@ subtitles:
 
 - start: "059664" # 090-frederic 059504 + 160/286
   end:   "059759" # 090-frederic 059504 + 255/286
-  en: "So one, I don't remember, two,\nI didn't stay long, and finally"
+  en: "So one, I don’t remember, two,\nI didn’t stay long, and finally"
 
 - start: "059720" # 090-frederic 059504 + 216/286
   end:   "059752" # 090-frederic 059504 + 248/286
@@ -4015,7 +4023,7 @@ subtitles:
 - start: "059792" # 090-frederic 059790 + 2/237
   end:   "059863" # 090-frederic 059790 + 73/237
   fr: "Si vous ne voulez pas m’aider,\nallez vous faire enculer."
-  en: "Very well. Since you won't\nhelp me, go fuck yourself."
+  en: "Very well. Since you won’t\nhelp me, go fuck yourself."
 
 - start: "059883" # 090-frederic 059790 + 93/237
   end:   "059995" # 090-frederic 059790 + 205/237
@@ -4061,27 +4069,27 @@ subtitles:
 - start: "060231" # 090-frederic 060216 + 15/71
   end:   "060302" # 090-frederic 060287 + 15/158
   fr: "Mais avec ta tête de Français,\nvraiment je suis pas sûr."
-  en: "Only, with that French face\nof yours, I'm really not sure."
+  en: "Only, with that French face\nof yours, I’m really not sure."
 
 - start: "060325" # 090-frederic 060287 + 38/158
   end:   "060419" # 090-frederic 060287 + 132/158
   fr: "Tu as du boulot avant de faire\ncomme Steven. C’est le meilleur."
-  en: "There's a lot of work to do before\nyou're like Steven. He's the best."
+  en: "There’s a lot of work to do before\nyou’re like Steven. He’s the best."
 
 - start: "060455" # 090-frederic 060445 + 10/92
   end:   "060535" # 090-frederic 060445 + 90/92
   fr: "Je vais métamorphoser ma tête de\nFrançais, tu vas pas en croire tes yeux."
-  en: "I'll transform my French face, you'll see.\nYou won't believe your eyes."
+  en: "I’ll transform my French face, you’ll see.\nYou won’t believe your eyes."
 
 - start: "060537" # 090-frederic 060445 + 92/92
   end:   "060609" # 090-frederic 060578 + 31/86
   fr: "Moi aussi je vais au Texas,\nrécolter des témoignages."
-  en: "Besides, I'm going to Texas too,\nto gather two or three testimonies."
+  en: "Besides, I’m going to Texas too,\nto gather two or three testimonies."
 
 - start: "060611" # 090-frederic 060578 + 33/86
   end:   "060662" # 090-frederic 060578 + 84/86
   fr: "Mais je suis pas comme Steven,\nje prends l’avion."
-  en: "Except I'm not like Steven,\nI'm taking the plane."
+  en: "Except I’m not like Steven,\nI’m taking the plane."
 
 - start: "060664" # 090-frederic 060578 + 86/86
   end:   "060746" # 090-frederic 060664 + 82/183
@@ -4093,21 +4101,21 @@ subtitles:
   end:   "060786" # 090-frederic 060664 + 122/183
   style: italics
   fr: "Je crois bien que j’ai pris froid."
-  en: "I do believe I've caught a cold."
+  en: "I do believe I’ve caught a cold."
 
 - start: "061015" # 090-frederic 060948 + 67/396
   end:   "061082" # 090-frederic 060948 + 134/396
   fr: "Alors les bouseux,\nqui va me parler de George ?"
-  en: "So, hicks, who's going to\ntalk to me about George?"
+  en: "So, hicks, who’s going to\ntalk to me about George?"
 
 - start: "061084" # 090-frederic 060948 + 136/396
   end:   "061128" # 090-frederic 060948 + 180/396
   fr: "Qui c’est qui va tout dire à Dave ?"
-  en: "Who's going to tell Dave everything?"
+  en: "Who’s going to tell Dave everything?"
 
 - start: "061130" # 090-frederic 060948 + 182/396
   end:   "061181" # 090-frederic 060948 + 233/396
-  en: "OK, you're not saying\nanything, that's normal,"
+  en: "OK, you’re not saying\nanything, that’s normal,"
 
 - start: "061147" # 090-frederic 060948 + 199/396
   end:   "061210" # 090-frederic 060948 + 262/396
@@ -4115,7 +4123,7 @@ subtitles:
 
 - start: "061183" # 090-frederic 060948 + 235/396
   end:   "061231" # 090-frederic 060948 + 283/396
-  en: "you're a wooden cross, so keep quiet."
+  en: "you’re a wooden cross, so keep quiet."
 
 - start: "061210" # 090-frederic 060948 + 262/396
   end:   "061234" # 090-frederic 060948 + 286/396
@@ -4129,7 +4137,7 @@ subtitles:
 - start: "061474" # 090-frederic 061442 + 32/137
   end:   "061542" # 090-frederic 061442 + 100/137
   fr: "Tu veux pas me parler ?"
-  en: "OK, you don't want to talk to me, mmh?"
+  en: "OK, you don’t want to talk to me, mmh?"
 
 - start: "061544" # 090-frederic 061442 + 102/137
   end:   "061601" # 090-frederic 061579 + 22/155
@@ -4139,7 +4147,7 @@ subtitles:
 - start: "062088" # 090-frederic 062047 + 41/286
   end:   "062134" # 090-frederic 062047 + 87/286
   fr: "À mon avis, tu me\nprends pour un con."
-  en: "In my opinion, you're\ntaking me for a fool."
+  en: "In my opinion, you’re\ntaking me for a fool."
 
 - start: "062136" # 090-frederic 062047 + 89/286
   end:   "062195" # 090-frederic 062047 + 148/286
@@ -4168,13 +4176,13 @@ subtitles:
   end:   "062492" # 090-frederic 062424 + 68/117
   style: italics
   fr: "J’ai un nouvel ami. Il me suit partout,\nmais il est un peu con."
-  en: "I have a new friend, he follows me\neverywhere, but he's a bit dumb."
+  en: "I have a new friend, he follows me\neverywhere, but he’s a bit dumb."
 
 - start: "062494" # 090-frederic 062424 + 70/117
   end:   "062539" # 090-frederic 062424 + 115/117
   style: italics
   fr: "Tu me diras, il a cinq ans."
-  en: "Mind you, he's five years old."
+  en: "Mind you, he’s five years old."
 
 - start: "062560" # 090-frederic 062541 + 19/52
   end:   "062591" # 090-frederic 062541 + 50/52
@@ -4185,11 +4193,11 @@ subtitles:
 - start: "062593" # 090-frederic 062541 + 52/52
   end:   "062668" # 100-jacqueline 062655 + 13/145
   fr: "Écoutez, on m’a dit que vous\nétiez fiancée à George."
-  en: "Listen, I've been told you\nwere engaged to George."
+  en: "Listen, I’ve been told you\nwere engaged to George."
 
 - start: "062670" # 100-jacqueline 062655 + 15/145
   end:   "062798" # 100-jacqueline 062655 + 143/145
-  en: "That's what he wanted people\nto believe. And… he succeeded."
+  en: "That’s what he wanted people\nto believe. And… he succeeded."
 
 - start: "062675" # 100-jacqueline 062655 + 20/145
   end:   "062725" # 100-jacqueline 062655 + 70/145
@@ -4217,7 +4225,7 @@ subtitles:
 - start: "063052" # 100-jacqueline 062984 + 68/159
   end:   "063126" # 100-jacqueline 062984 + 142/159
   fr: "Mais il était lourd, et collant."
-  en: "But you can't imagine how\nheavy-handed he was, and clingy."
+  en: "But you can’t imagine how\nheavy-handed he was, and clingy."
 
 - start: "063128" # 100-jacqueline 062984 + 144/159
   end:   "063216" # 100-jacqueline 063143 + 73/449
@@ -4227,16 +4235,16 @@ subtitles:
 - start: "063230" # 100-jacqueline 063143 + 87/449
   end:   "063299" # 100-jacqueline 063143 + 156/449
   fr: "J’aurais peut-être dû agir autrement,\nmais c’était impossible."
-  en: "Looking back I tell myself maybe\nI should've acted differently,"
+  en: "Looking back I tell myself maybe\nI should’ve acted differently,"
 
 - start: "063301" # 100-jacqueline 063143 + 158/449
   end:   "063436" # 100-jacqueline 063143 + 293/449
   fr: "Aucune femme n’aurait voulu\nde lui à cette époque."
-  en: "but it was impossible. Because no\nwoman would've wanted him back then."
+  en: "but it was impossible. Because no\nwoman would’ve wanted him back then."
 
 - start: "063459" # 100-jacqueline 063143 + 316/449
   end:   "063546" # 100-jacqueline 063143 + 403/449
-  en: "He was too oafish, too clumsy,\nhe wouldn't let go of my bush."
+  en: "He was too oafish, too clumsy,\nhe wouldn’t let go of my bush."
 
 - start: "063460" # 100-jacqueline 063143 + 317/449
   end:   "063508" # 100-jacqueline 063143 + 365/449
@@ -4264,7 +4272,7 @@ subtitles:
 - start: "063859" # 100-jacqueline 063592 + 267/843
   end:   "063915" # 100-jacqueline 063592 + 323/843
   fr: "Vous savez bien que\nje ne vous aime pas, George."
-  en: "You know very well I\ndon't love you, George."
+  en: "You know very well I\ndon’t love you, George."
 
 - start: "063917" # 100-jacqueline 063592 + 325/843
   end:   "063988" # 100-jacqueline 063592 + 396/843
@@ -4293,11 +4301,11 @@ subtitles:
 - start: "064111" # 100-jacqueline 063592 + 519/843
   end:   "064153" # 100-jacqueline 063592 + 561/843
   fr: "Vous me trouvez pas désirable ?"
-  en: "Don't you find me desirable?"
+  en: "Don’t you find me desirable?"
 
 - start: "064192" # 100-jacqueline 063592 + 600/843
   end:   "064324" # 100-jacqueline 063592 + 732/843
-  en: "It's not that, George.\nIt's not that you're not desirable."
+  en: "It’s not that, George.\nIt’s not that you’re not desirable."
 
 - start: "064200" # 100-jacqueline 063592 + 608/843
   end:   "064243" # 100-jacqueline 063592 + 651/843
@@ -4314,7 +4322,7 @@ subtitles:
 
 - start: "064411" # 100-jacqueline 063592 + 819/843
   end:   "064553" # 100-jacqueline 064543 + 10/98
-  en: "- Say, your glasses are filthy.\n- So what, I'm not your maid!"
+  en: "- Say, your glasses are filthy.\n- So what, I’m not your maid!"
 
 - start: "064420" # 100-jacqueline 063592 + 828/843
   end:   "064469" # 100-jacqueline 064435 + 34/108
@@ -4326,8 +4334,8 @@ subtitles:
 
 - start: "064573" # 100-jacqueline 064543 + 30/98
   end:   "064652" # 100-jacqueline 064641 + 11/224
-  fr: "N’empêche qu’une fois\nque les choses réblblbl…"
-  en: "Well, all the same, once things reblblbl…"
+  fr: "N’empêche qu’une fois\nque je vous aurai baisblbl…"
+  en: "Well, all the same,\nonce you and I have bangblbl…"
 
 - start: "064664" # 100-jacqueline 064641 + 23/224
   end:   "064687" # 100-jacqueline 064641 + 46/224
@@ -4335,7 +4343,7 @@ subtitles:
 
 - start: "064759" # 100-jacqueline 064641 + 118/224
   end:   "064899" # 100-jacqueline 064865 + 34/36
-  en: "George! I've already told you not to talk\nwhile drinking, it's bad for the stomach."
+  en: "George! I’ve already told you not to talk\nwhile drinking, it’s bad for the stomach."
 
 - start: "064804" # 100-jacqueline 064641 + 163/224
   end:   "064859" # 100-jacqueline 064641 + 218/224
@@ -4367,18 +4375,18 @@ subtitles:
 - start: "065305" # 100-jacqueline 065060 + 245/346
   end:   "065384" # 100-jacqueline 065060 + 324/346
   fr: "Pourtant, j’aimerais pas que\nl’homme qui l’a tué vous échappe."
-  en: "Still, I wouldn't want the man who\nkilled him to get away from you."
+  en: "Still, I wouldn’t want the man who\nkilled him to get away from you."
 
 - start: "065406" # 100-jacqueline 065060 + 346/346
   end:   "065499" # 100-jacqueline 065486 + 13/114
   fr: "Ça va, il y a pas le feu,\non n’est pas aux pièces."
-  en: "Hey, oh, easy, huh. There's no fire,\nwe're not paid by the piece."
+  en: "Hey, oh, easy, huh. There’s no fire,\nwe’re not paid by the piece."
 
 - start: "065521" # 100-jacqueline 065486 + 35/114
   end:   "065598" # 100-jacqueline 065486 + 112/114
   style: italics
   fr: "Mon cher Peter,\nje touche enfin au but."
-  en: "My dear Peter, I'm\nfinally reaching my goal."
+  en: "My dear Peter, I’m\nfinally reaching my goal."
 
 - start: "065600" # 100-jacqueline 065486 + 114/114
   end:   "065668" # 100-jacqueline 065600 + 68/94
@@ -4412,16 +4420,16 @@ subtitles:
 - start: "065985" # 100-jacqueline 065901 + 84/153
   end:   "066070" # 100-jacqueline 066054 + 16/80
   fr: "Je vais te filer du biscuit sur\nGeorge pour ta feuille de chou."
-  en: "I'll give you something to chew\non about George for your rag."
+  en: "I’ll give you something to chew\non about George for your rag."
 
 - start: "066072" # 100-jacqueline 066054 + 18/80
   end:   "066132" # 100-jacqueline 066054 + 78/80
   fr: "Ça va fuser,\nles potins, les ragots."
-  en: "The gossip, the rumors, it's gonna fly."
+  en: "The gossip, the rumors, it’s gonna fly."
 
 - start: "066134" # 100-jacqueline 066054 + 80/80
   end:   "066221" # 100-jacqueline 066211 + 10/64
-  en: "It's my profession, me, testifying.\nMy testimonies ain't crap."
+  en: "It’s my profession, me, testifying.\nMy testimonies ain’t crap."
 
 - start: "066139" # 100-jacqueline 066134 + 5/77
   end:   "066183" # 100-jacqueline 066134 + 49/77
@@ -4434,7 +4442,7 @@ subtitles:
 - start: "066244" # 100-jacqueline 066211 + 33/64
   end:   "066283" # 100-jacqueline 066275 + 8/101
   fr: "Mais je suis un peu surpris."
-  en: "But I'm a little surprised."
+  en: "But I’m a little surprised."
 
 - start: "066285" # 100-jacqueline 066275 + 10/101
   end:   "066374" # 100-jacqueline 066275 + 99/101
@@ -4449,12 +4457,12 @@ subtitles:
 - start: "066443" # 100-jacqueline 066376 + 67/67
   end:   "066537" # 100-jacqueline 066443 + 94/270
   fr: "Il faut pas de vraies informations\npour vendre un journal."
-  en: "But you don't need real\ninformation to sell a newspaper."
+  en: "But you don’t need real\ninformation to sell a newspaper."
 
 - start: "066539" # 100-jacqueline 066443 + 96/270
   end:   "066627" # 100-jacqueline 066443 + 184/270
   fr: "La vérité, ça n’a jamais intéressé.\nRegarde George, par exemple."
-  en: "Nobody's ever cared about the truth.\nHere, take George, for example."
+  en: "Nobody’s ever cared about the truth.\nHere, take George, for example."
 
 - start: "066629" # 100-jacqueline 066443 + 186/270
   end:   "066719" # 100-jacqueline 066713 + 6/84
@@ -4472,7 +4480,7 @@ subtitles:
   end:   "066859" # 100-jacqueline 066849 + 10/39
   style: italics
   fr: "Mais faut savoir la rendre\nexcitante, la vérité."
-  en: "But you've got to make the truth exciting."
+  en: "But you’ve got to make the truth exciting."
 
 - start: "066861" # 100-jacqueline 066849 + 12/39
   end:   "066886" # 100-jacqueline 066849 + 37/39
@@ -4502,7 +4510,7 @@ subtitles:
   end:   "067091" # 100-jacqueline 067040 + 51/379
   style: italics
   fr: "Ah ouais, c’est bon comme ça."
-  en: "Ah yeah, that's good like that."
+  en: "Ah yeah, that’s good like that."
 
 - start: "067481" # 110-actor 067419 + 62/106
   end:   "067523" # 110-actor 067419 + 104/106
@@ -4511,7 +4519,7 @@ subtitles:
 
 - start: "067525" # 110-actor 067419 + 106/106
   end:   "067608" # 110-actor 067525 + 83/447
-  en: "It's nothing but trouble.\nTotal journalism is totally dumb."
+  en: "It’s nothing but trouble.\nTotal journalism is totally dumb."
 
 - start: "067530" # 110-actor 067525 + 5/447
   end:   "067557" # 110-actor 067525 + 32/447
@@ -4555,7 +4563,7 @@ subtitles:
 
 - start: "068088" # 110-actor 068072 + 16/148
   end:   "068174" # 110-actor 068072 + 102/148
-  en: "- We're fed up.\n- As you see fit."
+  en: "- We’re fed up.\n- As you see fit."
 
 - start: "068093" # 110-actor 068072 + 21/148
   end:   "068116" # 110-actor 068072 + 44/148
@@ -4571,7 +4579,7 @@ subtitles:
 
 - start: "068461" # 110-actor 068220 + 241/241
   end:   "068564" # 110-actor 068544 + 20/80
-  en: "Why, if it isn't nice Dave.\nHas he put his old shirt back on?"
+  en: "Why, if it isn’t nice Dave.\nHas he put his old shirt back on?"
 
 - start: "068473" # 110-actor 068461 + 12/83
   end:   "068526" # 110-actor 068461 + 65/83
@@ -4584,7 +4592,7 @@ subtitles:
 - start: "068566" # 110-actor 068544 + 22/80
   end:   "068645" # 110-actor 068624 + 21/67
   fr: "Voulez-vous être ma femme,\net après on boira un café ?"
-  en: "Do you want to be my wife, and\nafterwards we'll have a coffee?"
+  en: "Do you want to be my wife, and\nafterwards we’ll have a coffee?"
 
 - start: "068647" # 110-actor 068624 + 23/67
   end:   "068688" # 110-actor 068624 + 64/67
@@ -4594,7 +4602,7 @@ subtitles:
 - start: "068782" # 110-actor 068691 + 91/299
   end:   "068882" # 110-actor 068691 + 191/299
   fr: "En y réfléchissant, ça n’a pas\nune chance sur 100 de marcher."
-  en: "Thinking it over, I don't think our story\nhas a one in a hundred chance of working."
+  en: "Thinking it over, I don’t think our story\nhas a one in a hundred chance of working."
 
 - start: "068884" # 110-actor 068691 + 193/299
   end:   "068914" # 110-actor 068691 + 223/299
@@ -4608,7 +4616,7 @@ subtitles:
 - start: "068961" # 110-actor 068691 + 270/299
   end:   "069011" # 110-actor 068990 + 21/120
   fr: "J’imagine que j’aurai pas\nde pension, radin !"
-  en: "I suppose I won't get\nany alimony, cheapskate!"
+  en: "I suppose I won’t get\nany alimony, cheapskate!"
 
 - start: "069013" # 110-actor 068990 + 23/120
   end:   "069082" # 110-actor 068990 + 92/120
@@ -4655,7 +4663,7 @@ subtitles:
 - start: "069562" # 110-actor 069544 + 18/85
   end:   "069627" # 110-actor 069544 + 83/85
   fr: "Ça a l’air facile ?\nEn fait, c’est pas évident."
-  en: "Looks easy, huh? Actually,\nit's not that simple."
+  en: "Looks easy, huh? Actually,\nit’s not that simple."
 
 - start: "069629" # 110-actor 069544 + 85/85
   end:   "069687" # 110-actor 069629 + 58/60
@@ -4664,7 +4672,7 @@ subtitles:
 
 - start: "069689" # 110-actor 069629 + 60/60
   end:   "069868" # 110-actor 069689 + 179/181
-  en: "But all you think about is work!\nI bet you can't even talk like this."
+  en: "But all you think about is work!\nI bet you can’t even talk like this."
 
 - start: "069702" # 110-actor 069689 + 13/181
   end:   "069753" # 110-actor 069689 + 64/181
@@ -4677,12 +4685,12 @@ subtitles:
 - start: "069870" # 110-actor 069689 + 181/181
   end:   "069901" # 110-actor 069870 + 31/117
   fr: "Oui, ça c’est vrai."
-  en: "Mmyeah, that's true."
+  en: "Mmyeah, that’s true."
 
 - start: "069903" # 110-actor 069870 + 33/117
   end:   "069955" # 110-actor 069870 + 85/117
   fr: "Faut apprendre, faut pas\nrester comme ça !"
-  en: "Well, you have to learn,\nyou can't stay like that!"
+  en: "Well, you have to learn,\nyou can’t stay like that!"
 
 - start: "069957" # 110-actor 069870 + 87/117
   end:   "070009" # 110-actor 069987 + 22/168
@@ -4692,17 +4700,17 @@ subtitles:
 - start: "070316" # 110-actor 070306 + 10/51
   end:   "070341" # 110-actor 070306 + 35/51
   fr: "Salut, ça va ?"
-  en: "Hi, how's it going?"
+  en: "Hi, how’s it going?"
 
 - start: "070357" # 110-actor 070306 + 51/51
   end:   "070465" # 110-actor 070357 + 108/110
   fr: "J’ai une proposition,\nvachement bien, super balaise."
-  en: "Listen, I've got something to offer\nyou, really great, super heavy."
+  en: "Listen, I’ve got something to offer\nyou, really great, super heavy."
 
 - start: "070467" # 110-actor 070357 + 110/110
   end:   "070585" # 110-actor 070467 + 118/171
   fr: "On serait deux irresponsables\npayés par la CIA avec un hélicoptère."
-  en: "We'd both be totally irresponsible,\npaid by the CIA with a helicopter."
+  en: "We’d both be totally irresponsible,\npaid by the CIA with a helicopter."
 
 - start: "070611" # 110-actor 070467 + 144/171
   end:   "070636" # 110-actor 070467 + 169/171
@@ -4712,7 +4720,7 @@ subtitles:
 - start: "070638" # 110-actor 070467 + 171/171
   end:   "070756" # 110-actor 070748 + 8/49
   fr: "Un super hélicoptère intelli-\ngemment appelé Supercopter."
-  en: "A super helicopter that we've\ncleverly named Supercopter."
+  en: "A super helicopter that we’ve\ncleverly named Supercopter."
 
 - start: "070797" # 110-actor 070748 + 49/49
   end:   "070827" # 110-actor 070797 + 30/122
@@ -4735,7 +4743,7 @@ subtitles:
 
 - start: "071219" # 110-actor 071204 + 15/127
   end:   "071303" # 110-actor 071204 + 99/127
-  en: "- Look, that's him, there.\n- Who, the tomato juice?"
+  en: "- Look, that’s him, there.\n- Who, the tomato juice?"
 
 - start: "071220" # 110-actor 071204 + 16/127
   end:   "071264" # 110-actor 071204 + 60/127
@@ -4768,12 +4776,12 @@ subtitles:
 - start: "071875" # 110-actor 071724 + 151/240
   end:   "071979" # 110-actor 071964 + 15/78
   fr: "Vous êtes un grand acteur,\nvous devriez pouvoir le faire."
-  en: "You're a great actor, you\nshould be able to do it, right?"
+  en: "You’re a great actor, you\nshould be able to do it, right?"
 
 - start: "072042" # 110-actor 071964 + 78/78
   end:   "072088" # 110-actor 072042 + 46/378
   fr: "OK, je vais vous la mimer."
-  en: "OK, I'll mime it for you."
+  en: "OK, I’ll mime it for you."
 
 - start: "072090" # 110-actor 072042 + 48/378
   end:   "072136" # 110-actor 072042 + 94/378
@@ -4783,7 +4791,7 @@ subtitles:
 
 - start: "072150" # 110-actor 072042 + 108/378
   end:   "072229" # 110-actor 072042 + 187/378
-  en: "- Damn it, it can't be the season, no way.\n- Hey, Sir!"
+  en: "- Damn it, it can’t be the season, no way.\n- Hey, Sir!"
 
 - start: "072154" # 110-actor 072042 + 112/378
   end:   "072211" # 110-actor 072042 + 169/378
@@ -4806,7 +4814,7 @@ subtitles:
 - start: "072438" # 110-actor 072420 + 18/102
   end:   "072520" # 110-actor 072420 + 100/102
   fr: "Je vais vous poser une question,\nsi vous répondez bien\nje vous laisse le passage."
-  en: "I'm going to ask you a question, if you\nanswer correctly I'll let you through."
+  en: "I’m going to ask you a question, if you\nanswer correctly I’ll let you through."
 
 - start: "072522" # 110-actor 072420 + 102/102
   end:   "072564" # 110-actor 072522 + 42/52
@@ -4815,7 +4823,7 @@ subtitles:
 
 - start: "072566" # 110-actor 072522 + 44/52
   end:   "072643" # 110-actor 072574 + 69/95
-  en: "Top! Who am I? I'm a France 3\nTV host, I'm disguised in black."
+  en: "Top! Who am I? I’m a France 3\nTV host, I’m wearing blackface."
 
 - start: "072573" # 110-actor 072522 + 51/52
   end:   "072618" # 110-actor 072574 + 44/95
@@ -4844,11 +4852,11 @@ subtitles:
 - start: "072763" # 110-actor 072746 + 17/230
   end:   "072807" # 110-actor 072746 + 61/230
   fr: "Tu es Julien Lepers, c’est ça ?"
-  en: "You're… You're Julien Lepers, is that it?"
+  en: "You’re… You’re Julien Lepers, is that it?"
 
 - start: "072809" # 110-actor 072746 + 63/230
   end:   "072922" # 110-actor 072746 + 176/230
-  en: "- Yes, that's it, I'm Julien Lepers!\n- Good! Good old Julien."
+  en: "- Yes, that’s it, I’m Julien Lepers!\n- Good! Good old Julien."
 
 - start: "072817" # 110-actor 072746 + 71/230
   end:   "072852" # 110-actor 072746 + 106/230
@@ -4890,7 +4898,7 @@ subtitles:
 
 - start: "073426" # 110-actor 073400 + 26/361
   end:   "073554" # 110-actor 073400 + 154/361
-  en: "He's very famous. On the other hand,\nbefore that, he was a complete unknown."
+  en: "He’s very famous. On the other hand,\nbefore that, he was a complete unknown."
 
 - start: "073434" # 110-actor 073400 + 34/361
   end:   "073470" # 110-actor 073400 + 70/361
@@ -4907,7 +4915,7 @@ subtitles:
 
 - start: "073646" # 110-actor 073400 + 246/361
   end:   "073788" # 110-actor 073761 + 27/256
-  en: "- I think he's very tall.\n- On the other hand, before, he was short."
+  en: "- I think he’s very tall.\n- On the other hand, before, he was short."
 
 - start: "073649" # 110-actor 073400 + 249/361
   end:   "073691" # 110-actor 073400 + 291/361
@@ -4942,7 +4950,7 @@ subtitles:
 - start: "074399" # 110-actor 074376 + 23/223
   end:   "074482" # 110-actor 074376 + 106/223
   fr: "J’ai un trou de mémoire, quel est\nle titre de votre plus grand film ?"
-  en: "Say, I'm having a memory lapse, can you\ntell me the title of your greatest film?"
+  en: "Say, I’m having a memory lapse, can you\ntell me the title of your greatest film?"
 
 - start: "074484" # 110-actor 074376 + 108/223
   end:   "074522" # 110-actor 074376 + 146/223
@@ -4957,7 +4965,7 @@ subtitles:
 - start: "074695" # 110-actor 074636 + 59/59
   end:   "074737" # 110-actor 074695 + 42/325
   fr: "Putain, il est costaud cet acteur."
-  en: "Damn, he's good, this actor."
+  en: "Damn, he’s good, this actor."
 
 - start: "074739" # 110-actor 074695 + 44/325
   end:   "074807" # 110-actor 074695 + 112/325
@@ -4967,12 +4975,12 @@ subtitles:
 - start: "074809" # 110-actor 074695 + 114/325
   end:   "074886" # 110-actor 074695 + 191/325
   fr: "Comme mon fute, chez un mec\ndans les Vosges, tu connais pas."
-  en: "Same time as my pants, from a guy\nin the Vosges, you don't know him."
+  en: "Same time as my pants, from a guy\nin the Vosges, you don’t know him."
 
 - start: "074888" # 110-actor 074695 + 193/325
   end:   "074960" # 110-actor 074695 + 265/325
   fr: "Ah ouais, c’est vrai que\ntu es vosgien, toi."
-  en: "Ah, yeah, yeah. That's right,\nyou're from the Vosges, you."
+  en: "Ah, yeah, yeah. That’s right,\nyou’re from the Vosges, you."
 
 - start: "075062" # 120-yves 075020 + 42/73
   end:   "075100" # 120-yves 075093 + 7/23
@@ -4997,11 +5005,11 @@ subtitles:
 - start: "075256" # 120-yves 075189 + 67/128
   end:   "075337" # 120-yves 075317 + 20/948
   fr: "Je sais que c’était l’homme le plus\nclasse du monde, c’est tout."
-  en: "I know he was the classiest man\nin the world, but that's all."
+  en: "I know he was the classiest man\nin the world, but that’s all."
 
 - start: "075339" # 120-yves 075317 + 22/948
   end:   "075467" # 120-yves 075317 + 150/948
-  en: "Me, I'm a guy who's done a lot for\necology. I assure you, it's true, huh."
+  en: "I’m a guy who’s done a lot for\nthe environment. I swear, it’s true."
 
 - start: "075341" # 120-yves 075317 + 24/948
   end:   "075433" # 120-yves 075317 + 116/948
@@ -5014,7 +5022,7 @@ subtitles:
 - start: "075469" # 120-yves 075317 + 152/948
   end:   "075534" # 120-yves 075317 + 217/948
   style: italics
-  en: "Say, what if I told you there's\nnothing I loved more than long"
+  en: "Say, what if I told you there’s\nnothing I loved more than long"
 
 - start: "075476" # 120-yves 075317 + 159/948
   end:   "075531" # 120-yves 075317 + 214/948
@@ -5078,7 +5086,7 @@ subtitles:
 - start: "076569" # 120-yves 076374 + 195/233
   end:   "076627" # 120-yves 076607 + 20/49
   fr: "J’ai peut-être qu’un bras,\nmais je suis pas manchot !"
-  en: "I may only have one arm,\nbut… I'm not armless!"
+  en: "I may only have one arm,\nbut… I’m not armless!"
 
 - start: "076629" # 120-yves 076607 + 22/49
   end:   "076654" # 120-yves 076607 + 47/49
@@ -5088,7 +5096,7 @@ subtitles:
 - start: "076656" # 120-yves 076607 + 49/49
   end:   "076734" # 120-yves 076725 + 9/46
   fr: "En puissance intellectuelle,\non va voir ce que tu vaux."
-  en: "In intellectual power,\nwe'll see what you're worth."
+  en: "In intellectual power,\nwe’ll see what you’re worth."
 
 - start: "076736" # 120-yves 076725 + 11/46
   end:   "076793" # 120-yves 076771 + 22/330
@@ -5097,7 +5105,7 @@ subtitles:
 
 - start: "076795" # 120-yves 076771 + 24/330
   end:   "076928" # 120-yves 076771 + 157/330
-  en: "Very well. It's a riddle.\nWhat has three arms, only one hat,"
+  en: "Very well. It’s a riddle.\nWhat has three arms, only one hat,"
 
 - start: "076796" # 120-yves 076771 + 25/330
   end:   "076823" # 120-yves 076771 + 52/330
@@ -5130,12 +5138,12 @@ subtitles:
 - start: "077118" # 120-yves 077101 + 17/30
   end:   "077153" # 120-yves 077131 + 22/63
   fr: "Mais c’est toi, et ton…"
-  en: "But that's you, and your…"
+  en: "But that’s you, and your…"
 
 - start: "077220" # 120-yves 077194 + 26/138
   end:   "077330" # 120-yves 077194 + 136/138
   fr: "Mais aucun problème.\nC’est le cowboy de Tchernobyl."
-  en: "No problem at all.\nIt's the Chernobyl cowboy."
+  en: "No problem at all.\nIt’s the Chernobyl cowboy."
 
 - start: "077347" # 120-yves 077332 + 15/43
   end:   "077373" # 120-yves 077332 + 41/43
@@ -5145,7 +5153,7 @@ subtitles:
 - start: "077375" # 120-yves 077332 + 43/43
   end:   "077477" # 120-yves 077375 + 102/141
   fr: "Au revoir, Messieurs-Dames.\nC’est ça, la puissance intellectuelle."
-  en: "Goodbye, ladies and gentlemen.\nThat's intellectual power."
+  en: "Goodbye, ladies and gentlemen.\nThat’s intellectual power."
 
 - start: "077496" # 120-yves 077375 + 121/141
   end:   "077540" # 120-yves 077516 + 24/102
@@ -5154,7 +5162,7 @@ subtitles:
 
 - start: "077690" # 120-yves 077618 + 72/559
   end:   "077854" # 120-yves 077618 + 236/559
-  en: "Oh, smells like rain. Let's go home,\nand we'll make up a little charade."
+  en: "Oh, smells like rain. Let’s go home,\nand we’ll make up a little charade."
 
 - start: "077694" # 120-yves 077618 + 76/559
   end:   "077734" # 120-yves 077618 + 116/559
@@ -5167,7 +5175,7 @@ subtitles:
 - start: "077856" # 120-yves 077618 + 238/559
   end:   "077906" # 120-yves 077618 + 288/559
   fr: "Et là, il sera bien feinté."
-  en: "And then, he'll be well and truly fooled."
+  en: "And then, he’ll be well and truly fooled."
 
 - start: "078076" # 120-yves 077618 + 458/559
   end:   "078133" # 120-yves 077618 + 515/559
@@ -5187,21 +5195,21 @@ subtitles:
 - start: "078477" # 120-yves 078335 + 142/254
   end:   "078526" # 120-yves 078335 + 191/254
   fr: "L’affaire Abitbol, c’est pas\nune affaire pour vous."
-  en: "The Abitbol case isn't\na case for you guys,"
+  en: "The Abitbol case isn’t\na case for you guys,"
 
 - start: "078528" # 120-yves 078335 + 193/254
   end:   "078588" # 120-yves 078335 + 253/254
   fr: "Et mon patron n’aime\npas trop les fouineurs."
-  en: "and my boss doesn't much like snoops."
+  en: "and my boss doesn’t much like snoops."
 
 - start: "078612" # 120-yves 078589 + 23/91
   end:   "078655" # 120-yves 078589 + 66/91
   fr: "Je vais te dire une chose."
-  en: "So, I'm going to tell you one thing."
+  en: "So, I’m going to tell you one thing."
 
 - start: "078684" # 120-yves 078680 + 4/31
   end:   "078709" # 120-yves 078680 + 29/31
-  en: "There's some mud…"
+  en: "There’s some mud…"
 
 - start: "078694" # 120-yves 078680 + 14/31
   end:   "078755" # 125-hammond 078749 + 6/349
@@ -5209,7 +5217,7 @@ subtitles:
 
 - start: "078711" # 120-yves 078680 + 31/31
   end:   "078747" # 120-yves 078711 + 36/38
-  en: "… that it's better not to stir it up!"
+  en: "… that it’s better not to stir it up!"
 
 - start: "078788" # 125-hammond 078749 + 39/349
   end:   "078852" # 125-hammond 078749 + 103/349
@@ -5222,12 +5230,12 @@ subtitles:
 - start: "078858" # 125-hammond 078749 + 109/349
   end:   "078941" # 125-hammond 078749 + 192/349
   fr: "On a reçu mes tricots de peau\nen polystyrène expansé ?"
-  en: "No, I was asking whether we'd received\nmy expanded polystyrene undershirts."
+  en: "No, I was asking whether we’d received\nmy expanded polystyrene undershirts."
 
 - start: "078943" # 125-hammond 078749 + 194/349
   end:   "078993" # 125-hammond 078749 + 244/349
   fr: "Je comprends pas,\nils auraient dû être là."
-  en: "I don't understand,\nthey should be here by now."
+  en: "I don’t understand,\nthey should be here by now."
 
 - start: "078992" # 125-hammond 078749 + 243/349
   end:   "079022" # 125-hammond 078749 + 273/349
@@ -5235,7 +5243,7 @@ subtitles:
 
 - start: "078995" # 125-hammond 078749 + 246/349
   end:   "079062" # 125-hammond 078749 + 313/349
-  en: "- Ask the switchboard.\n- Ah, thanks, that's really helpful."
+  en: "- Ask the switchboard.\n- Ah, thanks, that’s really helpful."
 
 - start: "079026" # 125-hammond 078749 + 277/349
   end:   "079061" # 125-hammond 078749 + 312/349
@@ -5248,7 +5256,7 @@ subtitles:
 
 - start: "079334" # 125-hammond 079098 + 236/381
   end:   "079396" # 125-hammond 079098 + 298/381
-  en: "You're starting to piss me off,\nProfessor, you know that?"
+  en: "You’re starting to piss me off,\nProfessor, you know that?"
 
 - start: "079344" # 125-hammond 079098 + 246/381
   end:   "079442" # 125-hammond 079098 + 344/381
@@ -5256,7 +5264,7 @@ subtitles:
 
 - start: "079398" # 125-hammond 079098 + 300/381
   end:   "079435" # 125-hammond 079098 + 337/381
-  en: "OK, hold on, I've got a call for you."
+  en: "OK, hold on, I’ve got a call for you."
 
 - start: "079437" # 125-hammond 079098 + 339/381
   end:   "079481" # 125-hammond 079479 + 2/167
@@ -5265,7 +5273,7 @@ subtitles:
 
 - start: "079483" # 125-hammond 079479 + 4/167
   end:   "079534" # 125-hammond 079479 + 55/167
-  en: "Professor, I'm investigating\nGeorge Abitbol,"
+  en: "Professor, I’m investigating\nGeorge Abitbol,"
 
 - start: "079504" # 125-hammond 079479 + 25/167
   end:   "079582" # 125-hammond 079479 + 103/167
@@ -5273,7 +5281,7 @@ subtitles:
 
 - start: "079536" # 125-hammond 079479 + 57/167
   end:   "079619" # 125-hammond 079479 + 140/167
-  en: "and I'd like to ask you two or three\nquestions about your father, Joël Hammond."
+  en: "and I’d like to ask you two or three\nquestions about your father, Joël Hammond."
 
 - start: "079584" # 125-hammond 079479 + 105/167
   end:   "079653" # 125-hammond 079646 + 7/348
@@ -5285,7 +5293,7 @@ subtitles:
 
 - start: "079676" # 125-hammond 079646 + 30/348
   end:   "079763" # 125-hammond 079646 + 117/348
-  en: "That's good. At the moment,\nI have a slight costume problem,"
+  en: "That’s good. At the moment,\nI have a slight costume problem,"
 
 - start: "079681" # 125-hammond 079646 + 35/348
   end:   "079703" # 125-hammond 079646 + 57/348
@@ -5302,12 +5310,12 @@ subtitles:
 - start: "079820" # 125-hammond 079646 + 174/348
   end:   "079890" # 125-hammond 079646 + 244/348
   fr: "Mais ça va s’arranger,\nje ne suis pas inquiet."
-  en: "But it should get sorted\nout soon, I'm not worried."
+  en: "But it should get sorted\nout soon, I’m not worried."
 
 - start: "079892" # 125-hammond 079646 + 246/348
   end:   "079992" # 125-hammond 079646 + 346/348
   fr: "Chez moi cet après-midi ?\nVers cinq heures."
-  en: "Let's meet at my place this afternoon,\nmmh? Around five o'clock?"
+  en: "Let’s meet at my place this afternoon,\nmmh? Around five o’clock?"
 
 - start: "080046" # 125-hammond 079994 + 52/162
   end:   "080126" # 125-hammond 079994 + 132/162
@@ -5323,7 +5331,7 @@ subtitles:
 
 - start: "080128" # 125-hammond 079994 + 134/162
   end:   "080161" # 125-hammond 080156 + 5/51
-  en: "OK, I'll try to remember, huh."
+  en: "OK, I’ll try to remember, huh."
 
 - start: "080163" # 125-hammond 080156 + 7/51
   end:   "080188" # 125-hammond 080156 + 32/51
@@ -5344,7 +5352,7 @@ subtitles:
 
 - start: "080442" # 125-hammond 080326 + 116/222
   end:   "080524" # 125-hammond 080326 + 198/222
-  en: "Ha ha ha, you show up, you're\nnot even in your own home…"
+  en: "Ha ha ha, you show up, you’re\nnot even in your own home…"
 
 - start: "080526" # 125-hammond 080326 + 200/222
   end:   "080631" # 125-hammond 080548 + 83/102
@@ -5365,16 +5373,16 @@ subtitles:
 - start: "080687" # 125-hammond 080650 + 37/76
   end:   "080728" # 125-hammond 080726 + 2/91
   fr: "Vous êtes un sacré sans-gêne !"
-  en: "Ha ha, you, you've got some nerve!"
+  en: "Ha ha, you, you’ve got some nerve!"
 
 - start: "080730" # 125-hammond 080726 + 4/91
   end:   "080823" # 125-hammond 080817 + 6/40
   fr: "Merci. Arrêtez, vous me\ngênez, je vais rougir."
-  en: "Thank you. Oh, stop it, you're\nembarrassing me, I'm going to blush."
+  en: "Thank you. Oh, stop it, you’re\nembarrassing me, I’m going to blush."
 
 - start: "080825" # 125-hammond 080817 + 8/40
   end:   "080868" # 125-hammond 080857 + 11/171
-  en: "Actually, I'd like you to…"
+  en: "Actually, I’d like you to…"
 
 - start: "080832" # 125-hammond 080817 + 15/40
   end:   "080929" # 125-hammond 080857 + 72/171
@@ -5391,12 +5399,12 @@ subtitles:
 - start: "080981" # 125-hammond 080857 + 124/171
   end:   "081013" # 125-hammond 080857 + 156/171
   fr: "Bien sûr, c’est possible."
-  en: "Of course, it's possible."
+  en: "Of course, it’s possible."
 
 - start: "081028" # 125-hammond 080857 + 171/171
   end:   "081092" # 125-hammond 081028 + 64/237
   fr: "Je vais vous raconter\nune histoire pas banale."
-  en: "I'm going to tell you\nquite an unusual story."
+  en: "I’m going to tell you\nquite an unusual story."
 
 - start: "081094" # 125-hammond 081028 + 66/237
   end:   "081151" # 125-hammond 081028 + 123/237
@@ -5435,7 +5443,7 @@ subtitles:
   end:   "081570" # 125-hammond 081450 + 120/122
   style: italics
   fr: "Avant d’arriver, je m’étais arrêté\npour faire boire mon cheval."
-  en: "Just before reaching the site, I'd stopped\nfor a few moments to water my horse."
+  en: "Just before reaching the site, I’d stopped\nfor a few moments to water my horse."
 
 - start: "081614" # 125-hammond 081572 + 42/67
   end:   "081677" # 125-hammond 081639 + 38/40
@@ -5448,7 +5456,7 @@ subtitles:
 
 - start: "081785" # 125-hammond 081776 + 9/130
   end:   "081888" # 125-hammond 081776 + 112/130
-  en: "- Joël, don't go, stay here!\n- I'll be back, I have to go!"
+  en: "- Joël, don’t go, stay here!\n- I’ll be back, I have to go!"
 
 - start: "081791" # 125-hammond 081776 + 15/130
   end:   "081838" # 125-hammond 081776 + 62/130
@@ -5475,11 +5483,11 @@ subtitles:
 - start: "083071" # 125-hammond 082886 + 185/185
   end:   "083153" # 125-hammond 083071 + 82/215
   fr: "Je déteste les animaux préhistoriques\npartouzeurs de droite, bordel !"
-  en: "I hate right-wing orgy-loving prehistoric\nanimals, dammit! They're crap."
+  en: "I hate right-wing orgy-loving prehistoric\nanimals, dammit! They’re crap."
 
 - start: "083155" # 125-hammond 083071 + 84/215
   end:   "083287" # 125-hammond 083286 + 1/134
-  en: "Mixing orgies and politics like that…\nIt's better to do things in order!"
+  en: "Mixing orgies and politics like that…\nIt’s better to do things in order!"
 
 - start: "083164" # 125-hammond 083071 + 93/215
   end:   "083263" # 125-hammond 083071 + 192/215
@@ -5492,7 +5500,7 @@ subtitles:
 - start: "083289" # 125-hammond 083286 + 3/134
   end:   "083366" # 125-hammond 083286 + 80/134
   fr: "Va te faire branler,\ntrotskard."
-  en: "Go jerk yourself off, you Trot."
+  en: "Go get jerked off, you Trot."
 
 - start: "083368" # 125-hammond 083286 + 82/134
   end:   "083418" # 125-hammond 083286 + 132/134
@@ -5504,7 +5512,7 @@ subtitles:
 
 - start: "083420" # 125-hammond 083286 + 134/134
   end:   "083462" # 125-hammond 083420 + 42/50
-  en: "… you're going to ask me where he was…"
+  en: "… you’re going to ask me where he was…"
 
 - start: "083464" # 125-hammond 083420 + 44/50
   end:   "083533" # 125-hammond 083470 + 63/65
@@ -5535,7 +5543,7 @@ subtitles:
 - start: "083905" # 125-hammond 083718 + 187/281
   end:   "083979" # 125-hammond 083718 + 261/281
   style: italics
-  en: "Today he's dead. God rest his\nsoul. Oh, I can't speak ill…"
+  en: "Today he’s dead. God rest his\nsoul. Oh, I can’t speak ill…"
 
 - start: "083909" # 125-hammond 083718 + 191/281
   end:   "083956" # 125-hammond 083718 + 238/281
@@ -5566,7 +5574,7 @@ subtitles:
   end:   "084197" # 125-hammond 084189 + 8/114
   style: italics
   fr: "… comme d’habitude, il allait\ns’isoler dans la montagne."
-  en: "… him, as usual, he'd go off\nto be alone in the mountains."
+  en: "… him, as usual, he’d go off\nto be alone in the mountains."
 
 - start: "084199" # 125-hammond 084189 + 10/114
   end:   "084261" # 125-hammond 084189 + 72/114
@@ -5593,7 +5601,7 @@ subtitles:
 
 - start: "084946" # 130-christelle 084905 + 41/146
   end:   "085060" # 130-christelle 085051 + 9/86
-  en: "My husband is away. Do you want to see my\nbuttocks? And then, I'll French-kiss you?"
+  en: "My husband is away. Do you want to see my\nbuttocks? And then, I’ll French-kiss you?"
 
 - start: "084950" # 130-christelle 084905 + 45/146
   end:   "085022" # 130-christelle 084905 + 117/146
@@ -5611,7 +5619,7 @@ subtitles:
 - start: "085143" # 130-christelle 085137 + 6/72
   end:   "085233" # 130-christelle 085209 + 24/146
   fr: "Comme vous voudrez.\nMais après, il faudra être mignon."
-  en: "As you wish. But afterwards,\nyou'll have to be sweet to me."
+  en: "As you wish. But afterwards,\nyou’ll have to be sweet to me."
 
 - start: "085258" # 130-christelle 085209 + 49/146
   end:   "085281" # 130-christelle 085209 + 72/146
@@ -5619,12 +5627,12 @@ subtitles:
 
 - start: "085260" # 130-christelle 085209 + 51/146
   end:   "085291" # 130-christelle 085209 + 82/146
-  en: "Good. I know why you're here."
+  en: "Good. I know why you’re here."
 
 - start: "085293" # 130-christelle 085209 + 84/146
   end:   "085371" # 130-christelle 085355 + 16/218
   fr: "Je sais pourquoi vous êtes là.\nVous cherchez qui en voulait à George."
-  en: "You're looking for someone who might\nhave had it in for George, is that it?"
+  en: "You’re looking for someone who might\nhave had it in for George, is that it?"
 
 - start: "085373" # 130-christelle 085355 + 18/218
   end:   "085519" # 130-christelle 085355 + 164/218
@@ -5659,7 +5667,7 @@ subtitles:
 
 - start: "085768" # 130-christelle 085573 + 195/507
   end:   "085846" # 130-christelle 085573 + 273/507
-  en: "- Oh, you're a drag.\n- I heard that perfectly well."
+  en: "- Oh, you’re a drag.\n- I heard that perfectly well."
 
 - start: "085775" # 130-christelle 085573 + 202/507
   end:   "085808" # 130-christelle 085573 + 235/507
@@ -5676,7 +5684,7 @@ subtitles:
 
 - start: "085878" # 130-christelle 085573 + 305/507
   end:   "085992" # 130-christelle 085573 + 419/507
-  en: "Don't you dare do it again. Yves, this is\nGeorge, the classiest man in the world."
+  en: "Don’t you dare do it again. Yves, this is\nGeorge, the classiest man in the world."
 
 - start: "085882" # 130-christelle 085573 + 309/507
   end:   "085923" # 130-christelle 085573 + 350/507
@@ -5694,12 +5702,12 @@ subtitles:
 - start: "086054" # 130-christelle 085573 + 481/507
   end:   "086088" # 130-christelle 086080 + 8/126
   fr: "C’est lui, George ?"
-  en: "That's him, George?"
+  en: "That’s him, George?"
 
 - start: "086114" # 130-christelle 086080 + 34/126
   end:   "086253" # 130-christelle 086206 + 47/441
   fr: "Bravo. Qu’est-ce que tu fais\navec un mec pareil ?"
-  en: "Well, bravo. Allow me to ask you what\nyou're doing with a guy like that."
+  en: "Well, bravo. Allow me to ask you what\nyou’re doing with a guy like that."
 
 - start: "086290" # 130-christelle 086206 + 84/441
   end:   "086382" # 130-christelle 086206 + 176/441
@@ -5709,7 +5717,7 @@ subtitles:
 - start: "086411" # 130-christelle 086206 + 205/441
   end:   "086531" # 130-christelle 086206 + 325/441
   fr: "Je suis avec George parce que j’aime\nles hommes qui ont de la classe."
-  en: "My dear Yves, I'll tell you why I'm\nwith George. I like men who have class."
+  en: "My dear Yves, I’ll tell you why I’m\nwith George. I like men who have class."
 
 - start: "086533" # 130-christelle 086206 + 327/441
   end:   "086570" # 130-christelle 086206 + 364/441
@@ -5724,7 +5732,7 @@ subtitles:
 - start: "086652" # 130-christelle 086647 + 5/162
   end:   "086725" # 130-christelle 086647 + 78/162
   fr: "Pauvre Christelle, ton mec,\nje vais lui massacrer la tête."
-  en: "Poor Christelle. Your guy,\nI'm going to smash his head in."
+  en: "Poor Christelle. Your guy,\nI’m going to smash his head in."
 
 - start: "086746" # 130-christelle 086647 + 99/162
   end:   "086807" # 130-christelle 086647 + 160/162
@@ -5733,7 +5741,7 @@ subtitles:
 
 - start: "086809" # 130-christelle 086647 + 162/162
   end:   "086883" # 130-christelle 086809 + 74/76
-  en: "- When he's not expecting it.\n- Not very, very brave."
+  en: "- When he’s not expecting it.\n- Not very, very brave."
 
 - start: "086817" # 130-christelle 086809 + 8/76
   end:   "086847" # 130-christelle 086809 + 38/76
@@ -5745,7 +5753,7 @@ subtitles:
 
 - start: "086885" # 130-christelle 086809 + 76/76
   end:   "086992" # 130-christelle 086979 + 13/91
-  en: "I don't give a damn about being brave.\nWhat I know is that he's going to pay."
+  en: "I don’t give a damn about being brave.\nWhat I know is that he’s going to pay."
 
 - start: "086892" # 130-christelle 086885 + 7/94
   end:   "086937" # 130-christelle 086885 + 52/94
@@ -5757,7 +5765,7 @@ subtitles:
 
 - start: "086994" # 130-christelle 086979 + 15/91
   end:   "087068" # 130-christelle 086979 + 89/91
-  en: "Whether it's tomorrow, or even in\ntwenty years, he's going to die."
+  en: "Whether it’s tomorrow, or even in\ntwenty years, he’s going to die."
 
 - start: "087012" # 130-christelle 086979 + 33/91
   end:   "087079" # 130-christelle 087070 + 9/326
@@ -5766,12 +5774,12 @@ subtitles:
 - start: "087070" # 130-christelle 086979 + 91/91
   end:   "087126" # 130-christelle 087070 + 56/326
   fr: "Et pas de sa belle\nmort, crois-moi."
-  en: "And he won't die a\nnatural death, believe me."
+  en: "And he won’t die a\nnatural death, believe me."
 
 - start: "087128" # 130-christelle 087070 + 58/326
   end:   "087179" # 130-christelle 087070 + 109/326
   fr: "Tu préfères pas\nqu’on fasse la paix, plutôt ?"
-  en: "Wouldn't you rather we made peace?"
+  en: "Wouldn’t you rather we made peace?"
 
 - start: "087181" # 130-christelle 087070 + 111/326
   end:   "087225" # 130-christelle 087070 + 155/326
@@ -5786,12 +5794,12 @@ subtitles:
 - start: "087258" # 130-christelle 087070 + 188/326
   end:   "087324" # 130-christelle 087070 + 254/326
   fr: "Je sais pas, va te battre.\nNotre honneur est en jeu."
-  en: "I don't know, go fight.\nIt's our honor at stake."
+  en: "I don’t know, go fight.\nIt’s our honor at stake."
 
 - start: "087326" # 130-christelle 087070 + 256/326
   end:   "087381" # 130-christelle 087070 + 311/326
   fr: "Si c’est notre honneur,\nvas-y toi, te battre."
-  en: "If it's our honor, you go fight."
+  en: "If it’s our honor, you go fight."
 
 - start: "087396" # 130-christelle 087070 + 326/326
   end:   "087493" # 130-christelle 087396 + 97/137
@@ -5801,38 +5809,31 @@ subtitles:
 - start: "087495" # 130-christelle 087396 + 99/137
   end:   "087531" # 130-christelle 087396 + 135/137
   fr: "Une belle petite salope."
-  en: "A pretty little bitch."
+  en: "A pretty little slut."
 
 - start: "087555" # 130-christelle 087533 + 22/246
   end:   "087679" # 130-christelle 087533 + 146/246
   fr: "À propos de salope, avant votre\nhistoire, vous m’aviez proposé de…"
-  en: "Speaking of bitches, earlier, before\nyou started your story, you offered to…"
+  en: "Speaking of sluts, earlier, before\nyou started your story, you offered to…"
 
 - start: "087681" # 130-christelle 087533 + 148/246
   end:   "087777" # 130-christelle 087533 + 244/246
   fr: "comment dire… de faire le…\nj’aimerais passer à l’acte sexuel."
-  en: "how shall I put it… to do the… I'd\nreally like to move on to the sexual act."
+  en: "how shall I put it… to do the… I’d\nreally like to move on to the sexual act."
 
 - start: "087779" # 130-christelle 087533 + 246/246
   end:   "087841" # 130-christelle 087779 + 62/114
   fr: "Oh, je ne sais pas…"
-  en: "Oh, I don't know…"
+  en: "Oh, I don’t know…"
 
 - start: "087893" # 130-christelle 087779 + 114/114
   end:   "087934" # 130-christelle 087893 + 41/241
+  fr: "- Écoutez…\n- Oui, oui."
   en: "- Listen…\n- Yes, yes."
-
-- start: "087901" # 130-christelle 087893 + 8/241
-  end:   "087924" # 130-christelle 087893 + 31/241
-  fr: "Écoutez."
-
-- start: "087924" # 130-christelle 087893 + 31/241
-  end:   "087945" # 130-christelle 087893 + 52/241
-  fr: "Oui, oui."
 
 - start: "087936" # 130-christelle 087893 + 43/241
   end:   "088015" # 130-christelle 087893 + 122/241
-  en: "- I don't have much time left…\n- Neither do I."
+  en: "- I don’t have much time left…\n- Neither do I."
 
 - start: "087946" # 130-christelle 087893 + 53/241
   end:   "087987" # 130-christelle 087893 + 94/241
@@ -5844,7 +5845,7 @@ subtitles:
 
 - start: "088017" # 130-christelle 087893 + 124/241
   end:   "088072" # 130-christelle 087893 + 179/241
-  en: "So you have to make a decision.\nMe, I'm all revved up."
+  en: "So you have to make a decision.\nMe, I’m all revved up."
 
 - start: "088025" # 130-christelle 087893 + 132/241
   end:   "088067" # 130-christelle 087893 + 174/241
@@ -5856,12 +5857,12 @@ subtitles:
 
 - start: "088074" # 130-christelle 087893 + 181/241
   end:   "088119" # 130-christelle 087893 + 226/241
-  en: "Tell me if it's yes or if it's no."
+  en: "Tell me if it’s yes or if it’s no."
 
 - start: "088121" # 130-christelle 087893 + 228/241
   end:   "088146" # 130-christelle 088134 + 12/405
   fr: "C’est non."
-  en: "It's no."
+  en: "It’s no."
 
 - start: "088593" # 130-christelle 088539 + 54/68
   end:   "088618" # 130-christelle 088607 + 11/50
@@ -5871,21 +5872,21 @@ subtitles:
 - start: "088620" # 130-christelle 088607 + 13/50
   end:   "088664" # 130-christelle 088657 + 7/89
   fr: "Bouge pas, Peter te prend\nsur l’autre ligne."
-  en: "Hold on, Dave, Peter's on the other line."
+  en: "Hold on, Dave, Peter’s on the other line."
 
 - start: "088666" # 130-christelle 088657 + 9/89
   end:   "088691" # 130-christelle 088657 + 34/89
   fr: "C’est bon."
-  en: "OK, I'm on."
+  en: "OK, I’m on."
 
 - start: "088693" # 130-christelle 088657 + 36/89
   end:   "088751" # 130-christelle 088746 + 5/294
   fr: "Faisons un point. Je vais voir Yves\ndans son restaurant…"
-  en: "Good. Let's take stock.\nI go see Yves at his restaurant…"
+  en: "Good. Let’s take stock.\nI go see Yves at his restaurant…"
 
 - start: "088753" # 130-christelle 088746 + 7/294
   end:   "088804" # 130-christelle 088746 + 58/294
-  en: "- … it goes rather badly.\n- What? You're not dead."
+  en: "- … it goes rather badly.\n- What? You’re not dead."
 
 - start: "088756" # 130-christelle 088746 + 10/294
   end:   "088784" # 130-christelle 088746 + 38/294
@@ -5918,7 +5919,7 @@ subtitles:
 
 - start: "089040" # 130-christelle 088746 + 294/294
   end:   "089120" # 130-christelle 089040 + 80/143
-  en: "Lucky you didn't, because since we're at"
+  en: "Lucky you didn’t, because since we’re at"
 
 - start: "089051" # 130-christelle 089040 + 11/143
   end:   "089113" # 130-christelle 089040 + 73/143
@@ -5930,21 +5931,21 @@ subtitles:
 
 - start: "089122" # 130-christelle 089040 + 82/143
   end:   "089181" # 130-christelle 089040 + 141/143
-  en: "square one, we'd have\nlooked like buzzards."
+  en: "square one, we’d have\nlooked like buzzards."
 
 - start: "089183" # 130-christelle 089040 + 143/143
   end:   "089272" # 130-christelle 089247 + 25/267
   fr: "Pourquoi Yves t’envoie\nson gorille s’il est innocent ?"
-  en: "Why would Yves send his gorilla\nwhen by his testimony he's innocent?"
+  en: "Why would Yves send his gorilla\nwhen by his testimony he’s innocent?"
 
 - start: "089274" # 130-christelle 089247 + 27/267
   end:   "089372" # 130-christelle 089247 + 125/267
   fr: "C’est à n’y rien comprendre,\nmême en réfléchissant bien !"
-  en: "That's it, it makes no sense at all,\neven if you think really hard!"
+  en: "That’s it, it makes no sense at all,\neven if you think really hard!"
 
 - start: "089374" # 130-christelle 089247 + 127/267
   end:   "089434" # 130-christelle 089247 + 187/267
-  en: "A guy there's no reason to\nsuspect steers me toward Joël,"
+  en: "A guy there’s no reason to\nsuspect steers me toward Joël,"
 
 - start: "089383" # 130-christelle 089247 + 136/267
   end:   "089463" # 130-christelle 089247 + 216/267
@@ -5952,7 +5953,7 @@ subtitles:
 
 - start: "089436" # 130-christelle 089247 + 189/267
   end:   "089512" # 130-christelle 089247 + 265/267
-  en: "George's rival, then has his\nhenchman beat me up. Why?"
+  en: "George’s rival, then has his\nhenchman beat me up. Why?"
 
 - start: "089465" # 130-christelle 089247 + 218/267
   end:   "089517" # 130-christelle 089514 + 3/47
@@ -5966,7 +5967,7 @@ subtitles:
 - start: "089583" # 130-christelle 089561 + 22/483
   end:   "089717" # 130-christelle 089561 + 156/483
   fr: "Les enfants, écoutez. Je crois\nque j’ai le fin mot. Suivez bien."
-  en: "Kids, listen. I think I've got the\nbottom of the story. Follow closely."
+  en: "Kids, listen. I think I’ve got the\nbottom of the story. Follow closely."
 
 - start: "089719" # 130-christelle 089561 + 158/483
   end:   "089900" # 130-christelle 089561 + 339/483
@@ -5994,7 +5995,7 @@ subtitles:
 
 - start: "090044" # 130-christelle 089561 + 483/483
   end:   "090106" # 130-christelle 090044 + 62/64
-  en: "Well done, Peter, the case is\nnearly solved! We'll be famous!"
+  en: "Well done, Peter, the case is\nnearly solved! We’ll be famous!"
 
 - start: "090051" # 130-christelle 090044 + 7/64
   end:   "090098" # 130-christelle 090044 + 54/64
@@ -6006,7 +6007,7 @@ subtitles:
 
 - start: "090108" # 130-christelle 090044 + 64/64
   end:   "090169" # 130-christelle 090108 + 61/99
-  en: "We're gonna get laid soon,\nwe're gonna get laid soon!"
+  en: "We’re gonna get laid soon,\nwe’re gonna get laid soon!"
 
 - start: "090171" # 130-christelle 090108 + 63/99
   end:   "090205" # 130-christelle 090108 + 97/99
@@ -6037,7 +6038,7 @@ subtitles:
 
 - start: "090553" # 140-alive 090526 + 27/43
   end:   "090722" # 140-alive 090569 + 153/231
-  en: "I have revelations of the utmost\nimportance. George Abitbol isn't croaked."
+  en: "I have revelations of the utmost\nimportance. George Abitbol isn’t croaked."
 
 - start: "090565" # 140-alive 090526 + 39/43
   end:   "090630" # 140-alive 090569 + 61/231
@@ -6049,11 +6050,11 @@ subtitles:
 
 - start: "090740" # 140-alive 090569 + 171/231
   end:   "090800" # 140-alive 090569 + 231/231
-  en: "He's even alive and pff…"
+  en: "He’s even alive and pff…"
 
 - start: "090810" # 140-alive 090800 + 10/129
   end:   "090890" # 140-alive 090800 + 90/129
-  en: "But you're drunk, Deep Throat, you stink,\nyou don't know what you're saying"
+  en: "But you’re drunk, Deep Throat, you stink,\nyou don’t know what you’re saying"
 
 - start: "090819" # 140-alive 090800 + 19/129
   end:   "090906" # 140-alive 090800 + 106/129
@@ -6073,7 +6074,7 @@ subtitles:
 
 - start: "090940" # 140-alive 090929 + 11/160
   end:   "091070" # 140-alive 090929 + 141/160
-  en: "Not at all at all. George is alive.\nAnd he's come back to town."
+  en: "Not at all at all. George is alive.\nAnd he’s come back to town."
 
 - start: "091027" # 140-alive 090929 + 98/160
   end:   "091071" # 140-alive 090929 + 142/160
@@ -6082,11 +6083,11 @@ subtitles:
 - start: "091089" # 140-alive 090929 + 160/160
   end:   "091224" # 140-alive 091089 + 135/299
   fr: "C’est moi qui te le dis, petit merdeux.\nGeorge est bien vivant, merde."
-  en: "I'm the one telling you, you little shit.\nGeorge is very much alive, dammit."
+  en: "I’m the one telling you, you little shit.\nGeorge is very much alive, dammit."
 
 - start: "091245" # 140-alive 091089 + 156/299
   end:   "091402" # 140-alive 091388 + 14/112
-  en: "And he's come back for revenge. There.\nAnd George's murderer, well, it's Yves."
+  en: "And he’s come back for revenge. There.\nAnd George’s murderer, well, it’s Yves."
 
 - start: "091255" # 140-alive 091089 + 166/299
   end:   "091308" # 140-alive 091089 + 219/299
@@ -6104,21 +6105,21 @@ subtitles:
 - start: "091437" # 140-alive 091388 + 49/112
   end:   "091549" # 140-alive 091500 + 49/134
   fr: "Monsieur Je-sais-tout ! Si t’es\nsi malin, démerde-toi tout seul."
-  en: "Mister Know-It-All! Well, since you're\nso smart, you can manage on your own."
+  en: "Mister Know-It-All! Well, since you’re\nso smart, you can manage on your own."
 
 - start: "091551" # 140-alive 091500 + 51/134
   end:   "091641" # 140-alive 091634 + 7/131
   fr: "Et ma gorge profonde,\nje vais la remplir derechef."
-  en: "And me, my deep throat, I'm\ngoing to go fill it right away."
+  en: "And me, my deep throat, I’m\ngoing to go fill it right away."
 
 - start: "091690" # 140-alive 091634 + 56/131
   end:   "091776" # 140-alive 091765 + 11/37
   fr: "Quoi ? Il y a des voitures\ndans les parkings maintenant ?"
-  en: "What's this? There are\ncars in parking lots now?"
+  en: "What’s this? There are\ncars in parking lots now?"
 
 - start: "092760" # 140-alive 092717 + 43/262
   end:   "092866" # 140-alive 092717 + 149/262
-  en: "I don't know you, I've got nothing\nagainst you, but I need to hit somebody."
+  en: "I don’t know you, I’ve got nothing\nagainst you, but I need to hit somebody."
 
 - start: "092770" # 140-alive 092717 + 53/262
   end:   "092821" # 140-alive 092717 + 104/262
@@ -6130,7 +6131,7 @@ subtitles:
 
 - start: "092868" # 140-alive 092717 + 151/262
   end:   "092947" # 140-alive 092717 + 230/262
-  en: "Tough luck for you, otherwise I keep\nit all bottled up inside and that's not"
+  en: "Tough luck for you, otherwise I keep\nit all bottled up inside and that’s not"
 
 - start: "092889" # 140-alive 092717 + 172/262
   end:   "092956" # 140-alive 092717 + 239/262
@@ -6147,17 +6148,17 @@ subtitles:
 - start: "093034" # 140-alive 092997 + 37/37
   end:   "093110" # 140-alive 093034 + 76/78
   fr: "Le prends pas mal,\nmais tiens !"
-  en: "Don't take it the wrong\nway, but take that!"
+  en: "Don’t take it the wrong\nway, but take that!"
 
 - start: "093121" # 140-alive 093112 + 9/111
   end:   "093158" # 140-alive 093112 + 46/111
   fr: "Qu’est-ce que c’est\nque ce raffut ?"
-  en: "What's all this racket?"
+  en: "What’s all this racket?"
 
 - start: "093160" # 140-alive 093112 + 48/111
   end:   "093221" # 140-alive 093112 + 109/111
   fr: "Alors, on peut plus\nchier tranquille ?"
-  en: "So a man can't even take\na dump in peace anymore?"
+  en: "So a man can’t even take\na dump in peace anymore?"
 
 - start: "093357" # 140-alive 093347 + 10/65
   end:   "093410" # 140-alive 093347 + 63/65
@@ -6188,7 +6189,7 @@ subtitles:
 - start: "093517" # 140-alive 093412 + 105/286
   end:   "093579" # 140-alive 093412 + 167/286
   fr: "Oui, je suis un bab, et alors ?\nÇa te défrise, vieux réac ?"
-  en: "Yes, I'm a hippie, so what?\nBugs you, old reactionary?"
+  en: "Yes, I’m a hippie, so what?\nBugs you, old reactionary?"
 
 - start: "093581" # 140-alive 093412 + 169/286
   end:   "093647" # 140-alive 093412 + 235/286
@@ -6198,7 +6199,7 @@ subtitles:
 - start: "093649" # 140-alive 093412 + 237/286
   end:   "093702" # 140-alive 093698 + 4/93
   fr: "Tu as un mauvais karma, frère,\nsi tu supportes pas les cheveux."
-  en: "Bad karma, brother,\nif you can't stand hair."
+  en: "Bad karma, brother,\nif you can’t stand hair."
 
 - start: "093704" # 140-alive 093698 + 6/93
   end:   "093808" # 140-alive 093791 + 17/79
@@ -6230,7 +6231,7 @@ subtitles:
 - start: "094097" # 140-alive 094066 + 31/87
   end:   "094134" # 140-alive 094066 + 68/87
   fr: "Mais tu es vivant ?"
-  en: "But you're alive."
+  en: "But you’re alive."
 
 - start: "094323" # 140-alive 094250 + 73/134
   end:   "094382" # 140-alive 094250 + 132/134
@@ -6240,7 +6241,7 @@ subtitles:
 - start: "094384" # 140-alive 094250 + 134/134
   end:   "094481" # 140-alive 094384 + 97/250
   fr: "On va pas en faire un fromage.\nJe m’en suis sorti sans problème."
-  en: "Right, let's not make a whole cheese\nout of it. I got out of it no problem."
+  en: "Right, let’s not make a whole cheese\nout of it. I got out of it no problem."
 
 - start: "094481" # 140-alive 094384 + 97/250
   end:   "094554" # 140-alive 094384 + 170/250
@@ -6248,7 +6249,7 @@ subtitles:
 
 - start: "094483" # 140-alive 094384 + 99/250
   end:   "094578" # 140-alive 094384 + 194/250
-  en: "Unbelievable, this business.\nWhat is it, what's all this fuss?"
+  en: "Unbelievable, this business.\nWhat is it, what’s all this fuss?"
 
 - start: "094557" # 140-alive 094384 + 173/250
   end:   "094644" # 140-alive 094634 + 10/117
@@ -6256,7 +6257,7 @@ subtitles:
 
 - start: "094580" # 140-alive 094384 + 196/250
   end:   "094632" # 140-alive 094384 + 248/250
-  en: "I'm here for a specific reason."
+  en: "I’m here for a specific reason."
 
 - start: "094634" # 140-alive 094384 + 250/250
   end:   "094689" # 140-alive 094634 + 55/117
@@ -6293,12 +6294,12 @@ subtitles:
 - start: "095030" # 140-alive 095019 + 11/102
   end:   "095119" # 140-alive 095019 + 100/102
   fr: "On aimerait bien vous aider.\nMais on a perdu cette adresse."
-  en: "Believe us, we'd like to help you.\nOnly, we lost that address."
+  en: "Believe us, we’d like to help you.\nOnly, we lost that address."
 
 - start: "095121" # 140-alive 095019 + 102/102
   end:   "095182" # 140-alive 095174 + 8/118
   fr: "Même si on voulait vous la\ndonner, on pourrait pas."
-  en: "So even if we wanted to, we couldn't."
+  en: "So even if we wanted to, we couldn’t."
 
 - start: "095184" # 140-alive 095174 + 10/118
   end:   "095233" # 140-alive 095174 + 59/118
@@ -6308,7 +6309,7 @@ subtitles:
 - start: "095235" # 140-alive 095174 + 61/118
   end:   "095314" # 140-alive 095292 + 22/87
   fr: "Je suis l’homme le plus classe\ndu monde, bande de cons."
-  en: "I'm the classiest man in the\nworld, you bunch of idiots."
+  en: "I’m the classiest man in the\nworld, you bunch of idiots."
 
 - start: "095316" # 140-alive 095292 + 24/87
   end:   "095357" # 140-alive 095292 + 65/87
@@ -6317,7 +6318,7 @@ subtitles:
 
 - start: "095359" # 140-alive 095292 + 67/87
   end:   "095458" # 140-alive 095379 + 79/180
-  en: "You're not even worth getting worked\nup over. I'll manage without you."
+  en: "You’re not even worth getting worked\nup over. I’ll manage without you."
 
 - start: "095366" # 140-alive 095292 + 74/87
   end:   "095419" # 140-alive 095379 + 40/180
@@ -6334,7 +6335,7 @@ subtitles:
 - start: "095500" # 140-alive 095379 + 121/180
   end:   "095543" # 140-alive 095379 + 164/180
   fr: "Il a vraiment pris\nla grosse tête."
-  en: "He's really gotten a big head."
+  en: "He’s really gotten a big head."
 
 - start: "096125" # 145-huggy 095968 + 157/163
   end:   "096176" # 145-huggy 096131 + 45/151
@@ -6344,12 +6345,12 @@ subtitles:
 - start: "096178" # 145-huggy 096131 + 47/151
   end:   "096280" # 145-huggy 096131 + 149/151
   fr: "L’adresse du type qui a voulu\nme tuer. Ça me fera plaisir."
-  en: "Find me the address of the guy who\ntried to murder me. It'll make me happy."
+  en: "Find me the address of the guy who\ntried to murder me. It’ll make me happy."
 
 - start: "096282" # 145-huggy 096131 + 151/151
   end:   "096366" # 145-huggy 096358 + 8/63
   fr: "Je commence à en avoir\nplein le cul."
-  en: "You know, I'm starting\nto have it up to my ass."
+  en: "You know, I’m starting\nto have it up to my ass."
 
 - start: "096368" # 145-huggy 096358 + 10/63
   end:   "096419" # 145-huggy 096358 + 61/63
@@ -6366,12 +6367,12 @@ subtitles:
 
 - start: "096480" # 145-huggy 096421 + 59/99
   end:   "096526" # 145-huggy 096520 + 6/51
-  en: "doesn't mean I don't\ndeserve a little love."
+  en: "doesn’t mean I don’t\ndeserve a little love."
 
 - start: "096528" # 145-huggy 096520 + 8/51
   end:   "096569" # 145-huggy 096520 + 49/51
   fr: "Tu as raison Huggy, je t’aime."
-  en: "You're right, Huggy, I love you."
+  en: "You’re right, Huggy, I love you."
 
 - start: "096581" # 145-huggy 096571 + 10/126
   end:   "096654" # 145-huggy 096571 + 83/126
@@ -6407,7 +6408,7 @@ subtitles:
 - start: "096926" # 145-huggy 096907 + 19/162
   end:   "097067" # 145-huggy 096907 + 160/162
   fr: "J’ai vraiment besoin de toi.\nDonne-moi l’adresse d’Yves."
-  en: "Huggy, I really need you.\nPlease. Give me Yves's address."
+  en: "Huggy, I really need you.\nPlease. Give me Yves’s address."
 
 - start: "097069" # 145-huggy 096907 + 162/162
   end:   "097145" # 145-huggy 097069 + 76/78
@@ -6416,7 +6417,7 @@ subtitles:
 
 - start: "097147" # 145-huggy 097069 + 78/78
   end:   "097206" # 145-huggy 097147 + 59/68
-  en: "- It'll cost you 30 francs.\n- Yeah."
+  en: "- It’ll cost you 30 francs.\n- Yeah."
 
 - start: "097154" # 145-huggy 097147 + 7/68
   end:   "097182" # 145-huggy 097147 + 35/68
@@ -6456,7 +6457,7 @@ subtitles:
 - start: "097770" # 145-huggy 097759 + 11/99
   end:   "097838" # 145-huggy 097759 + 79/99
   fr: "Rien à foutre, il y a\nplus important."
-  en: "Don't give a damn about that,\nthere's something more important."
+  en: "Don’t give a damn about that,\nthere’s something more important."
 
 - start: "097840" # 145-huggy 097759 + 81/99
   end:   "097895" # 145-huggy 097858 + 37/141
@@ -6471,17 +6472,17 @@ subtitles:
 - start: "098076" # 145-huggy 098064 + 12/54
   end:   "098113" # 145-huggy 098064 + 49/54
   fr: "Yves ? C’est moi, George."
-  en: "Yves? It's me, George."
+  en: "Yves? It’s me, George."
 
 - start: "098115" # 145-huggy 098064 + 51/54
   end:   "098157" # 145-huggy 098118 + 39/104
   fr: "T’inquiète pas,\nje ne te ferai rien."
-  en: "Don't worry, I won't do anything to you."
+  en: "Don’t worry, I won’t do anything to you."
 
 - start: "098159" # 145-huggy 098118 + 41/104
   end:   "098234" # 145-huggy 098222 + 12/101
   fr: "Je suis venu pour faire la paix,\npas dans un esprit de vengeance."
-  en: "I've come to make peace,\nnot in a spirit of revenge."
+  en: "I’ve come to make peace,\nnot in a spirit of revenge."
 
 - start: "098236" # 145-huggy 098222 + 14/101
   end:   "098290" # 145-huggy 098222 + 68/101
@@ -6495,7 +6496,7 @@ subtitles:
 
 - start: "098377" # 145-huggy 098323 + 54/242
   end:   "098507" # 145-huggy 098323 + 184/242
-  en: "But that's in the past.\nLet's look to the future instead."
+  en: "But that’s in the past.\nLet’s look to the future instead."
 
 - start: "098379" # 145-huggy 098323 + 56/242
   end:   "098413" # 145-huggy 098323 + 90/242
@@ -6547,7 +6548,7 @@ subtitles:
 
 - start: "099956" # 150-ending 099730 + 226/367
   end:   "100071" # 150-ending 099730 + 341/367
-  en: "- Here, you've got a message from Dave.\n- Got a smoke? Thanks."
+  en: "- Here, you’ve got a message from Dave.\n- Got a smoke? Thanks."
 
 - start: "099967" # 150-ending 099730 + 237/367
   end:   "100006" # 150-ending 099730 + 276/367
@@ -6560,7 +6561,7 @@ subtitles:
 - start: "100073" # 150-ending 099730 + 343/367
   end:   "100131" # 150-ending 100097 + 34/69
   fr: "Il est parti chercher George\ndans l’hôtel de Yves."
-  en: "He went to fetch George at Yves's hotel."
+  en: "He went to fetch George at Yves’s hotel."
 
 - start: "100162" # 150-ending 100097 + 65/69
   end:   "100187" # 150-ending 100166 + 21/1257
@@ -6589,7 +6590,7 @@ subtitles:
 
 - start: "100351" # 150-ending 100166 + 185/1257
   end:   "100408" # 150-ending 100166 + 242/1257
-  en: "- Yes, one minute past nine.\n- Oh, you're precise, you."
+  en: "- Yes, one minute past nine.\n- Oh, you’re precise, you."
 
 - start: "100365" # 150-ending 100166 + 199/1257
   end:   "100396" # 150-ending 100166 + 230/1257
@@ -6616,7 +6617,7 @@ subtitles:
 
 - start: "100584" # 150-ending 100166 + 418/1257
   end:   "100668" # 150-ending 100166 + 502/1257
-  en: "- Yes, exactly.\n- Follow me. What's your first name?"
+  en: "- Yes, exactly.\n- Follow me. What’s your first name?"
 
 - start: "100593" # 150-ending 100166 + 427/1257
   end:   "100613" # 150-ending 100166 + 447/1257
@@ -6628,7 +6629,7 @@ subtitles:
 
 - start: "100670" # 150-ending 100166 + 504/1257
   end:   "100761" # 150-ending 100166 + 595/1257
-  en: "It's Sophie, but everyone calls\nme Sosso. But… but what did I say?"
+  en: "It’s Sophie, but everyone calls\nme Sosso. But… but what did I say?"
 
 - start: "100673" # 150-ending 100166 + 507/1257
   end:   "100728" # 150-ending 100166 + 562/1257
@@ -6684,7 +6685,7 @@ subtitles:
 - start: "101305" # 150-ending 100166 + 1139/1257
   end:   "101362" # 150-ending 100166 + 1196/1257
   fr: "Je lui ai dit que je voulais\nbien niquer avec vous."
-  en: "Well, I told him I'd be\nhappy to screw with you."
+  en: "Well, I told him I’d be\nhappy to screw with you."
 
 - start: "101364" # 150-ending 100166 + 1198/1257
   end:   "101421" # 150-ending 100166 + 1255/1257
@@ -6700,7 +6701,7 @@ subtitles:
 
 - start: "101423" # 150-ending 100166 + 1257/1257
   end:   "101485" # 150-ending 101423 + 62/101
-  en: "And what's more, we're not famous,\nwe haven't even published a"
+  en: "And what’s more, we’re not famous,\nwe haven’t even published a"
 
 - start: "101433" # 150-ending 101423 + 10/101
   end:   "101515" # 150-ending 101423 + 92/101
@@ -6717,22 +6718,22 @@ subtitles:
 - start: "101524" # 150-ending 101423 + 101/101
   end:   "101611" # 150-ending 101602 + 9/67
   fr: "Parce que je m’en fous.\nJ’ai pas de problème."
-  en: "Well, because I don't care about\nthat. I have no problem with it."
+  en: "Well, because I don’t care about\nthat. I have no problem with it."
 
 - start: "101613" # 150-ending 101602 + 11/67
   end:   "101661" # 150-ending 101602 + 59/67
   fr: "Vous avez l’air tous\nde tomber des nues."
-  en: "You all look like you've\nfallen out of the sky."
+  en: "You all look like you’ve\nfallen out of the sky."
 
 - start: "101663" # 150-ending 101602 + 61/67
   end:   "101721" # 150-ending 101669 + 52/54
   fr: "Vous pouvez pas savoir ce que\nça représente pour nous."
-  en: "You can't imagine what this means to us."
+  en: "You can’t imagine what this means to us."
 
 - start: "101723" # 150-ending 101669 + 54/54
   end:   "101760" # 150-ending 101723 + 37/46
   fr: "Je flashe."
-  en: "I'm tripping."
+  en: "I’m tripping."
 
 - start: "101762" # 150-ending 101723 + 39/46
   end:   "101794" # 150-ending 101769 + 25/47
@@ -6744,7 +6745,7 @@ subtitles:
 
 - start: "101796" # 150-ending 101769 + 27/47
   end:   "101864" # 150-ending 101862 + 2/79
-  en: "investigation when if\nwe'd met you earlier,"
+  en: "investigation when if\nwe’d met you earlier,"
 
 - start: "101830" # 150-ending 101816 + 14/46
   end:   "101879" # 150-ending 101862 + 17/79
@@ -6752,7 +6753,7 @@ subtitles:
 
 - start: "101866" # 150-ending 101862 + 4/79
   end:   "101939" # 150-ending 101862 + 77/79
-  en: "we could've screwed right\naway without being famous."
+  en: "we could’ve screwed right\naway without being famous."
 
 - start: "101879" # 150-ending 101862 + 17/79
   end:   "101951" # 150-ending 101941 + 10/126
@@ -6761,7 +6762,7 @@ subtitles:
 - start: "101969" # 150-ending 101941 + 28/126
   end:   "102052" # 150-ending 101941 + 111/126
   fr: "Alors que pendant ce temps,\nje me la suis donnée grave."
-  en: "Whereas me, in the meantime, I've\nbeen giving it to myself big time."
+  en: "Whereas me, in the meantime, I’ve\nbeen giving it to myself big time."
 
 - start: "102067" # 150-ending 101941 + 126/126
   end:   "102106" # 150-ending 102067 + 39/342
@@ -6790,7 +6791,7 @@ subtitles:
 
 - start: "102465" # 150-ending 102409 + 56/98
   end:   "102511" # 150-ending 102507 + 4/44
-  en: "The thing is, we've\ngot something lined up."
+  en: "The thing is, we’ve\ngot something lined up."
 
 - start: "102480" # 150-ending 102409 + 71/98
   end:   "102515" # 150-ending 102507 + 8/44
@@ -6804,7 +6805,7 @@ subtitles:
 - start: "102540" # 150-ending 102507 + 33/44
   end:   "102586" # 150-ending 102551 + 35/83
   fr: "On sait pas encore ce que\nveut dire « monde de merde »."
-  en: "We still don't know\nwhat \"shitty world\" is."
+  en: "We still don’t know\nwhat \"shitty world\" is."
 
 - start: "102588" # 150-ending 102551 + 37/83
   end:   "102642" # 150-ending 102634 + 8/139
@@ -6819,7 +6820,7 @@ subtitles:
 - start: "102699" # 150-ending 102634 + 65/139
   end:   "102788" # 150-ending 102773 + 15/82
   fr: "Dès qu’ils reviennent, on demande\nà George d’expliquer."
-  en: "That way, as soon as they're back, we'll\nask George to explain \"shitty world\"."
+  en: "That way, as soon as they’re back, we’ll\nask George to explain \"shitty world\"."
 
 - start: "102790" # 150-ending 102773 + 17/82
   end:   "102823" # 150-ending 102773 + 50/82
@@ -6841,16 +6842,16 @@ subtitles:
 - start: "103115" # 150-ending 103093 + 22/225
   end:   "103216" # 150-ending 103093 + 123/225
   fr: "Au poil.\nEt tu es pas indiscret."
-  en: "Perfect. And you're not being nosy."
+  en: "Perfect. And you’re not being nosy."
 
 - start: "103218" # 150-ending 103093 + 125/225
   end:   "103328" # 150-ending 103318 + 10/47
   fr: "Je suis majeur, et je fais ce que\nje veux avec mon petit corps."
-  en: "I'm an adult, and I do what\nI want with my little body."
+  en: "I’m an adult, and I do what\nI want with my little body."
 
 - start: "103503" # 150-ending 103495 + 8/188
   end:   "103570" # 150-ending 103495 + 75/188
-  en: "Tell me, while I've\ngot you here, what does"
+  en: "Tell me, while I’ve\ngot you here, what does"
 
 - start: "103509" # 150-ending 103495 + 14/188
   end:   "103565" # 150-ending 103495 + 70/188
@@ -6872,7 +6873,7 @@ subtitles:
 - start: "103799" # 150-ending 103683 + 116/206
   end:   "103897" # 150-ending 103889 + 8/49
   fr: "C’est pas que tu es indiscret,\nc’est juste que tu es un con."
-  en: "It's not that you're nosy,\nit's just that you're an idiot."
+  en: "It’s not that you’re nosy,\nit’s just that you’re an idiot."
 
 - start: "103911" # 150-ending 103889 + 22/49
   end:   "104019" # 150-ending 103938 + 81/189
@@ -6882,16 +6883,16 @@ subtitles:
 - start: "104032" # 150-ending 103938 + 94/189
   end:   "104125" # 150-ending 103938 + 187/189
   fr: "C’est un cri de révolte lancé\nà mes frères opprimés."
-  en: "It's a cry of revolt I sent\nout to my oppressed brothers."
+  en: "It’s a cry of revolt I sent\nout to my oppressed brothers."
 
 - start: "104127" # 150-ending 103938 + 189/189
   end:   "104217" # 150-ending 104173 + 44/198
   fr: "Finissons-en avec la\nrésignation et l’indifférence."
-  en: "Let's put an end to\nresignation and indifference."
+  en: "Let’s put an end to\nresignation and indifference."
 
 - start: "104219" # 150-ending 104173 + 46/198
   end:   "104379" # 150-ending 104371 + 8/24
-  en: "Let's open our eyes! Everywhere injustice,\nnationalism, exclusion, it makes me sick."
+  en: "Let’s open our eyes! Everywhere injustice,\nnationalism, exclusion, it makes me sick."
 
 - start: "104224" # 150-ending 104173 + 51/198
   end:   "104252" # 150-ending 104173 + 79/198
@@ -6912,7 +6913,7 @@ subtitles:
 
 - start: "104551" # 150-ending 104500 + 51/101
   end:   "104599" # 150-ending 104500 + 99/101
-  en: "- Nah.\n- You're not interested in politics."
+  en: "- Nah.\n- You’re not interested in politics."
 
 - start: "104568" # 150-ending 104500 + 68/101
   end:   "104640" # 150-ending 104601 + 39/217
@@ -6928,7 +6929,7 @@ subtitles:
 
 - start: "104790" # 150-ending 104601 + 189/217
   end:   "104882" # 150-ending 104818 + 64/169
-  en: "It's a concept of mine, it denounces\nboth fascists and fanatics."
+  en: "It’s a concept of mine, it denounces\nboth fascists and fanatics."
 
 - start: "104801" # 150-ending 104601 + 200/217
   end:   "104835" # 150-ending 104818 + 17/169
@@ -6941,7 +6942,7 @@ subtitles:
 - start: "104884" # 150-ending 104818 + 66/169
   end:   "104976" # 150-ending 104818 + 158/169
   fr: "Merci Monsieur Abitbol.\nVous m’avez ouvert les yeux."
-  en: "Thank you, Mr. Abitbol,\nyou've opened my eyes."
+  en: "Thank you, Mr. Abitbol,\nyou’ve opened my eyes."
 
 - start: "104978" # 150-ending 104818 + 160/169
   end:   "105010" # 150-ending 104987 + 23/25
@@ -6963,7 +6964,7 @@ subtitles:
 
 - start: "105694" # 160-credits 105492 + 202/1961
   end:   "105762" # 160-credits 105492 + 270/1961
-  en: "Ricky Nelson — George's Friend\nCharles Bronson — The Indian"
+  en: "Ricky Nelson — George’s Friend\nCharles Bronson — The Indian"
 
 - start: "105764" # 160-credits 105492 + 272/1961
   end:   "105823" # 160-credits 105492 + 331/1961
@@ -6979,7 +6980,7 @@ subtitles:
 
 - start: "105947" # 160-credits 105492 + 455/1961
   end:   "106006" # 160-credits 105492 + 514/1961
-  en: "Yvonne de Carlo — The Actor's Wife"
+  en: "Yvonne de Carlo — The Actor’s Wife"
 
 - start: "106008" # 160-credits 105492 + 516/1961
   end:   "106059" # 160-credits 105492 + 567/1961
