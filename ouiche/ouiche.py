@@ -2,6 +2,7 @@ import click
 
 from . import arith
 from . import dumps
+from . import misc
 from . import render
 from . import sources
 
@@ -31,6 +32,7 @@ cli.add_command(sources.info)
 cli.add_command(sources.dump)
 cli.add_command(dumps.sequence)
 cli.add_command(dumps.play)
+cli.add_command(misc.subtitles)
 
 if __name__ == '__main__':
     cli()
