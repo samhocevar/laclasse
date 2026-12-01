@@ -2,17 +2,20 @@ subtitles:
 
 - start: "000144" # 005-intro 000125 + 19/177
   end:   "000295" # 005-intro 000125 + 170/177
-  en: "<i>Warning: this flim is not a flim about</i>\n<i>cylcing. Thank you for your understanding.</i>"
+  style: italics
+  en: "Warning: this flim is not a flim about\ncylcing. Thank you for your understanding."
 
 - start: "000318" # 010-boat 000302 + 16/283
   end:   "000416" # 010-boat 000302 + 114/283
+  style: italics
   fr: "Entre l’Australia et la South America,\ndans l’Océan South Pacific…"
-  en: "<i>Between l'Australie and l'Amérique</i>\n<i>du Sud, in the océan Pacifique Sud:</i>"
+  en: "Between l'Australie and l'Amérique\ndu Sud, in the océan Pacifique Sud:"
 
 - start: "000418" # 010-boat 000302 + 116/283
   end:   "000469" # 010-boat 000302 + 167/283
+  style: italics
   fr: "…l’atoll de Pom Pom Galli."
-  en: "<i>the atoll of Pom Pom Galli.</i>"
+  en: "the atoll of Pom Pom Galli."
 
 - start: "000685" # 010-boat 000585 + 100/106
   end:   "000789" # 010-boat 000691 + 98/214
@@ -321,30 +324,36 @@ subtitles:
 
 - start: "005260" # 020-opening 005198 + 62/171
   end:   "005336" # 020-opening 005198 + 138/171
-  en: "<i>And now, a reminder of the</i>\n<i>top story in this edition:</i>"
+  style: italics
+  en: "And now, a reminder of the\ntop story in this edition:"
 
 - start: "005274" # 020-opening 005198 + 76/171
   end:   "005402" # 020-opening 005369 + 33/110
-  fr: "<i>L’information principale de cette édition,\nla disparition de George Abitbol…</i>"
+  style: italics
+  fr: "L’information principale de cette édition,\nla disparition de George Abitbol…"
 
 - start: "005338" # 020-opening 005198 + 140/171
   end:   "005387" # 020-opening 005369 + 18/110
-  en: "<i>the sudden passing of George Abitbol,</i>"
+  style: italics
+  en: "the sudden passing of George Abitbol,"
 
 - start: "005389" # 020-opening 005369 + 20/110
   end:   "005486" # 020-opening 005479 + 7/128
-  fr: "<i>…l’homme le plus classe du monde\ndepuis plus de 15 ans.</i>"
-  en: "<i>who for more than 15 years officially held</i>\n<i>the title of classiest man in the world.</i>"
+  style: italics
+  fr: "…l’homme le plus classe du monde\ndepuis plus de 15 ans."
+  en: "who for more than 15 years officially held\nthe title of classiest man in the world."
 
 - start: "005488" # 020-opening 005479 + 9/128
   end:   "005564" # 020-opening 005479 + 85/128
-  fr: "<i>L’Amérique perd\nun ambassadeur prestigieux.</i>"
-  en: "<i>America has just lost one of its</i>\n<i>most prestigious ambassadors.</i>"
+  style: italics
+  fr: "L’Amérique perd\nun ambassadeur prestigieux."
+  en: "America has just lost one of its\nmost prestigious ambassadors."
 
 - start: "005566" # 020-opening 005479 + 87/128
   end:   "005660" # 020-opening 005650 + 10/26
-  fr: "<i>Maintenant, un peu de musique\navec Alain Souchon.</i>"
-  en: "<i>And now, a little music</i>\n<i>with Alain Souchon.</i>"
+  style: italics
+  fr: "Maintenant, un peu de musique\navec Alain Souchon."
+  en: "And now, a little music\nwith Alain Souchon."
 
 - start: "005662" # 020-opening 005650 + 12/26
   end:   "005689" # 020-opening 005676 + 13/66
@@ -795,18 +804,21 @@ subtitles:
 
 - start: "012767" # 040-hugues 012347 + 420/605
   end:   "012846" # 040-hugues 012347 + 499/605
+  style: italics
   fr: "C’est facile de traiter\nles gens de pédés…"
-  en: "<i>… it's easy to call people queers,</i>"
+  en: "… it's easy to call people queers,"
 
 - start: "012848" # 040-hugues 012347 + 501/605
   end:   "012940" # 040-hugues 012347 + 593/605
-  fr: "<i>…quand deux garçons vivent dans un ranch\net portent des pantalons en cuir.</i>"
-  en: "<i>just because two guys share a</i>\n<i>ranch and wear leather pants.</i>"
+  style: italics
+  fr: "…quand deux garçons vivent dans un ranch\net portent des pantalons en cuir."
+  en: "just because two guys share a\nranch and wear leather pants."
 
 - start: "012942" # 040-hugues 012347 + 595/605
   end:   "013007" # 040-hugues 012952 + 55/57
-  fr: "<i>Un jour une lettre\nest arrivée.</i>"
-  en: "<i>Anyway, one day a rider came</i>\n<i>in at full blast with a letter.</i>"
+  style: italics
+  fr: "Un jour une lettre\nest arrivée."
+  en: "Anyway, one day a rider came\nin at full blast with a letter."
 
 - start: "013009" # 040-hugues 012952 + 57/57
   end:   "013099" # 040-hugues 013009 + 90/105
@@ -820,32 +832,39 @@ subtitles:
 
 - start: "013379" # 040-hugues 013114 + 265/447
   end:   "013417" # 040-hugues 013114 + 303/447
+  style: italics
   en: "Right, what was in that letter?"
 
 - start: "013393" # 040-hugues 013114 + 279/447
   end:   "013483" # 040-hugues 013114 + 369/447
-  fr: "<i>- Il y avait quoi dans cette lettre ?\n— Je sais pas, elle était pour Jacques.</i>"
+  style: italics
+  fr: "- Il y avait quoi dans cette lettre ?\n— Je sais pas, elle était pour Jacques."
 
 - start: "013419" # 040-hugues 013114 + 305/447
   end:   "013480" # 040-hugues 013114 + 366/447
+  style: italics
   en: "No idea. I'm not the one\nwho read it, Jacques did."
 
 - start: "013482" # 040-hugues 013114 + 368/447
   end:   "013544" # 040-hugues 013114 + 430/447
-  fr: "<i>Alors racontez des choses\nque vous savez, pas du rien !</i>"
+  style: italics
+  fr: "Alors racontez des choses\nque vous savez, pas du rien !"
   en: "Well then tell me things\nyou know, not nothing!"
 
 - start: "013546" # 040-hugues 013114 + 432/447
   end:   "013577" # 040-hugues 013561 + 16/358
+  style: italics
   en: "OK, OK, calm down."
 
 - start: "013579" # 040-hugues 013561 + 18/358
   end:   "013683" # 040-hugues 013561 + 122/358
+  style: italics
   en: "Don't know what was in the letter,\nbut then we rode off to George's town."
 
 - start: "013581" # 040-hugues 013561 + 20/358
   end:   "013676" # 040-hugues 013561 + 115/358
-  fr: "<i>OK. Après, on est partis\nvers la ville de George.</i>"
+  style: italics
+  fr: "OK. Après, on est partis\nvers la ville de George."
 
 - start: "013752" # 040-hugues 013561 + 191/358
   end:   "013856" # 040-hugues 013561 + 295/358
@@ -1114,13 +1133,15 @@ subtitles:
 
 - start: "017621" # 045-indien 017333 + 288/376
   end:   "017647" # 045-indien 017333 + 314/376
-  fr: "<i>Et George ?</i>"
-  en: "<i>And George, in all this?</i>"
+  style: italics
+  fr: "Et George ?"
+  en: "And George, in all this?"
 
 - start: "017649" # 045-indien 017333 + 316/376
   end:   "017730" # 045-indien 017709 + 21/84
-  fr: "<i>Justement, une fois,\nchez les Indiens bilingues…</i>"
-  en: "<i>Well, as it happens, one time I</i>\n<i>was visiting the bilingual Indians.</i>"
+  style: italics
+  fr: "Justement, une fois,\nchez les Indiens bilingues…"
+  en: "Well, as it happens, one time I\nwas visiting the bilingual Indians."
 
 - start: "017732" # 045-indien 017709 + 23/84
   end:   "017769" # 045-indien 017709 + 60/84
@@ -1460,38 +1481,46 @@ subtitles:
 
 - start: "022525" # 050-jacques 022390 + 135/138
   end:   "022550" # 050-jacques 022528 + 22/24
-  en: "<i>… which we did receive…</i>"
+  style: italics
+  en: "… which we did receive…"
 
 - start: "022552" # 050-jacques 022528 + 24/24
   end:   "022586" # 050-jacques 022552 + 34/129
-  en: "<i>… one day, Hugues and I.</i>"
+  style: italics
+  en: "… one day, Hugues and I."
 
 - start: "022588" # 050-jacques 022552 + 36/129
   end:   "022679" # 050-jacques 022552 + 127/129
-  fr: "<i>Cela avait l’air urgent,\nà en croire la hâte du cavalier.</i>"
-  en: "<i>It seemed urgent, judging by the</i>\n<i>haste of the Pony Express rider.</i>"
+  style: italics
+  fr: "Cela avait l’air urgent,\nà en croire la hâte du cavalier."
+  en: "It seemed urgent, judging by the\nhaste of the Pony Express rider."
 
 - start: "022681" # 050-jacques 022552 + 129/129
   end:   "022778" # 050-jacques 022681 + 97/290
-  en: "<i>Indeed, the sender had taken care to write</i>\n<i>on the back of the envelope \"make haste,</i>"
+  style: italics
+  en: "Indeed, the sender had taken care to write\non the back of the envelope \"make haste,"
 
 - start: "022693" # 050-jacques 022681 + 12/290
   end:   "022826" # 050-jacques 022681 + 145/290
-  fr: "<i>L’expéditeur avait écrit au dos\n« presse le pas car l’amitié n’attend pas ».</i>"
+  style: italics
+  fr: "L’expéditeur avait écrit au dos\n« presse le pas car l’amitié n’attend pas »."
 
 - start: "022780" # 050-jacques 022681 + 99/290
   end:   "022835" # 050-jacques 022681 + 154/290
-  en: "<i>postman, for friendship waiteth not!\".</i>"
+  style: italics
+  en: "postman, for friendship waiteth not!\"."
 
 - start: "022837" # 050-jacques 022681 + 156/290
   end:   "022941" # 050-jacques 022681 + 260/290
-  fr: "<i>La lettre provenait d’un ami, Dino,\nqui me demandait de lui venir en aide.</i>"
-  en: "<i>The letter came from a friend, Dino,</i>\n<i>who was asking me to come to his aid.</i>"
+  style: italics
+  fr: "La lettre provenait d’un ami, Dino,\nqui me demandait de lui venir en aide."
+  en: "The letter came from a friend, Dino,\nwho was asking me to come to his aid."
 
 - start: "022943" # 050-jacques 022681 + 262/290
   end:   "023050" # 050-jacques 022971 + 79/270
-  fr: "<i>En un mot comme en cent,\nnous nous mîmes en route promptement.</i>"
-  en: "<i>In a word as in a hundred,</i>\n<i>we promptly set off.</i>"
+  style: italics
+  fr: "En un mot comme en cent,\nnous nous mîmes en route promptement."
+  en: "In a word as in a hundred,\nwe promptly set off."
 
 - start: "023052" # 050-jacques 022971 + 81/270
   end:   "023178" # 050-jacques 022971 + 207/270
@@ -2027,7 +2056,8 @@ subtitles:
 
 - start: "031584" # 055-standoff 031502 + 82/101
   end:   "031635" # 055-standoff 031603 + 32/219
-  fr: "<i>Vous voulez la fin\nde l’histoire ?</i>"
+  style: italics
+  fr: "Vous voulez la fin\nde l’histoire ?"
   en: "Would you like me to tell\nyou the end of the story?"
 
 - start: "031637" # 055-standoff 031603 + 34/219
@@ -2048,7 +2078,8 @@ subtitles:
 
 - start: "031771" # 055-standoff 031603 + 168/219
   end:   "031824" # 055-standoff 031822 + 2/301
-  fr: "<i>Non, nous avons réglé\ncette histoire entre hommes.</i>"
+  style: italics
+  fr: "Non, nous avons réglé\ncette histoire entre hommes."
   en: "Not at all, we settled\nthe matter man to man."
 
 - start: "031826" # 055-standoff 031822 + 4/301
@@ -2125,7 +2156,8 @@ subtitles:
 
 - start: "033033" # 055-standoff 032930 + 103/111
   end:   "033066" # 055-standoff 033041 + 25/361
-  fr: "<i>Vous êtes drôlement gentil, vous.</i>"
+  style: italics
+  fr: "Vous êtes drôlement gentil, vous."
   en: "Say, you're awfully nice, you."
 
 - start: "033068" # 055-standoff 033041 + 27/361
@@ -2147,7 +2179,8 @@ subtitles:
 
 - start: "033225" # 055-standoff 033041 + 184/361
   end:   "033273" # 055-standoff 033041 + 232/361
-  fr: "<i>OK, excusez moi, je peux vous\nposer une dernière question ?</i>"
+  style: italics
+  fr: "OK, excusez moi, je peux vous\nposer une dernière question ?"
   en: "OK, excuse me. May I ask\nyou one last question?"
 
 - start: "033275" # 055-standoff 033041 + 234/361
@@ -2157,7 +2190,8 @@ subtitles:
 
 - start: "033302" # 055-standoff 033041 + 261/361
   end:   "033373" # 055-standoff 033041 + 332/361
-  fr: "<i>À quoi vous pensez si je vous dis\n« monde de merde » ?</i>"
+  style: italics
+  fr: "À quoi vous pensez si je vous dis\n« monde de merde » ?"
   en: "So, uh, what comes to mind\nif I say \"shitty world\"?"
 
 - start: "033375" # 055-standoff 033041 + 334/361
@@ -2513,29 +2547,35 @@ subtitles:
 
 - start: "037876" # 060-dino 037750 + 126/368
   end:   "037951" # 060-dino 037750 + 201/368
+  style: italics
   fr: "Le temps a passé…\nJe pensais ne plus jamais revoir ce type."
-  en: "<i>Time went by… I thought I'd</i>\n<i>never see that guy again,</i>"
+  en: "Time went by… I thought I'd\nnever see that guy again,"
 
 - start: "037953" # 060-dino 037750 + 203/368
   end:   "038037" # 060-dino 037750 + 287/368
+  style: italics
   fr: "Mais un an après, nos chemins\nse sont croisés une nouvelle fois."
-  en: "<i>but a year later, our</i>\n<i>paths crossed once more.</i>"
+  en: "but one year later, our\npaths crossed once more."
 
 - start: "038038" # 060-dino 037750 + 288/368
   end:   "038111" # 060-dino 037750 + 361/368
+  style: italics
   fr: "Je fréquentais alors un bar que le patron,\nun certain Bazounga…"
 
 - start: "038039" # 060-dino 037750 + 289/368
   end:   "038142" # 060-dino 038118 + 24/49
+  style: italics
   en: "Back then I hung out at a bar its owner,\none Bazounga, had cleverly named…"
 
 - start: "038112" # 060-dino 037750 + 362/368
   end:   "038173" # 060-dino 038167 + 6/654
+  style: italics
   fr: "avait intelligemment baptisé\nle Orlando’s."
 
 - start: "038144" # 060-dino 038118 + 26/49
   end:   "038172" # 060-dino 038167 + 5/654
-  en: "… the <i>Orlando's</i>."
+  style: italics
+  en: "… the Orlando's."
 
 - start: "038174" # 060-dino 038167 + 7/654
   end:   "038231" # 060-dino 038167 + 64/654
@@ -2822,8 +2862,9 @@ subtitles:
 
 - start: "042612" # 065-letter 042500 + 112/302
   end:   "042674" # 065-letter 042500 + 174/302
+  style: italics
   fr: "C’était un soir.\nJ’avais le spleen, le blues."
-  en: "<i>It was one evening.</i>\n<i>I had the spleen, the blues.</i>"
+  en: "It was one evening.\nI had the spleen, the blues."
 
 - start: "042697" # 065-letter 042500 + 197/302
   end:   "042765" # 065-letter 042500 + 265/302
@@ -2842,13 +2883,15 @@ subtitles:
 
 - start: "042982" # 065-letter 042802 + 180/281
   end:   "043096" # 065-letter 043083 + 13/136
+  style: italics
   fr: "Bref, il supporte mal de ne pas avoir\nune vie moderne. Ça le rend irritable."
-  en: "<i>In short, he can't handle not having</i>\n<i>a modern life. It makes him irritable.</i>"
+  en: "In short, he can't handle not having\na modern life. It makes him irritable."
 
 - start: "043098" # 065-letter 043083 + 15/136
   end:   "043128" # 065-letter 043083 + 45/136
+  style: italics
   fr: "Hier…"
-  en: "<i>Yesterday…</i>"
+  en: "Yesterday…"
 
 - start: "043130" # 065-letter 043083 + 47/136
   end:   "043197" # 065-letter 043083 + 114/136
@@ -3213,7 +3256,7 @@ subtitles:
 
 - start: "048125" # 070-waters 048115 + 10/56
   end:   "048181" # 070-waters 048171 + 10/12
-  fr: "<i>« Meilleur journaliste du monde,\nincroyable ça ! »</i>"
+  fr: "« Meilleur journaliste du monde,\nincroyable ça ! »"
   en: "\"Best journalist in the\nworld, that's incredible!\""
 
 - start: "048183" # 070-waters 048171 + 12/12
@@ -3825,37 +3868,45 @@ subtitles:
 
 - start: "058129" # 090-frederic 058116 + 13/155
   end:   "058240" # 090-frederic 058116 + 124/155
-  en: "<i>My dear Peter, I've made it, though</i>\n<i>my disguise isn't quite finished:</i>"
+  style: italics
+  en: "My dear Peter, I've made it, though\nmy disguise isn't quite finished:"
 
 - start: "058132" # 090-frederic 058116 + 16/155
   end:   "058179" # 090-frederic 058116 + 63/155
-  fr: "<i>Mon cher Peter, ça y est, j’y suis.</i>"
+  style: italics
+  fr: "Mon cher Peter, ça y est, j’y suis."
 
 - start: "058180" # 090-frederic 058116 + 64/155
   end:   "058249" # 090-frederic 058116 + 133/155
-  fr: "<i>Mais mon déguisement\nn’est pas tout à fait fini.</i>"
+  style: italics
+  fr: "Mais mon déguisement\nn’est pas tout à fait fini."
 
 - start: "058242" # 090-frederic 058116 + 126/155
   end:   "058312" # 090-frederic 058271 + 41/127
+  style: italics
   fr: "La casquette et les bottes\nne me conviennent qu’à moitié."
-  en: "<i>the cap and boots only half suit me.</i>"
+  en: "the cap and boots only half suit me."
 
 - start: "058314" # 090-frederic 058271 + 43/127
   end:   "058371" # 090-frederic 058271 + 100/127
-  en: "<i>I feel growing within me</i>\n<i>the flame that must have</i>"
+  style: italics
+  en: "I feel growing within me\nthe flame that must have"
 
 - start: "058318" # 090-frederic 058271 + 47/127
   end:   "058433" # 090-frederic 058398 + 35/133
+  style: italics
   fr: "Je sens grandir la flamme qui a dû\nanimer les grands reporters de ce siècle."
 
 - start: "058373" # 090-frederic 058271 + 102/127
   end:   "058424" # 090-frederic 058398 + 26/133
-  en: "<i>driven the great</i>\n<i>reporters of this century.</i>"
+  style: italics
+  en: "driven the great\nreporters of this century."
 
 - start: "058426" # 090-frederic 058398 + 28/133
   end:   "058529" # 090-frederic 058398 + 131/133
+  style: italics
   fr: "Je pense à Albert Londres,\nGunter Wallraff, Robert Namias."
-  en: "<i>I think of Albert Londres, Günter</i>\n<i>Wallraff and other Robert Namiases.</i>"
+  en: "I think of Albert Londres, Günter\nWallraff and other Robert Namiases."
 
 - start: "058541" # 090-frederic 058531 + 10/113
   end:   "058566" # 090-frederic 058531 + 35/113
@@ -3901,40 +3952,48 @@ subtitles:
 
 - start: "059120" # 090-frederic 059013 + 107/225
   end:   "059176" # 090-frederic 059013 + 163/225
+  style: italics
   fr: "À vrai dire, j’ai quelques\nsouvenirs très confus."
-  en: "<i>Honestly, I have a few</i>\n<i>very confused memories.</i>"
+  en: "Honestly, I have a few\nvery confused memories."
 
 - start: "059178" # 090-frederic 059013 + 165/225
   end:   "059254" # 090-frederic 059238 + 16/137
+  style: italics
   fr: "Des visages qui me reviennent\nde temps à autre."
-  en: "<i>Faces that come back to me now and then.</i>"
+  en: "Faces that come back to me now and then."
 
 - start: "059256" # 090-frederic 059238 + 18/137
   end:   "059372" # 090-frederic 059238 + 134/137
-  en: "<i>I remember mostly smells, sensations</i>\n<i>rather than specific anecdotes.</i>"
+  style: italics
+  en: "I remember mostly smells, sensations\nrather than specific anecdotes."
 
 - start: "059260" # 090-frederic 059238 + 22/137
   end:   "059300" # 090-frederic 059238 + 62/137
+  style: italics
   fr: "Je me souviens surtout d’odeurs."
 
 - start: "059309" # 090-frederic 059238 + 71/137
   end:   "059375" # 090-frederic 059238 + 137/137
+  style: italics
   fr: "De sensations, plus que\nd’anecdotes précises."
 
 - start: "059374" # 090-frederic 059238 + 136/137
   end:   "059450" # 090-frederic 059375 + 75/129
+  style: italics
   fr: "D’autant que je ne suis pas\nresté longtemps au Texas."
-  en: "<i>Especially since I didn't</i>\n<i>stay long in Texas.</i>"
+  en: "Especially since I didn't\nstay long in Texas."
 
 - start: "059452" # 090-frederic 059375 + 77/129
   end:   "059510" # 090-frederic 059504 + 6/286
+  style: italics
   fr: "En fait, je ne vois pas\nce que je pourrais vous raconter."
-  en: "<i>Actually, I don't see</i>\n<i>what I could tell you,</i>"
+  en: "Actually, I don't see\nwhat I could tell you,"
 
 - start: "059512" # 090-frederic 059504 + 8/286
   end:   "059613" # 090-frederic 059504 + 109/286
+  style: italics
   fr: "Sinon deux ou trois vagues choses\nsans intérêt pour un journaliste."
-  en: "<i>apart from two or three vague things</i>\n<i>of no interest to a journalist.</i>"
+  en: "apart from two or three vague things\nof no interest to a journalist."
 
 - start: "059662" # 090-frederic 059504 + 158/286
   end:   "059707" # 090-frederic 059504 + 203/286
@@ -3960,32 +4019,39 @@ subtitles:
 
 - start: "059883" # 090-frederic 059790 + 93/237
   end:   "059995" # 090-frederic 059790 + 205/237
-  en: "<i>My dear Peter, here I am in Alaska,</i>\n<i>despite the cold, despite a crippled mule,</i>"
+  style: italics
+  en: "My dear Peter, here I am in Alaska,\ndespite the cold, despite a crippled mule,"
 
 - start: "059887" # 090-frederic 059790 + 97/237
   end:   "059951" # 090-frederic 059790 + 161/237
-  fr: "<i>Mon cher Peter, me voici en Alaska.</i>"
+  style: italics
+  fr: "Mon cher Peter, me voici en Alaska."
 
 - start: "059952" # 090-frederic 059790 + 162/237
   end:   "060007" # 090-frederic 059790 + 217/237
-  fr: "<i>Malgré le froid,\nmalgré une mule impotente.</i>"
+  style: italics
+  fr: "Malgré le froid,\nmalgré une mule impotente."
 
 - start: "059997" # 090-frederic 059790 + 207/237
   end:   "060098" # 090-frederic 060027 + 71/116
-  en: "<i>despite my fake beard that itches,</i>\n<i>I keep believing in my adventure.</i>"
+  style: italics
+  en: "despite my fake beard that itches,\nI keep believing in my adventure."
 
 - start: "060008" # 090-frederic 059790 + 218/237
   end:   "060048" # 090-frederic 060027 + 21/116
-  fr: "<i>Malgré ma fausse barbe qui me gratte.</i>"
+  style: italics
+  fr: "Malgré ma fausse barbe qui me gratte."
 
 - start: "060050" # 090-frederic 060027 + 23/116
   end:   "060091" # 090-frederic 060027 + 64/116
-  fr: "<i>Je continue à croire en mon aventure.</i>"
+  style: italics
+  fr: "Je continue à croire en mon aventure."
 
 - start: "060100" # 090-frederic 060027 + 73/116
   end:   "060141" # 090-frederic 060027 + 114/116
-  fr: "<i>J’ai quand même\ndeux ou trois doutes.</i>"
-  en: "<i>I do have two or three doubts, though.</i>"
+  style: italics
+  fr: "J’ai quand même\ndeux ou trois doutes."
+  en: "I do have two or three doubts, though."
 
 - start: "060143" # 090-frederic 060027 + 116/116
   end:   "060229" # 090-frederic 060216 + 13/71
@@ -4019,13 +4085,15 @@ subtitles:
 
 - start: "060664" # 090-frederic 060578 + 86/86
   end:   "060746" # 090-frederic 060664 + 82/183
-  fr: "<i>Mon cher Peter, j’ai perdu\nbeaucoup de temps avec le blizzard.</i>"
-  en: "<i>My dear Peter, I lost a lot</i>\n<i>of time with the blizzard.</i>"
+  style: italics
+  fr: "Mon cher Peter, j’ai perdu\nbeaucoup de temps avec le blizzard."
+  en: "My dear Peter, I lost a lot\nof time with the blizzard."
 
 - start: "060748" # 090-frederic 060664 + 84/183
   end:   "060786" # 090-frederic 060664 + 122/183
-  fr: "<i>Je crois bien que j’ai pris froid.</i>"
-  en: "<i>I do believe I've caught a cold.</i>"
+  style: italics
+  fr: "Je crois bien que j’ai pris froid."
+  en: "I do believe I've caught a cold."
 
 - start: "061015" # 090-frederic 060948 + 67/396
   end:   "061082" # 090-frederic 060948 + 134/396
@@ -4092,23 +4160,27 @@ subtitles:
 
 - start: "062343" # 090-frederic 062333 + 10/91
   end:   "062402" # 090-frederic 062333 + 69/91
-  fr: "<i>Mon cher Peter,\nme voilà dans le désert.</i>"
-  en: "<i>My dear Peter, here I am in the desert.</i>"
+  style: italics
+  fr: "Mon cher Peter,\nme voilà dans le désert."
+  en: "My dear Peter, here I am in the desert."
 
 - start: "062404" # 090-frederic 062333 + 71/91
   end:   "062492" # 090-frederic 062424 + 68/117
-  fr: "<i>J’ai un nouvel ami. Il me suit partout,\nmais il est un peu con.</i>"
-  en: "<i>I have a new friend, he follows me</i>\n<i>everywhere, but he's a bit dumb.</i>"
+  style: italics
+  fr: "J’ai un nouvel ami. Il me suit partout,\nmais il est un peu con."
+  en: "I have a new friend, he follows me\neverywhere, but he's a bit dumb."
 
 - start: "062494" # 090-frederic 062424 + 70/117
   end:   "062539" # 090-frederic 062424 + 115/117
-  fr: "<i>Tu me diras, il a cinq ans.</i>"
-  en: "<i>Mind you, he's five years old.</i>"
+  style: italics
+  fr: "Tu me diras, il a cinq ans."
+  en: "Mind you, he's five years old."
 
 - start: "062560" # 090-frederic 062541 + 19/52
   end:   "062591" # 090-frederic 062541 + 50/52
-  fr: "<i>Je me sens seul…</i>"
-  en: "<i>I feel lonely…</i>"
+  style: italics
+  fr: "Je me sens seul…"
+  en: "I feel lonely…"
 
 - start: "062593" # 090-frederic 062541 + 52/52
   end:   "062668" # 100-jacqueline 062655 + 13/145
@@ -4304,28 +4376,33 @@ subtitles:
 
 - start: "065521" # 100-jacqueline 065486 + 35/114
   end:   "065598" # 100-jacqueline 065486 + 112/114
-  fr: "<i>Mon cher Peter,\nje touche enfin au but.</i>"
-  en: "<i>My dear Peter, I'm</i>\n<i>finally reaching my goal.</i>"
+  style: italics
+  fr: "Mon cher Peter,\nje touche enfin au but."
+  en: "My dear Peter, I'm\nfinally reaching my goal."
 
 - start: "065600" # 100-jacqueline 065486 + 114/114
   end:   "065668" # 100-jacqueline 065600 + 68/94
-  fr: "<i>Que d’émotion devant cette\nsimple bicoque tant désirée.</i>"
-  en: "<i>So much emotion before this</i>\n<i>simple, much-longed-for shack.</i>"
+  style: italics
+  fr: "Que d’émotion devant cette\nsimple bicoque tant désirée."
+  en: "So much emotion before this\nsimple, much-longed-for shack."
 
 - start: "065670" # 100-jacqueline 065600 + 70/94
   end:   "065733" # 100-jacqueline 065694 + 39/81
-  fr: "<i>Que d’émotion,\nmais que de fierté aussi.</i>"
-  en: "<i>So much emotion, but so much pride too.</i>"
+  style: italics
+  fr: "Que d’émotion,\nmais que de fierté aussi."
+  en: "So much emotion, but so much pride too."
 
 - start: "065735" # 100-jacqueline 065694 + 41/81
   end:   "065816" # 100-jacqueline 065775 + 41/101
-  fr: "<i>Hervé Claude, Jean-Claude Narcy,\nfaites place, ténors du journalisme !</i>"
-  en: "<i>Hervé Claude, Jean-Claude Narcy,</i>\n<i>make way, tenors of journalism!</i>"
+  style: italics
+  fr: "Hervé Claude, Jean-Claude Narcy,\nfaites place, ténors du journalisme !"
+  en: "Hervé Claude, Jean-Claude Narcy,\nmake way, tenors of journalism!"
 
 - start: "065818" # 100-jacqueline 065775 + 43/101
   end:   "065849" # 100-jacqueline 065775 + 74/101
-  fr: "<i>J’arrive.</i>"
-  en: "<i>Here I come.</i>"
+  style: italics
+  fr: "J’arrive."
+  en: "Here I come."
 
 - start: "065935" # 100-jacqueline 065901 + 34/153
   end:   "065971" # 100-jacqueline 065901 + 70/153
@@ -4381,43 +4458,51 @@ subtitles:
 
 - start: "066629" # 100-jacqueline 066443 + 186/270
   end:   "066719" # 100-jacqueline 066713 + 6/84
-  fr: "<i>La vérité, c’est que pendant qu’il était\npeinard, à faire du cheval…</i>"
-  en: "<i>The truth is that while he was</i>\n<i>taking it easy, horse riding…</i>"
+  style: italics
+  fr: "La vérité, c’est que pendant qu’il était\npeinard, à faire du cheval…"
+  en: "The truth is that while he was\ntaking it easy, horse riding…"
 
 - start: "066721" # 100-jacqueline 066713 + 8/84
   end:   "066795" # 100-jacqueline 066713 + 82/84
-  fr: "<i>… moi j’étais super loin\nsur mon bateau. À la pêche.</i>"
-  en: "<i>… I was super far away</i>\n<i>on my boat. Fishing.</i>"
+  style: italics
+  fr: "… moi j’étais super loin\nsur mon bateau. À la pêche."
+  en: "… I was super far away\non my boat. Fishing."
 
 - start: "066797" # 100-jacqueline 066713 + 84/84
   end:   "066859" # 100-jacqueline 066849 + 10/39
-  fr: "<i>Mais faut savoir la rendre\nexcitante, la vérité.</i>"
-  en: "<i>But you've got to make the truth exciting.</i>"
+  style: italics
+  fr: "Mais faut savoir la rendre\nexcitante, la vérité."
+  en: "But you've got to make the truth exciting."
 
 - start: "066861" # 100-jacqueline 066849 + 12/39
   end:   "066886" # 100-jacqueline 066849 + 37/39
-  fr: "<i>Moi à la pêche…</i>"
-  en: "<i>Me fishing…</i>"
+  style: italics
+  fr: "Moi à la pêche…"
+  en: "Me fishing…"
 
 - start: "066888" # 100-jacqueline 066849 + 39/39
   end:   "066927" # 100-jacqueline 066888 + 39/41
-  fr: "<i>… lui sur son cheval.</i>"
-  en: "<i>… him on his horse.</i>"
+  style: italics
+  fr: "… lui sur son cheval."
+  en: "… him on his horse."
 
 - start: "066929" # 100-jacqueline 066888 + 41/41
   end:   "066964" # 100-jacqueline 066929 + 35/43
-  fr: "<i>Moi à la pêche…</i>"
-  en: "<i>Me fishing…</i>"
+  style: italics
+  fr: "Moi à la pêche…"
+  en: "Me fishing…"
 
 - start: "066966" # 100-jacqueline 066929 + 37/43
   end:   "067003" # 100-jacqueline 066972 + 31/68
-  fr: "<i>… lui le cheval.</i>"
-  en: "<i>… him the horse.</i>"
+  style: italics
+  fr: "… lui le cheval."
+  en: "… him the horse."
 
 - start: "067040" # 100-jacqueline 066972 + 68/68
   end:   "067091" # 100-jacqueline 067040 + 51/379
-  fr: "<i>Ah ouais, c’est bon comme ça.</i>"
-  en: "<i>Ah yeah, that's good like that.</i>"
+  style: italics
+  fr: "Ah ouais, c’est bon comme ça."
+  en: "Ah yeah, that's good like that."
 
 - start: "067481" # 110-actor 067419 + 62/106
   end:   "067523" # 110-actor 067419 + 104/106
@@ -4692,8 +4777,9 @@ subtitles:
 
 - start: "072090" # 110-actor 072042 + 48/378
   end:   "072136" # 110-actor 072042 + 94/378
-  fr: "<i>J’étais à la cueillette\naux champignons…</i>"
-  en: "<i>I was out picking mushrooms…</i>"
+  style: italics
+  fr: "J’étais à la cueillette\naux champignons…"
+  en: "I was out picking mushrooms…"
 
 - start: "072150" # 110-actor 072042 + 108/378
   end:   "072229" # 110-actor 072042 + 187/378
@@ -4779,15 +4865,18 @@ subtitles:
 
 - start: "073048" # 110-actor 073043 + 5/62
   end:   "073086" # 110-actor 073043 + 43/62
-  en: "<i>It was after this episode that I very</i>"
+  style: italics
+  en: "It was after this episode that I very"
 
 - start: "073057" # 110-actor 073043 + 14/62
   end:   "073167" # 110-actor 073105 + 62/98
-  fr: "<i>Après cet épisode j’ai croisé\ntrès furtivement George Abitbol.</i>"
+  style: italics
+  fr: "Après cet épisode j’ai croisé\ntrès furtivement George Abitbol."
 
 - start: "073088" # 110-actor 073043 + 45/62
   end:   "073164" # 110-actor 073105 + 59/98
-  en: "<i>fleetingly crossed paths</i>\n<i>with George Abitbol.</i>"
+  style: italics
+  en: "fleetingly crossed paths\nwith George Abitbol."
 
 - start: "073219" # 110-actor 073203 + 16/80
   end:   "073322" # 110-actor 073283 + 39/73
@@ -4924,29 +5013,35 @@ subtitles:
 
 - start: "075469" # 120-yves 075317 + 152/948
   end:   "075534" # 120-yves 075317 + 217/948
-  en: "<i>Say, what if I told you there's</i>\n<i>nothing I loved more than long</i>"
+  style: italics
+  en: "Say, what if I told you there's\nnothing I loved more than long"
 
 - start: "075476" # 120-yves 075317 + 159/948
   end:   "075531" # 120-yves 075317 + 214/948
-  fr: "<i>Si je vous disais qu’il y a rien\nque j’adorais plus…</i>"
+  style: italics
+  fr: "Si je vous disais qu’il y a rien\nque j’adorais plus…"
 
 - start: "075531" # 120-yves 075317 + 214/948
   end:   "075605" # 120-yves 075317 + 288/948
-  fr: "<i>… que les chevauchées solitaires\ndans les grands espaces vierges.</i>"
+  style: italics
+  fr: "… que les chevauchées solitaires\ndans les grands espaces vierges."
 
 - start: "075536" # 120-yves 075317 + 219/948
   end:   "075603" # 120-yves 075317 + 286/948
-  en: "<i>solitary rides through the</i>\n<i>great virgin wilderness.</i>"
+  style: italics
+  en: "solitary rides through the\ngreat virgin wilderness."
 
 - start: "075624" # 120-yves 075317 + 307/948
   end:   "075695" # 120-yves 075317 + 378/948
-  fr: "<i>La communion intime avec la nature,\nl’extase des sens.</i>"
-  en: "<i>Intimate communion with nature,</i>\n<i>the ecstasy of the senses,</i>"
+  style: italics
+  fr: "La communion intime avec la nature,\nl’extase des sens."
+  en: "Intimate communion with nature,\nthe ecstasy of the senses,"
 
 - start: "075697" # 120-yves 075317 + 380/948
   end:   "075767" # 120-yves 075317 + 450/948
-  fr: "<i>Un sentiment grisant de liberté,\nl’osmose, quoi.</i>"
-  en: "<i>an intoxicating feeling of</i>\n<i>freedom, osmosis, you know.</i>"
+  style: italics
+  fr: "Un sentiment grisant de liberté,\nl’osmose, quoi."
+  en: "an intoxicating feeling of\nfreedom, osmosis, you know."
 
 - start: "076198" # 120-yves 075317 + 881/948
   end:   "076240" # 120-yves 075317 + 923/948
@@ -5305,13 +5400,15 @@ subtitles:
 
 - start: "081094" # 125-hammond 081028 + 66/237
   end:   "081151" # 125-hammond 081028 + 123/237
-  fr: "<i>Une fois, je devais\nrejoindre mon père…</i>"
-  en: "<i>Once, I was supposed to</i>\n<i>join my father Joël at a</i>"
+  style: italics
+  fr: "Une fois, je devais\nrejoindre mon père…"
+  en: "Once, I was supposed to\njoin my father Joël at a"
 
 - start: "081153" # 125-hammond 081028 + 125/237
   end:   "081216" # 125-hammond 081028 + 188/237
-  fr: "<i>… dans une carrière où il\ntravaillait avec des ouvriers.</i>"
-  en: "<i>quarry where he worked with some laborers.</i>"
+  style: italics
+  fr: "… dans une carrière où il\ntravaillait avec des ouvriers."
+  en: "quarry where he worked with some laborers."
 
 - start: "081265" # 125-hammond 081028 + 237/237
   end:   "081357" # 125-hammond 081265 + 92/185
@@ -5336,8 +5433,9 @@ subtitles:
 
 - start: "081472" # 125-hammond 081450 + 22/122
   end:   "081570" # 125-hammond 081450 + 120/122
-  fr: "<i>Avant d’arriver, je m’étais arrêté\npour faire boire mon cheval.</i>"
-  en: "<i>Just before reaching the site, I'd stopped</i>\n<i>for a few moments to water my horse.</i>"
+  style: italics
+  fr: "Avant d’arriver, je m’étais arrêté\npour faire boire mon cheval."
+  en: "Just before reaching the site, I'd stopped\nfor a few moments to water my horse."
 
 - start: "081614" # 125-hammond 081572 + 42/67
   end:   "081677" # 125-hammond 081639 + 38/40
@@ -5436,37 +5534,45 @@ subtitles:
 
 - start: "083905" # 125-hammond 083718 + 187/281
   end:   "083979" # 125-hammond 083718 + 261/281
-  en: "<i>Today he's dead. God rest his</i>\n<i>soul. Oh, I can't speak ill…</i>"
+  style: italics
+  en: "Today he's dead. God rest his\nsoul. Oh, I can't speak ill…"
 
 - start: "083909" # 125-hammond 083718 + 191/281
   end:   "083956" # 125-hammond 083718 + 238/281
-  fr: "<i>Aujourd’hui il est mort.\nDieu ait son âme.</i>"
+  style: italics
+  fr: "Aujourd’hui il est mort.\nDieu ait son âme."
 
 - start: "083965" # 125-hammond 083718 + 247/281
   end:   "084038" # 125-hammond 083999 + 39/65
-  fr: "<i>Je peux pas dire de mal, mais\npendant qu’on risquait notre vie…</i>"
+  style: italics
+  fr: "Je peux pas dire de mal, mais\npendant qu’on risquait notre vie…"
 
 - start: "083981" # 125-hammond 083718 + 263/281
   end:   "084064" # 125-hammond 083999 + 65/65
-  en: "<i>… but while we were risking our lives</i>\n<i>against the prehistoric animals…</i>"
+  style: italics
+  en: "… but while we were risking our lives\nagainst the prehistoric animals…"
 
 - start: "084038" # 125-hammond 083999 + 39/65
   end:   "084110" # 125-hammond 084064 + 46/57
-  fr: "<i>… contre les animaux préhistoriques\npartouzeurs de droite…</i>"
+  style: italics
+  fr: "… contre les animaux préhistoriques\npartouzeurs de droite…"
 
 - start: "084066" # 125-hammond 084064 + 2/57
   end:   "084110" # 125-hammond 084064 + 46/57
-  en: "<i>… right-wing orgy-loving…</i>"
+  style: italics
+  en: "… right-wing orgy-loving…"
 
 - start: "084112" # 125-hammond 084064 + 48/57
   end:   "084197" # 125-hammond 084189 + 8/114
-  fr: "<i>… comme d’habitude, il allait\ns’isoler dans la montagne.</i>"
-  en: "<i>… him, as usual, he'd go off</i>\n<i>to be alone in the mountains.</i>"
+  style: italics
+  fr: "… comme d’habitude, il allait\ns’isoler dans la montagne."
+  en: "… him, as usual, he'd go off\nto be alone in the mountains."
 
 - start: "084199" # 125-hammond 084189 + 10/114
   end:   "084261" # 125-hammond 084189 + 72/114
-  fr: "<i>Personne n’a jamais su\nce qu’il faisait, d’ailleurs.</i>"
-  en: "<i>Nobody ever knew what he</i>\n<i>did there, by the way.</i>"
+  style: italics
+  fr: "Personne n’a jamais su\nce qu’il faisait, d’ailleurs."
+  en: "Nobody ever knew what he\ndid there, by the way."
 
 - start: "084637" # 125-hammond 084583 + 54/99
   end:   "084722" # 130-christelle 084682 + 40/118
