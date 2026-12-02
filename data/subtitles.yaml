@@ -1,6 +1,6 @@
 
-# Documentation for English subtitles
-# -----------------------------------
+# Notes for English subtitles
+# ---------------------------
 # Netflix: https://partnerhelp.netflixstudios.com/hc/en-us/articles/217350977-English-USA-Timed-Text-Style-Guide
 #
 # Ellipses:
@@ -10,13 +10,26 @@
 # - do not use them at the beginning of a subtitle for continuation (Netflix)
 # - but use them (_without_ a space) if the subtitle actually starts mid-sentence (Netflix)
 # - do put a space if it is a significant pause _inside_ the subtitle (Netflix)
+#
+# Abbreviations:
+# --------------
+# - use “Okay”, not “OK”.
+#
+# The word “pédé”:
+# ----------------
+# This is a tricky one. Initially I was going for a censored version of the closest
+# translation, i.e. “f****t”. But Netflix advises against censoring content that was
+# not bleeped, and their position has merit. My current opinion is to use the actual
+# slur “faggot” or “fag” when meant as an insult, but go for a softer translation
+# when the French dialogue is supposed to be affectionate or possibly supportive.
 
-# Documentation for French subtitles
-# ----------------------------------
+
+# Notes for French subtitles
+# --------------------------
 #
 # Punctuation:
 # ------------
-# - do not use spaces before ":", ";", "!", "?". Even though the thin non-breaking space would be
+# - do not use spaces before “:”, “;”, “!”, “?”. Even though the thin non-breaking space would be
 #   typographically correct, some cinema projectors do not have the proper fonts to display it, and
 #   using a full-width space uses too much screen space.
 
@@ -62,7 +75,7 @@ subtitles:
 - start: "000888" # 010-boat 000691 + 197/214
   end:   "000925" # 010-boat 000905 + 20/56
   fr: "OK, j’arrive."
-  en: "OK, coming, V12."
+  en: "Okay, coming, V12."
 
 - start: "000976" # 010-boat 000961 + 15/54
   end:   "001030" # 010-boat 001015 + 15/78
@@ -127,7 +140,7 @@ subtitles:
 
 - start: "001837" # 010-boat 001813 + 24/94
   end:   "001916" # 010-boat 001907 + 9/89
-  fr: "ou les sous-puls\nde Yohji Yamamoto."
+  fr: "ou les sous-pulls\nde Yohji Yamamoto."
   en: "or even buying mock\nturtlenecks at Yohji Yamamoto’s!"
 
 - start: "001918" # 010-boat 001907 + 11/89
@@ -433,7 +446,7 @@ subtitles:
 
 - start: "007754" # 030-meeting 007732 + 22/53
   end:   "007783" # 030-meeting 007732 + 51/53
-  en: "OK fine, I’m going."
+  en: "Okay fine, I’m going."
 
 - start: "007842" # 030-meeting 007785 + 57/103
   end:   "007899" # 030-meeting 007888 + 11/132
@@ -750,7 +763,7 @@ subtitles:
 - start: "011717" # 040-hugues 011701 + 16/93
   end:   "011776" # 040-hugues 011701 + 75/93
   fr: "Me faire foutre ?\nOK, j’y vais."
-  en: "You’re telling me to go fuck\nmyself? Uh, OK, I’m going."
+  en: "You’re telling me to go fuck\nmyself? Uh, Okay, I’m going."
 
 - start: "011809" # 040-hugues 011794 + 15/65
   end:   "011845" # 040-hugues 011794 + 51/65
@@ -849,7 +862,7 @@ subtitles:
 - start: "013009" # 040-hugues 012952 + 57/57
   end:   "013099" # 040-hugues 013009 + 90/105
   fr: "Eh les pédés, une lettre pour vous!\nTenez. Bonne bourre!"
-  en: "Hey, queers, there’s a letter\nfor you! Here. Have a good bang!"
+  en: "Hey fags, here’s a letter for you!\nThere. Have a good bang!"
 
 - start: "013101" # 040-hugues 013009 + 92/105
   end:   "013132" # 040-hugues 013114 + 18/447
@@ -880,7 +893,7 @@ subtitles:
 - start: "013546" # 040-hugues 013114 + 432/447
   end:   "013577" # 040-hugues 013561 + 16/358
   style: italics
-  en: "OK, OK, calm down."
+  en: "Okay, okay, calm down."
 
 - start: "013579" # 040-hugues 013561 + 18/358
   end:   "013683" # 040-hugues 013561 + 122/358
@@ -1009,7 +1022,7 @@ subtitles:
 
 - start: "015355" # 040-hugues 015308 + 47/188
   end:   "015450" # 040-hugues 015308 + 142/188
-  en: "Always nice to hear, especially\nfrom a couple of queers."
+  en: "Always nice to hear, especially\nfrom a pair of faggots."
 
 - start: "015411" # 040-hugues 015308 + 103/188
   end:   "015521" # 040-hugues 015496 + 25/166
@@ -1346,7 +1359,7 @@ subtitles:
 - start: "020368" # 050-jacques 019735 + 633/656
   end:   "020405" # 050-jacques 020391 + 14/709
   fr: "Bon, on se rappelle plus tard."
-  en: "OK, talk later, bye."
+  en: "Okay, talk later, bye."
 
 - start: "020601" # 050-jacques 020391 + 210/709
   end:   "020641" # 050-jacques 020391 + 250/709
@@ -1724,7 +1737,7 @@ subtitles:
 
 - start: "025736" # 050-jacques 025677 + 59/148
   end:   "025823" # 050-jacques 025677 + 146/148
-  en: "I’ve had it for a while, and\nit’s not a queer’s collection!"
+  en: "I’ve had it for a while, and\nit’s not a pansy’s collection!"
 
 - start: "025825" # 050-jacques 025677 + 148/148
   end:   "025876" # 050-jacques 025825 + 51/53
@@ -1799,7 +1812,7 @@ subtitles:
 - start: "026702" # 050-jacques 026655 + 47/64
   end:   "026727" # 050-jacques 026719 + 8/226
   fr: "Pédé."
-  en: "Queer!"
+  en: "Fag."
 
 - start: "026827" # 050-jacques 026719 + 108/226
   end:   "026890" # 050-jacques 026719 + 171/226
@@ -1808,7 +1821,7 @@ subtitles:
 
 - start: "026955" # 050-jacques 026945 + 10/459
   end:   "027012" # 050-jacques 026945 + 67/459
-  en: "This queer business is\nstarting to get heavy."
+  en: "This faggot business is\nstarting to get heavy."
 
 - start: "026956" # 050-jacques 026945 + 11/459
   end:   "027063" # 050-jacques 026945 + 118/459
@@ -1943,7 +1956,7 @@ subtitles:
 
 - start: "028654" # 055-standoff 028650 + 4/130
   end:   "028719" # 055-standoff 028650 + 69/130
-  en: "Hey, OK, that’s enough,\nalright? That’s a rumor."
+  en: "Hey, okay, that’s enough,\nalright? That’s a rumor."
 
 - start: "028664" # 055-standoff 028650 + 14/130
   end:   "028789" # 055-standoff 028780 + 9/46
@@ -2053,7 +2066,7 @@ subtitles:
 
 - start: "031061" # 055-standoff 031022 + 39/130
   end:   "031170" # 055-standoff 031152 + 18/104
-  en: "I’m not the only queer, there’s\nanother one and his name is George!"
+  en: "I’m not the only fag, there’s\nanother one and his name is George!"
 
 - start: "031172" # 055-standoff 031152 + 20/104
   end:   "031254" # 055-standoff 031152 + 102/104
@@ -2209,7 +2222,7 @@ subtitles:
   end:   "033273" # 055-standoff 033041 + 232/361
   style: italics
   fr: "OK, excusez moi, je peux vous\nposer une dernière question ?"
-  en: "OK, excuse me. May I ask\nyou one last question?"
+  en: "Okay, excuse me. May I ask\nyou one last question?"
 
 - start: "033275" # 055-standoff 033041 + 234/361
   end:   "033300" # 055-standoff 033041 + 259/361
@@ -2493,7 +2506,7 @@ subtitles:
 - start: "036614"
   end:   "036702"
   fr: "OK, j’arrive!\nArrête de tirer sur oim."
-  en: "OK, I’m coming! Stop shooting at e-may."
+  en: "Okay, I’m coming! Stop shooting at e-may."
 
 - start: "036730" # 060-dino 036704 + 26/49
   end:   "036762" # 060-dino 036753 + 9/80
@@ -2563,7 +2576,7 @@ subtitles:
 - start: "037665" # 060-dino 037566 + 99/99
   end:   "037693" # 060-dino 037665 + 28/85
   fr: "OK."
-  en: "OK."
+  en: "Okay."
 
 - start: "037761" # 060-dino 037750 + 11/368
   end:   "037858" # 060-dino 037750 + 108/368
@@ -2799,7 +2812,7 @@ subtitles:
 - start: "040972" # 060-dino 040949 + 23/147
   end:   "041094" # 060-dino 040949 + 145/147
   fr: "OK, puisqu’on peut pas discuter,\non va faire un duel."
-  en: "OK, since I see we can’t\ndiscuss, we’ll have a duel."
+  en: "Okay, since I see we can’t\ndiscuss, we’ll have a duel."
 
 - start: "041327" # 060-dino 041267 + 60/60
   end:   "041372" # 060-dino 041364 + 8/22
@@ -3749,7 +3762,7 @@ subtitles:
 
 - start: "055212" # 080-jose 055073 + 139/228
   end:   "055299" # 080-jose 055073 + 226/228
-  en: "OK, OK, <i>sha-boo-da-doo-dee</i>."
+  en: "Okay, okay, <i>sha-boo-da-doo-dee</i>."
 
 - start: "055220" # 080-jose 055073 + 147/228
   end:   "055260" # 080-jose 055073 + 187/228
@@ -3978,7 +3991,7 @@ subtitles:
 
 - start: "059002" # 090-frederic 058945 + 57/68
   end:   "059118" # 090-frederic 059013 + 105/225
-  en: "OK, fine. But then, I have to tell\nyou, I don’t remember much anymore."
+  en: "Okay, fine. But then, I have to tell\nyou, I don’t remember much anymore."
 
 - start: "059021" # 090-frederic 059013 + 8/225
   end:   "059041" # 090-frederic 059013 + 28/225
@@ -4145,7 +4158,7 @@ subtitles:
 
 - start: "061130" # 090-frederic 060948 + 182/396
   end:   "061181" # 090-frederic 060948 + 233/396
-  en: "OK, you’re not saying\nanything, that’s normal,"
+  en: "Okay, you’re not saying\nanything, that’s normal,"
 
 - start: "061147" # 090-frederic 060948 + 199/396
   end:   "061210" # 090-frederic 060948 + 262/396
@@ -4167,7 +4180,7 @@ subtitles:
 - start: "061474" # 090-frederic 061442 + 32/137
   end:   "061542" # 090-frederic 061442 + 100/137
   fr: "Tu veux pas me parler ?"
-  en: "OK, you don’t want to talk to me, mmh?"
+  en: "Okay, you don’t want to talk to me, mmh?"
 
 - start: "061544" # 090-frederic 061442 + 102/137
   end:   "061601" # 090-frederic 061579 + 22/155
@@ -4545,7 +4558,7 @@ subtitles:
 - start: "067481" # 110-actor 067419 + 62/106
   end:   "067523" # 110-actor 067419 + 104/106
   fr: "Bon, on arrête\nles déguisements."
-  en: "Right, no more disguises, OK?"
+  en: "Right, no more disguises, okay?"
 
 - start: "067525" # 110-actor 067419 + 106/106
   end:   "067608" # 110-actor 067525 + 83/447
@@ -4811,7 +4824,7 @@ subtitles:
 - start: "072042" # 110-actor 071964 + 78/78
   end:   "072088" # 110-actor 072042 + 46/378
   fr: "OK, je vais vous la mimer."
-  en: "OK, I’ll mime it for you."
+  en: "Okay, I’ll mime it for you."
 
 - start: "072090" # 110-actor 072042 + 48/378
   end:   "072136" # 110-actor 072042 + 94/378
@@ -5294,7 +5307,7 @@ subtitles:
 
 - start: "079398" # 125-hammond 079098 + 300/381
   end:   "079435" # 125-hammond 079098 + 337/381
-  en: "OK, hold on, I’ve got a call for you."
+  en: "Okay, hold on, I’ve got a call for you."
 
 - start: "079437" # 125-hammond 079098 + 339/381
   end:   "079481" # 125-hammond 079479 + 2/167
@@ -5361,7 +5374,7 @@ subtitles:
 
 - start: "080128" # 125-hammond 079994 + 134/162
   end:   "080161" # 125-hammond 080156 + 5/51
-  en: "OK, I’ll try to remember, huh."
+  en: "Okay, I’ll try to remember, huh."
 
 - start: "080163" # 125-hammond 080156 + 7/51
   end:   "080188" # 125-hammond 080156 + 32/51
@@ -5710,7 +5723,7 @@ subtitles:
 - start: "085848" # 130-christelle 085573 + 275/507
   end:   "085876" # 130-christelle 085573 + 303/507
   fr: "Bon, excuse-moi."
-  en: "OK, sorry."
+  en: "Okay, sorry."
 
 - start: "085878" # 130-christelle 085573 + 305/507
   end:   "085992" # 130-christelle 085573 + 419/507
@@ -5907,7 +5920,7 @@ subtitles:
 - start: "088666" # 130-christelle 088657 + 9/89
   end:   "088691" # 130-christelle 088657 + 34/89
   fr: "C’est bon."
-  en: "OK, I’m on."
+  en: "Okay, I’m on."
 
 - start: "088693" # 130-christelle 088657 + 36/89
   end:   "088751" # 130-christelle 088746 + 5/294
@@ -6309,7 +6322,7 @@ subtitles:
 - start: "094751" # 140-alive 094634 + 117/117
   end:   "094823" # 140-alive 094810 + 13/116
   fr: "OK, j’imagine l’état dans\nlequel vous devez être."
-  en: "OK, I can imagine the\nstate you must be in."
+  en: "Okay, I can imagine the\nstate you must be in."
 
 - start: "094825" # 140-alive 094810 + 15/116
   end:   "094924" # 140-alive 094810 + 114/116
@@ -6443,7 +6456,7 @@ subtitles:
 - start: "097069" # 145-huggy 096907 + 162/162
   end:   "097145" # 145-huggy 097069 + 76/78
   fr: "D’accord, mais\nseulement pour du fric."
-  en: "OK, but only for cash."
+  en: "Okay, but only for cash."
 
 - start: "097147" # 145-huggy 097069 + 78/78
   end:   "097206" # 145-huggy 097147 + 59/68
@@ -6855,7 +6868,7 @@ subtitles:
 - start: "102790" # 150-ending 102773 + 17/82
   end:   "102823" # 150-ending 102773 + 50/82
   fr: "OK les gars."
-  en: "OK, guys."
+  en: "Okay, guys."
 
 - start: "102974" # 150-ending 102935 + 39/158
   end:   "103091" # 150-ending 102935 + 156/158
