@@ -1,3 +1,15 @@
+# -------------------------------------------------
+# Multilingual subtitles for “La Classe Américaine”
+# -------------------------------------------------
+#
+# Authoritative source: http://github.com/samhocevar/laclasse
+#
+# Note: this is a collective effort and the accuracy, quality, and tradeoffs are
+# very unequal, due to the highly subjective nature of the work. Cultural references,
+# timing constraints, and the offensive language make it difficult. Do not hesitate
+# to comment and contribute ideas.
+#
+
 
 # Notes for English subtitles
 # ---------------------------
@@ -38,14 +50,17 @@
 #   typographically correct, some cinema projectors do not have the proper fonts to display it, and
 #   using a full-width space uses too much screen space.
 
+
 subtitles:
 
   # Though “cylcing” was proposed, I thought the joke worked slightly
   # better with “cyclign”.
-- start: "000144" # 005-intro 000125 + 19/177
-  end:   "000295" # 005-intro 000125 + 170/177
-  style: italics
-  en: "Warning: this flim is not a flim about\ncyclign. Thank you for your understanding."
+  # XXX: For now this subtitle is disabled, because we are able to generate a
+  # version of the movie where the title screen is translated.
+#- start: "000144"
+#  end:   "000295"
+#  style: italics
+#  en: "Warning: this flim is not a flim about\ncyclign. Thank you for your understanding."
 
   # I decided against finding a joke here. It’s the accent that does it.
 - start: "000318" # 010-boat 000302 + 16/283
@@ -550,15 +565,17 @@ subtitles:
   end:   "008745" # 030-meeting 008729 + 16/199
   fr: "Quoi d’autre ?"
 
-- start: "008759" # 030-meeting 008729 + 30/199
-  end:   "008837" # 030-meeting 008729 + 108/199
+  # In Citizen Kane they say both “dying words” and “last words”,
+  # depending on the scene.
+- start: "008759"
+  end:   "008837"
   fr: "On veut expliquer ses\ndernières paroles."
-  en: "Yes, we thought we should\nexplain his last words."
+  en: "Yes, we thought we should\nexplain his dying words."
 
 - start: "008839" # 030-meeting 008729 + 110/199
   end:   "008880" # 030-meeting 008729 + 151/199
   fr: "‘Monde de merde’ ?\nVous avez raison."
-  en: "Shitty world? You’re right."
+  en: "“Shitty world”? You’re right."
 
 - start: "008882" # 030-meeting 008729 + 153/199
   end:   "008955" # 030-meeting 008928 + 27/87
@@ -582,10 +599,15 @@ subtitles:
   fr: "C’est pas facile à trouver."
   en: "Thanks, not easy to figure out."
 
-- start: "009141" # 030-meeting 009132 + 9/131
-  end:   "009266" # 030-meeting 009263 + 3/71
+  # Citizen Kane dialogue:
+  # - […] but when he comes to die, he's got something on his mind called "Rosebud."
+  #   What does that mean?
+  # - A racehorse he bet on once, probably, that didn't come in - Rosebud!
+  # - All right.  But what was the race?
+- start: "009141"
+  end:   "009266"
   fr: "Si c’est une femme, quelle femme ?\nSi c’est un cheval, dans quelle course ?"
-  en: "It’s probably a name. If it’s a woman,\nwhich woman, if it’s a horse, which race."
+  en: "It’s probably a name. If it’s a woman,\nwhich woman? If it’s a racehorse, what was the race?"
 
 - start: "009268" # 030-meeting 009263 + 5/71
   end:   "009332" # 030-meeting 009263 + 69/71
@@ -1415,7 +1437,7 @@ subtitles:
 
 - start: "021240" # 050-jacques 021202 + 38/311
   end:   "021308" # 050-jacques 021202 + 106/311
-  en: "Oh, anytime. You know the special\neffeck of the doorbell? Riiing!"
+  en: "Oh, anytime. You know the doorbell\nspecial effect? Riiing!"
 
 - start: "021254" # 050-jacques 021202 + 52/311
   end:   "021337" # 050-jacques 021202 + 135/311
@@ -7009,42 +7031,42 @@ subtitles:
   end:   "105497" # 160-credits 105492 + 5/1961
   en: "Yeah, I feel like saying\nit too. Shitty world."
 
-- start: "105570" # 160-credits 105492 + 78/1961
-  end:   "105659" # 160-credits 105492 + 167/1961
-  en: "Jason Robards — The Newspaper Boss"
+#- start: "105570" # 160-credits 105492 + 78/1961
+#  end:   "105659" # 160-credits 105492 + 167/1961
+#  en: "Jason Robards — The Newspaper Boss"
 
-- start: "105694" # 160-credits 105492 + 202/1961
-  end:   "105762" # 160-credits 105492 + 270/1961
-  en: "Ricky Nelson — George’s Friend\nCharles Bronson — The Indian"
+#- start: "105694" # 160-credits 105492 + 202/1961
+#  end:   "105762" # 160-credits 105492 + 270/1961
+#  en: "Ricky Nelson — George’s Friend\nCharles Bronson — The Indian"
 
-- start: "105764" # 160-credits 105492 + 272/1961
-  end:   "105823" # 160-credits 105492 + 331/1961
-  en: "Elvis Presley — The Goddamn Weirdo"
+#- start: "105764" # 160-credits 105492 + 272/1961
+#  end:   "105823" # 160-credits 105492 + 331/1961
+#  en: "Elvis Presley — The Goddamn Weirdo"
 
-- start: "105825" # 160-credits 105492 + 333/1961
-  end:   "105884" # 160-credits 105492 + 392/1961
-  en: "Stuart Whitman — A Man from the Future\nSpencer Tracy — The Professional Witness"
+#- start: "105825" # 160-credits 105492 + 333/1961
+#  end:   "105884" # 160-credits 105492 + 392/1961
+#  en: "Stuart Whitman — A Man from the Future\nSpencer Tracy — The Professional Witness"
 
-- start: "105886" # 160-credits 105492 + 394/1961
-  end:   "105945" # 160-credits 105492 + 453/1961
-  en: "Jan Michael Vincent — The Helicopter Fan\nClark Gable — The Actor"
+#- start: "105886" # 160-credits 105492 + 394/1961
+#  end:   "105945" # 160-credits 105492 + 453/1961
+#  en: "Jan Michael Vincent — The Helicopter Fan\nClark Gable — The Actor"
 
-- start: "105947" # 160-credits 105492 + 455/1961
-  end:   "106006" # 160-credits 105492 + 514/1961
-  en: "Yvonne de Carlo — The Actor’s Wife"
+#- start: "105947" # 160-credits 105492 + 455/1961
+#  end:   "106006" # 160-credits 105492 + 514/1961
+#  en: "Yvonne de Carlo — The Actor’s Wife"
 
-- start: "106008" # 160-credits 105492 + 516/1961
-  end:   "106059" # 160-credits 105492 + 567/1961
-  en: "Slim Pickens — Deep Throat\nAntonio Fargas — Huggy Good-Tips"
+#- start: "106008" # 160-credits 105492 + 516/1961
+#  end:   "106059" # 160-credits 105492 + 567/1961
+#  en: "Slim Pickens — Deep Throat\nAntonio Fargas — Huggy Good-Tips"
 
-- start: "106061" # 160-credits 105492 + 569/1961
-  end:   "106103" # 160-credits 105492 + 611/1961
-  en: "Jacqueline Bisset — The Helicopter Woman"
+#- start: "106061" # 160-credits 105492 + 569/1961
+#  end:   "106103" # 160-credits 105492 + 611/1961
+#  en: "Jacqueline Bisset — The Helicopter Woman"
 
-- start: "106105" # 160-credits 105492 + 613/1961
-  end:   "106148" # 160-credits 105492 + 656/1961
-  en: "Burgess Meredith — The Helicopter Man\nJack Warden — A Journalist"
+#- start: "106105" # 160-credits 105492 + 613/1961
+#  end:   "106148" # 160-credits 105492 + 656/1961
+#  en: "Burgess Meredith — The Helicopter Man\nJack Warden — A Journalist"
 
-- start: "106150" # 160-credits 105492 + 658/1961
-  end:   "106193" # 160-credits 105492 + 701/1961
-  en: "Akim Tamiroff — Dino's Friend"
+#- start: "106150" # 160-credits 105492 + 658/1961
+#  end:   "106193" # 160-credits 105492 + 701/1961
+#  en: "Akim Tamiroff — Dino's Friend"
