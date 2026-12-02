@@ -76,7 +76,7 @@ chapters:
           60, 60, 61, 61, 62
       comment: For now, taken from the 'IT' Blu-Ray and played at 2:1 speed
 
-    - { id: "000125", count: 177, clips: [ { svg: attention.svg, scrolling: 0, fade-in: [0, 25], fade-out: [164, 176], transform: shake } ] }
+    - { id: "000125", count: 177, clips: [ { svg: attention-en.svg, scrolling: 0, fade-in: [0, 25], fade-out: [164, 176], transform: shake } ] }
 
   - id: 010-boat
     segments:
