@@ -1,2 +1,16 @@
+# Python packaging artifacts
 __pycache__
 *.egg-info
+
+# DCP-o-matic creation artifacts
+projects/**/*_VF/
+projects/**/*_OV/
+projects/**/*.dcpdig
+projects/**/analysis
+projects/**/assets.xml
+projects/**/backtrace.txt
+projects/**/ffprobe.log
+projects/**/hints/
+projects/**/info/
+projects/**/log
+projects/**/ui.xml

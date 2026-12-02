@@ -28,18 +28,18 @@
   <ReelLength>2000000000</ReelLength>
   <ReencodeJ2K>0</ReencodeJ2K>
   <UserExplicitVideoFrameRate>0</UserExplicitVideoFrameRate>
-  <Marker type="FFTC">21992000</Marker>
-  <Marker type="LFTC">29724000</Marker>
-  <Marker type="FFEC">423168000</Marker>
-  <Marker type="LFEC">430052000</Marker>
-  <Marker type="FFMC">423168000</Marker>
-  <Marker type="LFMC">431008000</Marker>
+  <Marker type="FFTC">20792000</Marker>
+  <Marker type="LFTC">28524000</Marker>
+  <Marker type="FFEC">421968000</Marker>
+  <Marker type="LFEC">429808000</Marker>
+  <Marker type="FFMC">421968000</Marker>
+  <Marker type="LFMC">429808000</Marker>
   <NameLanguage>fr</NameLanguage>
   <TerritoryType>specific</TerritoryType>
   <VersionNumber>3</VersionNumber>
-  <Status>pre</Status>
-  <TempVersion>0</TempVersion>
-  <PreRelease>1</PreRelease>
+  <Status>temp</Status>
+  <TempVersion>1</TempVersion>
+  <PreRelease>0</PreRelease>
   <RedBand>0</RedBand>
   <TwoDVersionOfThreeD>0</TwoDVersionOfThreeD>
   <UserExplicitContainer>0</UserExplicitContainer>
@@ -49,70 +49,9 @@
   <Playlist>
     <Content>
       <Type>VideoMXF</Type>
-      <Path mtime="1796144574">..\generated\000-disclaimer.mxf</Path>
-      <Digest>06fcfe27c720c11c8c21ee8644f302c6268017462</Digest>
-      <Position>0</Position>
-      <TrimStart>0</TrimStart>
-      <TrimEnd>0</TrimEnd>
-      <VideoFrameRate>24</VideoFrameRate>
-      <Use>1</Use>
-      <VideoLength>300</VideoLength>
-      <VideoWidth>2048</VideoWidth>
-      <VideoHeight>858</VideoHeight>
-      <VideoFrameType>2d</VideoFrameType>
-      <SampleAspectRatio>1</SampleAspectRatio>
-      <LeftCrop>0</LeftCrop>
-      <RightCrop>0</RightCrop>
-      <TopCrop>0</TopCrop>
-      <BottomCrop>0</BottomCrop>
-      <YUV>0</YUV>
-      <VideoFadeIn>0</VideoFadeIn>
-      <VideoFadeOut>0</VideoFadeOut>
-      <Range>full</Range>
-      <PixelQuanta>
-        <X>1</X>
-        <Y>1</Y>
-      </PixelQuanta>
-      <HasAlpha>0</HasAlpha>
-    </Content>
-    <Content>
-      <Type>TextSubtitle</Type>
-      <Path mtime="1796151946">..\generated\subtitles-en.srt</Path>
-      <Digest>d1aa282ffc77b7d0e02619f87cdce70498281</Digest>
-      <Position>0</Position>
-      <TrimStart>0</TrimStart>
-      <TrimEnd>0</TrimEnd>
-      <Text>
-        <Use>1</Use>
-        <Burn>0</Burn>
-        <XOffset>0</XOffset>
-        <YOffset>-0.12</YOffset>
-        <XScale>0.9</XScale>
-        <YScale>1</YScale>
-        <Red>255</Red>
-        <Green>255</Green>
-        <Blue>255</Blue>
-        <Effect>outline</Effect>
-        <EffectRed>0</EffectRed>
-        <EffectGreen>0</EffectGreen>
-        <EffectBlue>0</EffectBlue>
-        <LineSpacing>1</LineSpacing>
-        <OutlineWidth>4</OutlineWidth>
-        <Font>
-          <Id></Id>
-          <File>C:\Users\sam\laclasse\data\optima-bold.ttf</File>
-        </Font>
-        <Type>open-subtitle</Type>
-        <OriginalType>unknown</OriginalType>
-        <Language additional="0">en</Language>
-      </Text>
-      <Length>425971968</Length>
-    </Content>
-    <Content>
-      <Type>VideoMXF</Type>
       <Path mtime="1796144577">..\generated\005-intro.mxf</Path>
       <Digest>6cb8d5e3398f79cfa4898ef3a4e2754d313777408</Digest>
-      <Position>1200000</Position>
+      <Position>0</Position>
       <TrimStart>0</TrimStart>
       <TrimEnd>0</TrimEnd>
       <VideoFrameRate>24</VideoFrameRate>
@@ -140,7 +79,7 @@
       <Type>FFmpeg</Type>
       <Path mtime="1796145363">..\generated\audio.flac</Path>
       <Digest>18b7d4ccd5763bd5ec59ffdf97ee9e85902222057</Digest>
-      <Position>1200000</Position>
+      <Position>0</Position>
       <TrimStart>0</TrimStart>
       <TrimEnd>0</TrimEnd>
       <AudioGain>0</AudioGain>
@@ -199,7 +138,7 @@
       <Type>VideoMXF</Type>
       <Path mtime="1796144613">..\generated\010-boat.mxf</Path>
       <Digest>312d02f3b3f8201f9ad620b5d29af29c5608710244</Digest>
-      <Position>2408000</Position>
+      <Position>1208000</Position>
       <TrimStart>0</TrimStart>
       <TrimEnd>0</TrimEnd>
       <VideoFrameRate>24</VideoFrameRate>
@@ -227,7 +166,7 @@
       <Type>VideoMXF</Type>
       <Path mtime="1796144628">..\generated\020-opening.mxf</Path>
       <Digest>65dbe80ee5d56e301866e97b203368cf2216076235</Digest>
-      <Position>21992000</Position>
+      <Position>20792000</Position>
       <TrimStart>0</TrimStart>
       <TrimEnd>0</TrimEnd>
       <VideoFrameRate>24</VideoFrameRate>
@@ -255,7 +194,7 @@
       <Type>VideoMXF</Type>
       <Path mtime="1796144659">..\generated\030-meeting.mxf</Path>
       <Digest>b40a2014c52adcc60676a48479dab01b4778179857</Digest>
-      <Position>29728000</Position>
+      <Position>28528000</Position>
       <TrimStart>0</TrimStart>
       <TrimEnd>0</TrimEnd>
       <VideoFrameRate>24</VideoFrameRate>
@@ -283,7 +222,7 @@
       <Type>VideoMXF</Type>
       <Path mtime="1796144698">..\generated\040-hugues.mxf</Path>
       <Digest>ae551fa0145a3db92822721ea13b96195717996366</Digest>
-      <Position>46408000</Position>
+      <Position>45208000</Position>
       <TrimStart>0</TrimStart>
       <TrimEnd>0</TrimEnd>
       <VideoFrameRate>24</VideoFrameRate>
@@ -311,7 +250,7 @@
       <Type>VideoMXF</Type>
       <Path mtime="1796144719">..\generated\045-indien.mxf</Path>
       <Digest>c0cf78c82478edb97254828a6798e7453140934993</Digest>
-      <Position>69012000</Position>
+      <Position>67812000</Position>
       <TrimStart>0</TrimStart>
       <TrimEnd>0</TrimEnd>
       <VideoFrameRate>24</VideoFrameRate>
@@ -339,7 +278,7 @@
       <Type>VideoMXF</Type>
       <Path mtime="1796144780">..\generated\050-jacques.mxf</Path>
       <Digest>b0ee608f2bf5f5364c6ea22080b0809c8989466395</Digest>
-      <Position>80140000</Position>
+      <Position>78940000</Position>
       <TrimStart>0</TrimStart>
       <TrimEnd>0</TrimEnd>
       <VideoFrameRate>24</VideoFrameRate>
@@ -367,7 +306,7 @@
       <Type>VideoMXF</Type>
       <Path mtime="1796144816">..\generated\055-standoff.mxf</Path>
       <Digest>f5680cc003bca26c54ac60bc4d5ad3135231405429</Digest>
-      <Position>115132000</Position>
+      <Position>113932000</Position>
       <TrimStart>0</TrimStart>
       <TrimEnd>0</TrimEnd>
       <VideoFrameRate>24</VideoFrameRate>
@@ -395,7 +334,7 @@
       <Type>VideoMXF</Type>
       <Path mtime="1796144878">..\generated\060-dino.mxf</Path>
       <Digest>f6008c0a08b71470b7f5b6563adbc9f69719117664</Digest>
-      <Position>134808000</Position>
+      <Position>133608000</Position>
       <TrimStart>0</TrimStart>
       <TrimEnd>0</TrimEnd>
       <VideoFrameRate>24</VideoFrameRate>
@@ -423,7 +362,7 @@
       <Type>VideoMXF</Type>
       <Path mtime="1796144910">..\generated\065-letter.mxf</Path>
       <Digest>efaecba8863fe057837723deb4990e144738083964</Digest>
-      <Position>169484000</Position>
+      <Position>168284000</Position>
       <TrimStart>0</TrimStart>
       <TrimEnd>0</TrimEnd>
       <VideoFrameRate>24</VideoFrameRate>
@@ -451,7 +390,7 @@
       <Type>VideoMXF</Type>
       <Path mtime="1796144933">..\generated\070-waters.mxf</Path>
       <Digest>a5f573a039dd0b2e290533cb21cce3233479938955</Digest>
-      <Position>187528000</Position>
+      <Position>186328000</Position>
       <TrimStart>0</TrimStart>
       <TrimEnd>0</TrimEnd>
       <VideoFrameRate>24</VideoFrameRate>
@@ -479,7 +418,7 @@
       <Type>VideoMXF</Type>
       <Path mtime="1796145331">..\generated\080-jose.mxf</Path>
       <Digest>73393876260232f087678c833c99879a7515602126</Digest>
-      <Position>199676000</Position>
+      <Position>198476000</Position>
       <TrimStart>0</TrimStart>
       <TrimEnd>0</TrimEnd>
       <VideoFrameRate>24</VideoFrameRate>
@@ -507,7 +446,7 @@
       <Type>VideoMXF</Type>
       <Path mtime="1796145758">..\generated\090-frederic.mxf</Path>
       <Digest>e9a0df747b0c0600b11315bfec1b7e287164082856</Digest>
-      <Position>225912000</Position>
+      <Position>224712000</Position>
       <TrimStart>0</TrimStart>
       <TrimEnd>0</TrimEnd>
       <VideoFrameRate>24</VideoFrameRate>
@@ -535,7 +474,7 @@
       <Type>VideoMXF</Type>
       <Path mtime="1796145812">..\generated\100-jacqueline.mxf</Path>
       <Digest>c1bcbb33f8fe05e1ab984fd1f34fe0d95433483738</Digest>
-      <Position>251572000</Position>
+      <Position>250372000</Position>
       <TrimStart>0</TrimStart>
       <TrimEnd>0</TrimEnd>
       <VideoFrameRate>24</VideoFrameRate>
@@ -563,7 +502,7 @@
       <Type>VideoMXF</Type>
       <Path mtime="1796145896">..\generated\110-actor.mxf</Path>
       <Digest>9c4d4694d7f5afb3a23a5fda7e01eba98614030346</Digest>
-      <Position>270876000</Position>
+      <Position>269676000</Position>
       <TrimStart>0</TrimStart>
       <TrimEnd>0</TrimEnd>
       <VideoFrameRate>24</VideoFrameRate>
@@ -591,7 +530,7 @@
       <Type>VideoMXF</Type>
       <Path mtime="1796145940">..\generated\120-yves.mxf</Path>
       <Digest>80413fa46bc442152c1c978a965c58f94083874424</Digest>
-      <Position>301280000</Position>
+      <Position>300080000</Position>
       <TrimStart>0</TrimStart>
       <TrimEnd>0</TrimEnd>
       <VideoFrameRate>24</VideoFrameRate>
@@ -619,7 +558,7 @@
       <Type>VideoMXF</Type>
       <Path mtime="1796146023">..\generated\125-hammond.mxf</Path>
       <Digest>3a1aed403a2ba79d28a6c33adcad07d86654923529</Digest>
-      <Position>316196000</Position>
+      <Position>314996000</Position>
       <TrimStart>0</TrimStart>
       <TrimEnd>0</TrimEnd>
       <VideoFrameRate>24</VideoFrameRate>
@@ -647,7 +586,7 @@
       <Type>VideoMXF</Type>
       <Path mtime="1796146086">..\generated\130-christelle.mxf</Path>
       <Digest>2922e8a8cece790dc033a37dbe15de1d6276455770</Digest>
-      <Position>339928000</Position>
+      <Position>338728000</Position>
       <TrimStart>0</TrimStart>
       <TrimEnd>0</TrimEnd>
       <VideoFrameRate>24</VideoFrameRate>
@@ -675,7 +614,7 @@
       <Type>VideoMXF</Type>
       <Path mtime="1796146146">..\generated\140-alive.mxf</Path>
       <Digest>237da83faebe21f0422ee2b08fe945066132575069</Digest>
-      <Position>362028000</Position>
+      <Position>360828000</Position>
       <TrimStart>0</TrimStart>
       <TrimEnd>0</TrimEnd>
       <VideoFrameRate>24</VideoFrameRate>
@@ -703,7 +642,7 @@
       <Type>VideoMXF</Type>
       <Path mtime="1796146196">..\generated\145-huggy.mxf</Path>
       <Digest>1165c4388cf2ea9d1bf174d81d93a1f84505953144</Digest>
-      <Position>383436000</Position>
+      <Position>382236000</Position>
       <TrimStart>0</TrimStart>
       <TrimEnd>0</TrimEnd>
       <VideoFrameRate>24</VideoFrameRate>
@@ -731,7 +670,7 @@
       <Type>VideoMXF</Type>
       <Path mtime="1796146264">..\generated\150-ending.mxf</Path>
       <Digest>d9a3ce3dc20a94692bfc9a4fc7fd18ea6848138995</Digest>
-      <Position>399252000</Position>
+      <Position>398052000</Position>
       <TrimStart>0</TrimStart>
       <TrimEnd>0</TrimEnd>
       <VideoFrameRate>24</VideoFrameRate>
@@ -759,7 +698,7 @@
       <Type>VideoMXF</Type>
       <Path mtime="1796146284">..\generated\160-credits.mxf</Path>
       <Digest>86847c05981410636a48b0270c109851658579855</Digest>
-      <Position>423168000</Position>
+      <Position>421968000</Position>
       <TrimStart>0</TrimStart>
       <TrimEnd>0</TrimEnd>
       <VideoFrameRate>24</VideoFrameRate>
