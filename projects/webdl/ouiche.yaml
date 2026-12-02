@@ -1,0 +1,7 @@
+
+# This is not really a “WEB-DL” project, but the codename signals
+# that it is a clean, digital master, not a re-encoding.
+
+project:
+- container: [1920, 916]
+  ratio: 2.09

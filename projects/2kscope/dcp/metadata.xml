@@ -28,14 +28,18 @@
   <ReelLength>2000000000</ReelLength>
   <ReencodeJ2K>0</ReencodeJ2K>
   <UserExplicitVideoFrameRate>0</UserExplicitVideoFrameRate>
+  <Marker type="FFTC">21992000</Marker>
+  <Marker type="LFTC">29724000</Marker>
   <Marker type="FFEC">423168000</Marker>
+  <Marker type="LFEC">430052000</Marker>
   <Marker type="FFMC">423168000</Marker>
-  <NameLanguage>en-US</NameLanguage>
+  <Marker type="LFMC">431008000</Marker>
+  <NameLanguage>fr</NameLanguage>
   <TerritoryType>specific</TerritoryType>
-  <VersionNumber>1</VersionNumber>
-  <Status>final</Status>
+  <VersionNumber>3</VersionNumber>
+  <Status>pre</Status>
   <TempVersion>0</TempVersion>
-  <PreRelease>0</PreRelease>
+  <PreRelease>1</PreRelease>
   <RedBand>0</RedBand>
   <TwoDVersionOfThreeD>0</TwoDVersionOfThreeD>
   <UserExplicitContainer>0</UserExplicitContainer>
@@ -45,8 +49,8 @@
   <Playlist>
     <Content>
       <Type>VideoMXF</Type>
-      <Path mtime="1796076982">D:\authoring\2kscope-mxf\000-disclaimer.mxf</Path>
-      <Digest>c1e3d72179b1b281fb22c2a11b21d11e221960830</Digest>
+      <Path mtime="1796144574">..\generated\000-disclaimer.mxf</Path>
+      <Digest>06fcfe27c720c11c8c21ee8644f302c6268017462</Digest>
       <Position>0</Position>
       <TrimStart>0</TrimStart>
       <TrimEnd>0</TrimEnd>
@@ -73,8 +77,8 @@
     </Content>
     <Content>
       <Type>TextSubtitle</Type>
-      <Path mtime="1796005873">..\..\data\subtitles-fr-24fps.srt</Path>
-      <Digest>f09ad8582cc99900ff12ac9b908c25f295901</Digest>
+      <Path mtime="1796151946">..\generated\subtitles-en.srt</Path>
+      <Digest>d1aa282ffc77b7d0e02619f87cdce70498281</Digest>
       <Position>0</Position>
       <TrimStart>0</TrimStart>
       <TrimEnd>0</TrimEnd>
@@ -83,23 +87,31 @@
         <Burn>0</Burn>
         <XOffset>0</XOffset>
         <YOffset>-0.12</YOffset>
-        <XScale>1</XScale>
+        <XScale>0.9</XScale>
         <YScale>1</YScale>
+        <Red>255</Red>
+        <Green>255</Green>
+        <Blue>255</Blue>
+        <Effect>outline</Effect>
+        <EffectRed>0</EffectRed>
+        <EffectGreen>0</EffectGreen>
+        <EffectBlue>0</EffectBlue>
         <LineSpacing>1</LineSpacing>
         <OutlineWidth>4</OutlineWidth>
         <Font>
           <Id></Id>
+          <File>C:\Users\sam\laclasse\data\optima-bold.ttf</File>
         </Font>
         <Type>open-subtitle</Type>
         <OriginalType>unknown</OriginalType>
-        <Language additional="0">fr</Language>
+        <Language additional="0">en</Language>
       </Text>
-      <Length>431108928</Length>
+      <Length>425971968</Length>
     </Content>
     <Content>
       <Type>VideoMXF</Type>
-      <Path mtime="1796076984">D:\authoring\2kscope-mxf\005-intro.mxf</Path>
-      <Digest>696db6c47a6ac3139d9a5fbf3ba5c9e4313994250</Digest>
+      <Path mtime="1796144577">..\generated\005-intro.mxf</Path>
+      <Digest>6cb8d5e3398f79cfa4898ef3a4e2754d313777408</Digest>
       <Position>1200000</Position>
       <TrimStart>0</TrimStart>
       <TrimEnd>0</TrimEnd>
@@ -126,7 +138,7 @@
     </Content>
     <Content>
       <Type>FFmpeg</Type>
-      <Path mtime="1796057192">D:\sources\dvd\la_classe_americaine\La.Classe.Américaine.1993.Audio.Resampled.24fps.flac</Path>
+      <Path mtime="1796145363">..\generated\audio.flac</Path>
       <Digest>18b7d4ccd5763bd5ec59ffdf97ee9e85902222057</Digest>
       <Position>1200000</Position>
       <TrimStart>0</TrimStart>
@@ -185,8 +197,8 @@
     </Content>
     <Content>
       <Type>VideoMXF</Type>
-      <Path mtime="1796077022">D:\authoring\2kscope-mxf\010-boat.mxf</Path>
-      <Digest>919db79988b7377c5009f238164f8a635608920403</Digest>
+      <Path mtime="1796144613">..\generated\010-boat.mxf</Path>
+      <Digest>312d02f3b3f8201f9ad620b5d29af29c5608710244</Digest>
       <Position>2408000</Position>
       <TrimStart>0</TrimStart>
       <TrimEnd>0</TrimEnd>
@@ -213,8 +225,8 @@
     </Content>
     <Content>
       <Type>VideoMXF</Type>
-      <Path mtime="1796077038">D:\authoring\2kscope-mxf\020-opening.mxf</Path>
-      <Digest>aba1f13d782eaa14d0c939b255f623ca2216075106</Digest>
+      <Path mtime="1796144628">..\generated\020-opening.mxf</Path>
+      <Digest>65dbe80ee5d56e301866e97b203368cf2216076235</Digest>
       <Position>21992000</Position>
       <TrimStart>0</TrimStart>
       <TrimEnd>0</TrimEnd>
@@ -241,8 +253,8 @@
     </Content>
     <Content>
       <Type>VideoMXF</Type>
-      <Path mtime="1796077074">D:\authoring\2kscope-mxf\030-meeting.mxf</Path>
-      <Digest>07ba968734b6e09f791a0698d73a613b4778179857</Digest>
+      <Path mtime="1796144659">..\generated\030-meeting.mxf</Path>
+      <Digest>b40a2014c52adcc60676a48479dab01b4778179857</Digest>
       <Position>29728000</Position>
       <TrimStart>0</TrimStart>
       <TrimEnd>0</TrimEnd>
@@ -269,8 +281,8 @@
     </Content>
     <Content>
       <Type>VideoMXF</Type>
-      <Path mtime="1796077122">D:\authoring\2kscope-mxf\040-hugues.mxf</Path>
-      <Digest>89b9406f37b0ae54dcd4f44eaec3a2e45717948698</Digest>
+      <Path mtime="1796144698">..\generated\040-hugues.mxf</Path>
+      <Digest>ae551fa0145a3db92822721ea13b96195717996366</Digest>
       <Position>46408000</Position>
       <TrimStart>0</TrimStart>
       <TrimEnd>0</TrimEnd>
@@ -297,8 +309,8 @@
     </Content>
     <Content>
       <Type>VideoMXF</Type>
-      <Path mtime="1796077144">D:\authoring\2kscope-mxf\045-indien.mxf</Path>
-      <Digest>b04d4cb50cd0af1ad98b3a57075f642f3140941283</Digest>
+      <Path mtime="1796144719">..\generated\045-indien.mxf</Path>
+      <Digest>c0cf78c82478edb97254828a6798e7453140934993</Digest>
       <Position>69012000</Position>
       <TrimStart>0</TrimStart>
       <TrimEnd>0</TrimEnd>
@@ -325,8 +337,8 @@
     </Content>
     <Content>
       <Type>VideoMXF</Type>
-      <Path mtime="1796077212">D:\authoring\2kscope-mxf\050-jacques.mxf</Path>
-      <Digest>ba4afa0f922e630946fe5d8cdb0486c68989855853</Digest>
+      <Path mtime="1796144780">..\generated\050-jacques.mxf</Path>
+      <Digest>b0ee608f2bf5f5364c6ea22080b0809c8989466395</Digest>
       <Position>80140000</Position>
       <TrimStart>0</TrimStart>
       <TrimEnd>0</TrimEnd>
@@ -353,8 +365,8 @@
     </Content>
     <Content>
       <Type>VideoMXF</Type>
-      <Path mtime="1796077254">D:\authoring\2kscope-mxf\055-standoff.mxf</Path>
-      <Digest>6e470e86be9f4265ba4264422855b80e5231405429</Digest>
+      <Path mtime="1796144816">..\generated\055-standoff.mxf</Path>
+      <Digest>f5680cc003bca26c54ac60bc4d5ad3135231405429</Digest>
       <Position>115132000</Position>
       <TrimStart>0</TrimStart>
       <TrimEnd>0</TrimEnd>
@@ -381,8 +393,8 @@
     </Content>
     <Content>
       <Type>VideoMXF</Type>
-      <Path mtime="1796077324">D:\authoring\2kscope-mxf\060-dino.mxf</Path>
-      <Digest>fab6341e56b8c55c993ea146d3f2c6a09719091658</Digest>
+      <Path mtime="1796144878">..\generated\060-dino.mxf</Path>
+      <Digest>f6008c0a08b71470b7f5b6563adbc9f69719117664</Digest>
       <Position>134808000</Position>
       <TrimStart>0</TrimStart>
       <TrimEnd>0</TrimEnd>
@@ -409,8 +421,8 @@
     </Content>
     <Content>
       <Type>VideoMXF</Type>
-      <Path mtime="1796077368">D:\authoring\2kscope-mxf\065-letter.mxf</Path>
-      <Digest>fef1cf8a4ed16513cc206ae888f6803d4738097924</Digest>
+      <Path mtime="1796144910">..\generated\065-letter.mxf</Path>
+      <Digest>efaecba8863fe057837723deb4990e144738083964</Digest>
       <Position>169484000</Position>
       <TrimStart>0</TrimStart>
       <TrimEnd>0</TrimEnd>
@@ -437,8 +449,8 @@
     </Content>
     <Content>
       <Type>VideoMXF</Type>
-      <Path mtime="1796077400">D:\authoring\2kscope-mxf\070-waters.mxf</Path>
-      <Digest>7b2f2afc7bca4643f40c5d421273da9c3479938955</Digest>
+      <Path mtime="1796144933">..\generated\070-waters.mxf</Path>
+      <Digest>a5f573a039dd0b2e290533cb21cce3233479938955</Digest>
       <Position>187528000</Position>
       <TrimStart>0</TrimStart>
       <TrimEnd>0</TrimEnd>
@@ -465,8 +477,8 @@
     </Content>
     <Content>
       <Type>VideoMXF</Type>
-      <Path mtime="1796077466">D:\authoring\2kscope-mxf\080-jose.mxf</Path>
-      <Digest>9065e540c9c8171dd7ceef1547ea40f37515602126</Digest>
+      <Path mtime="1796145331">..\generated\080-jose.mxf</Path>
+      <Digest>73393876260232f087678c833c99879a7515602126</Digest>
       <Position>199676000</Position>
       <TrimStart>0</TrimStart>
       <TrimEnd>0</TrimEnd>
@@ -493,8 +505,8 @@
     </Content>
     <Content>
       <Type>VideoMXF</Type>
-      <Path mtime="1796077532">D:\authoring\2kscope-mxf\090-frederic.mxf</Path>
-      <Digest>506ac0a9e4a0146910408dda4575cfbc7164067990</Digest>
+      <Path mtime="1796145758">..\generated\090-frederic.mxf</Path>
+      <Digest>e9a0df747b0c0600b11315bfec1b7e287164082856</Digest>
       <Position>225912000</Position>
       <TrimStart>0</TrimStart>
       <TrimEnd>0</TrimEnd>
@@ -521,8 +533,8 @@
     </Content>
     <Content>
       <Type>VideoMXF</Type>
-      <Path mtime="1796077580">D:\authoring\2kscope-mxf\100-jacqueline.mxf</Path>
-      <Digest>fc8ec20f99ba568cff3cfee582fb48a05433476729</Digest>
+      <Path mtime="1796145812">..\generated\100-jacqueline.mxf</Path>
+      <Digest>c1bcbb33f8fe05e1ab984fd1f34fe0d95433483738</Digest>
       <Position>251572000</Position>
       <TrimStart>0</TrimStart>
       <TrimEnd>0</TrimEnd>
@@ -549,8 +561,8 @@
     </Content>
     <Content>
       <Type>VideoMXF</Type>
-      <Path mtime="1796077644">D:\authoring\2kscope-mxf\110-actor.mxf</Path>
-      <Digest>9ea1d410d27f3d69bdced1e7593fcfec8614030339</Digest>
+      <Path mtime="1796145896">..\generated\110-actor.mxf</Path>
+      <Digest>9c4d4694d7f5afb3a23a5fda7e01eba98614030346</Digest>
       <Position>270876000</Position>
       <TrimStart>0</TrimStart>
       <TrimEnd>0</TrimEnd>
@@ -577,8 +589,8 @@
     </Content>
     <Content>
       <Type>VideoMXF</Type>
-      <Path mtime="1796077676">D:\authoring\2kscope-mxf\120-yves.mxf</Path>
-      <Digest>b13bb9b902f67b8f11f35bed1f0c0a504083928838</Digest>
+      <Path mtime="1796145940">..\generated\120-yves.mxf</Path>
+      <Digest>80413fa46bc442152c1c978a965c58f94083874424</Digest>
       <Position>301280000</Position>
       <TrimStart>0</TrimStart>
       <TrimEnd>0</TrimEnd>
@@ -605,8 +617,8 @@
     </Content>
     <Content>
       <Type>VideoMXF</Type>
-      <Path mtime="1796077732">D:\authoring\2kscope-mxf\125-hammond.mxf</Path>
-      <Digest>98f639d8f7cf6887e0fd4f98f45825956654913767</Digest>
+      <Path mtime="1796146023">..\generated\125-hammond.mxf</Path>
+      <Digest>3a1aed403a2ba79d28a6c33adcad07d86654923529</Digest>
       <Position>316196000</Position>
       <TrimStart>0</TrimStart>
       <TrimEnd>0</TrimEnd>
@@ -633,8 +645,8 @@
     </Content>
     <Content>
       <Type>VideoMXF</Type>
-      <Path mtime="1796077788">D:\authoring\2kscope-mxf\130-christelle.mxf</Path>
-      <Digest>83a5aee01695f1396020f27d5b83bc466276455770</Digest>
+      <Path mtime="1796146086">..\generated\130-christelle.mxf</Path>
+      <Digest>2922e8a8cece790dc033a37dbe15de1d6276455770</Digest>
       <Position>339928000</Position>
       <TrimStart>0</TrimStart>
       <TrimEnd>0</TrimEnd>
@@ -661,8 +673,8 @@
     </Content>
     <Content>
       <Type>VideoMXF</Type>
-      <Path mtime="1796077840">D:\authoring\2kscope-mxf\140-alive.mxf</Path>
-      <Digest>83618e4193b55f66dbe1fc8dcb9dffda6132575069</Digest>
+      <Path mtime="1796146146">..\generated\140-alive.mxf</Path>
+      <Digest>237da83faebe21f0422ee2b08fe945066132575069</Digest>
       <Position>362028000</Position>
       <TrimStart>0</TrimStart>
       <TrimEnd>0</TrimEnd>
@@ -689,8 +701,8 @@
     </Content>
     <Content>
       <Type>VideoMXF</Type>
-      <Path mtime="1796077878">D:\authoring\2kscope-mxf\145-huggy.mxf</Path>
-      <Digest>3f8ea5fcaa4ae3391e891cf9c0510af04505953144</Digest>
+      <Path mtime="1796146196">..\generated\145-huggy.mxf</Path>
+      <Digest>1165c4388cf2ea9d1bf174d81d93a1f84505953144</Digest>
       <Position>383436000</Position>
       <TrimStart>0</TrimStart>
       <TrimEnd>0</TrimEnd>
@@ -717,8 +729,8 @@
     </Content>
     <Content>
       <Type>VideoMXF</Type>
-      <Path mtime="1796077934">D:\authoring\2kscope-mxf\150-ending.mxf</Path>
-      <Digest>077af26f8de68009fba197bcb1bb1af36848732623</Digest>
+      <Path mtime="1796146264">..\generated\150-ending.mxf</Path>
+      <Digest>d9a3ce3dc20a94692bfc9a4fc7fd18ea6848138995</Digest>
       <Position>399252000</Position>
       <TrimStart>0</TrimStart>
       <TrimEnd>0</TrimEnd>
@@ -745,8 +757,8 @@
     </Content>
     <Content>
       <Type>VideoMXF</Type>
-      <Path mtime="1796077948">D:\authoring\2kscope-mxf\160-credits.mxf</Path>
-      <Digest>8fa357164a80d797dc2402219b14f1b3644874481</Digest>
+      <Path mtime="1796146284">..\generated\160-credits.mxf</Path>
+      <Digest>86847c05981410636a48b0270c109851658579855</Digest>
       <Position>423168000</Position>
       <TrimStart>0</TrimStart>
       <TrimEnd>0</TrimEnd>
