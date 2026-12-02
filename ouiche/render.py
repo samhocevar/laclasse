@@ -25,11 +25,13 @@ warnings.filterwarnings(
 
 # FIXME: This is really awful
 gimp_dir = 'C:/Program Files/GIMP 3/bin'
-orig_dir = os.getcwd()
-os.add_dll_directory(gimp_dir)
-os.chdir(gimp_dir)
+if os.path.isdir(gimp_dir):
+    orig_dir = os.getcwd()
+    os.add_dll_directory(gimp_dir)
+    os.chdir(gimp_dir)
 from cairosvg import svg2png
-os.chdir(orig_dir)
+if os.path.isdir(gimp_dir):
+    os.chdir(orig_dir)
 
 from itertools import accumulate, islice
 from collections import namedtuple
@@ -50,57 +52,29 @@ CONTAINERS = {
     '4kflat':  Rect(3996, 2160),
     '4kscope': Rect(4096, 1716),
     'bluray':  Rect(1920, 1080),
+    # This has no official name, but it's a 1920-wide render with no black bars
+    '1920':    Rect(1920, 916),
 }
 
-# To generate a movie after this script has run:
-'''
-ffmpeg -safe 0 -f concat -i list.txt \
-       -i ../../sources/dvd/la_classe*/*mkv \
-       -map 0:v:0 -r 25 -c:v libx264 -pix_fmt yuv420p \
-       -map 1:a:0 -c:a aac \
-       output.mkv
-'''
+# FIXME: This is hardcoded for now, find an elegant way to make
+# it possible for anyone to generate their own movie.
+ROOT = Path.home() / 'laclasse'
 
-# At 24 fps with audio resampling and libx265 max quality:
-'''
-ffmpeg -safe 0 -f concat -r 24 -i list.txt \
-       -i ../../sources/dvd/la_classe*/*mkv \
-       -map 0:v:0 -c:v libx265 -b:v 8M -maxrate 10M -bufsize 16M \
-       -map 1:a:0 -af "rubberband=tempo=24/25:pitch=1:formant=preserved:transients=crisp" -c:a aac \
-       output.mkv
-'''
+DESC = ROOT / 'data/laclasse.yaml'
+SUBS = ROOT / 'data/subtitles.yaml'
 
-'''
-find d:/render/bluray -mindepth 2 -type f | sort | awk '{ print "file " $1 }' \
-  | ffmpeg -safe 0 -protocol_whitelist file,pipe,fd,crypto,data -r 24 -f concat -i - \
-           -r 25 -i d:/sources/dvd/la_classe*/*mkv \
-           -map 0:v:0 -c:v libx265 -b:v 10M -maxrate 15M -bufsize 20M \
-           -map 1:a:0 -af "adelay=12000:all=1,rubberband=tempo=24/25:pitch=1:formant=preserved:transients=crisp" -c:a aac \
-           output.mkv
-
-find d:/render/bluray-debug -mindepth 2 -type f | sort | awk '{ print "file " $1 }' \
-  | ffmpeg -safe 0 -protocol_whitelist file,pipe,fd,crypto,data -r 24 -f concat -i - \
-           -r 25 -i d:/sources/dvd/la_classe*/*mkv \
-           -map 0:v:0 -c:v libx265 \
-           -map 1:a:0 -af "adelay=12000:all=1,rubberband=tempo=24/25:pitch=1:formant=preserved:transients=crisp" -c:a aac \
-           output_debug.mkv
-'''
-
-DESC = Path.home() / 'laclasse/data/laclasse.yaml'
-SUBS = Path.home() / 'laclasse/data/subtitles.yaml'
-
-DATA_ROOT = Path.home() / 'laclasse/data'
-DUMP_ROOT = Path.home() / 'laclasse/dump-dvd'
-RENDER_ROOT = Path('D:/render')
+DATA_ROOT = ROOT / 'data'
+DUMP_ROOT = ROOT / 'dump-dvd'
+RENDER_ROOT = ROOT / 'render'
 
 SEARCH_ROOTS = (
-    'D:/clips/png48-linear',
-    'D:/clips/jpeg-best',
-    'D:/clips/png-good',
-    'D:/clips/jpeg-good',
-    'D:/clips/jpeg-fast',
-    #'D:/clips/new',
-    #'D:/clips/good',
+    ROOT / 'clips/png48-linear',
+    ROOT / 'clips/jpeg-best',
+    ROOT / 'clips/png-good',
+    ROOT / 'clips/jpeg-good',
+    ROOT / 'clips/jpeg-fast',
+    #ROOT / 'clips/new',
+    #ROOT / 'clips/good',
 )
 
 WHITE = (255, 255, 255)
@@ -1243,6 +1217,7 @@ class Frame:
 @click.option('-m', '--movie',     default='', help='Only render frames from this movie (comma-separated, partial match OK).')
 @click.option('-p', '--property',  default='', help='Only render frames with this clip property (comma-separated).')
 @click.option('-c', '--container', type=click.Choice(list(CONTAINERS.keys())), default='bluray', help='Set the container image size.')
+@click.option('--1920',    'container', flag_value='1920',    help='Alias for --container=1920')
 @click.option('--bluray',  'container', flag_value='bluray',  help='Alias for --container=bluray')
 @click.option('--2kscope', 'container', flag_value='2kscope', help='Alias for --container=2kscope')
 @click.option('--4kscope', 'container', flag_value='4kscope', help='Alias for --container=4kscope')

@@ -6,17 +6,33 @@ requires-python = ">=3.11"
 dependencies = [
     "click>=8.1",
     "click-log", # colour logging
+    "pyyaml", # our configuration files use this
     "opencv-python", # most of our image processing routines
     "cairosvg",
     "cairocffi",
     #"ffmpy", # not really using that for now
     "pillow", # somemetimes more convenient than cv2 for image processing
     "glymur", # necesary for DCP-compliant JPEG2000 frame generation
+    "packaging", # maybe a bug in glymur? it requires this
     "platformdirs",
 ]
 
-[tool.setuptools]
-packages = ['ouiche']
-
 [project.scripts]
 ouiche = "ouiche.ouiche:cli"
+
+[build-system]
+requires = ['hatchling']
+build-backend = 'hatchling.build'
+
+[tool.hatch.build.targets.wheel]
+packages = ['ouiche']
+
+[tool.hatch.build.targets.wheel.force-include]
+'data/laclasse.yaml'  = 'ouiche/data/laclasse.yaml'
+'data/subtitles.yaml' = 'ouiche/data/subtitles.yaml'
+
+[tool.hatch.build.targets.wheel.sdist]
+include = [
+    '/ouiche',
+    '/data/*.yaml',
+]

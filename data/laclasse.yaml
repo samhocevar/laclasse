@@ -1411,7 +1411,7 @@ chapters:
     - id: "105492"
       count: 1961
       clips:
-      - svg: 'end-credits.svg'
+      - svg: 'credits.svg'
         scrolling: 1722
         fade-out: [1793, 1820]
 

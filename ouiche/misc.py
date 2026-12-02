@@ -1,6 +1,7 @@
 import click
 import click_log
 
+from importlib import resources
 import logging
 import sys
 import yaml
@@ -20,7 +21,7 @@ def frame_to_ts(frame, rate, delay=0):
 @click_log.simple_verbosity_option(logger)
 def subtitles(lang: str, rate: int, delay: int):
 
-    with open('data/subtitles.yaml', encoding='utf-8') as f:
+    with resources.open_text('ouiche.data', 'subtitles.yaml') as f:
         subs = yaml.safe_load(f)
 
     langs = []
