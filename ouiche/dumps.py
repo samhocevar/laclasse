@@ -125,7 +125,7 @@ def sequence(directory: str, threshold: float, rename: bool, force: bool, delete
                     logger.info(f'     {f} (prev={prev_f}, max={dmax}, count={dcount}, avg={np.average(delta):.3f})')
 
         if rename and not (delete and dup):
-            expected = Path(directory) / f'{dumpdir.prefix}{start:0{dumpdir.digits}d}{dumpdir.suffix}'
+            expected = dumpdir.dir / f'{dumpdir.prefix}{start:0{dumpdir.digits}d}{dumpdir.suffix}'
             if expected != f:
                 if expected.exists():
                     raise click.BadParameter(f'{f} cannot be renamed to {expected.name} because it already exists')
