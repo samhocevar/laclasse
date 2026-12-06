@@ -8,7 +8,7 @@
    width="1920"
    height="16881"
    version="1.0"
-   sodipodi:docname="end-credits.svg"
+   sodipodi:docname="credits.svg"
    xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
    xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
    xmlns="http://www.w3.org/2000/svg"
@@ -30,8 +30,8 @@
   <defs
      id="defs5" />
   <sodipodi:namedview
-     inkscape:cy="16302.529"
-     inkscape:cx="945.25518"
+     inkscape:cy="16036.025"
+     inkscape:cx="944.42236"
      inkscape:zoom="0.60036698"
      inkscape:window-height="1701"
      inkscape:window-width="2675"
@@ -50,8 +50,9 @@
      inkscape:showpageshadow="2"
      inkscape:pagecheckerboard="0"
      inkscape:deskcolor="#d1d1d1"
-     inkscape:window-maximized="0"
-     showguides="true">
+     inkscape:window-maximized="1"
+     showguides="true"
+     showgrid="false">
     <sodipodi:guide
        position="960,16881"
        orientation="-1,0"
@@ -2388,6 +2389,16 @@
          id="tspan1"
          x="1072.0923"
          y="13948.865"
-         style="font-size:55.7971px;line-height:1.25;stroke-width:1.55943pt">https://cyclim.se/</tspan></text>
+         style="font-size:55.7971px;line-height:1.25;stroke-width:1.55943pt">avec l’aide précieuse de l’association VideoLAN</tspan><tspan
+         sodipodi:role="line"
+         x="1072.0923"
+         y="14018.611"
+         style="font-size:55.7971px;line-height:1.25;stroke-width:1.55943pt"
+         id="tspan9">Jean-Baptiste Kempf - Julien Navas - Thomas Guillem</tspan><tspan
+         sodipodi:role="line"
+         x="1072.0923"
+         y="14088.358"
+         style="font-size:55.7971px;line-height:1.25;stroke-width:1.55943pt"
+         id="tspan2">Thomas Le Guével - Alexandre Perraud</tspan></text>
   </g>
 </svg>

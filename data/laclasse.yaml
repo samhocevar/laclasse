@@ -12,7 +12,7 @@ presets:
   blood_alley: { letterbox-1080: 164 }
   bullitt: { letterbox-1920: 6 } # XXX: Those are vertical bars!
   cahill_us_marshal: { letterbox-1080: 140 }
-  the_cheyenne_social_club: { stretch: 0.95 }
+  the_cheyenne_social_club: { letterbox-1080: 140, stretch: 0.95 }
   chisum: { letterbox-1080: 140 }
   cleopatra_jones: { letterbox-1080: 140 }
   drum_beat: { letterbox-1080: 165 }
@@ -53,7 +53,8 @@ chapters:
     segments:
 
     # 12.5 seconds of content advisory
-    - { id: "200000", count: 300, clips: [ { svg: advisory.svg, scrolling: 0, fade-in: [0, 25], fade-out: [274, 299] } ] }
+    - { id: "200000", count: 250, clips: [ { svg: advisory.svg, scrolling: 0, fade-in: [0, 25], fade-out: [274, 299] } ] }
+    - { id: "300000", count: 200, clips: [ { svg: manifesto.svg, scrolling: 0, fade-in: [0, 25], fade-out: [274, 299] } ] }
 
   - id: 005-intro
     segments:
@@ -76,7 +77,7 @@ chapters:
           60, 60, 61, 61, 62
       comment: For now, taken from the 'IT' Blu-Ray and played at 2:1 speed
 
-    - { id: "000125", count: 177, clips: [ { svg: attention-en.svg, scrolling: 0, fade-in: [0, 25], fade-out: [164, 176], transform: shake } ] }
+    - { id: "000125", count: 177, clips: [ { svg: attention.svg, scrolling: 0, fade-in: [0, 25], fade-out: [164, 176], transform: shake } ] }
 
   - id: 010-boat
     segments:
@@ -286,7 +287,8 @@ chapters:
     - { id: "014862", count:  67, clips: [ { movie: the_cheyenne_social_club, segment: "130029", offset: 0 } ] }
     - { id: "014929", count: 379, clips: [ { movie: the_cheyenne_social_club, segment: "130205", offset: 110 } ] }
     - { id: "015308", count: 188, clips: [ { movie: the_train_robbers, segment: "012646", offset: 6, transform: "hflip" } ] }
-    - { id: "015496", count: 166, clips: [ { movie: the_cheyenne_social_club, segment: "131044", offset: 1 } ] }
+    - { id: "015496", count: 166, clips: [ { movie: the_cheyenne_social_club, segment: "131044", offset: 1 } ],
+        comment: 'Frame 131210 was missing in my capture, but the difference is so subtle that I just duplicated the previous one; worth checking because the frame counter eventually got in sync again later' }
     - { id: "015662", count: 242, clips: [ { movie: the_train_robbers, segment: "013875", offset: 2 } ] }
     - { id: "015904", count: 183, clips: [ { movie: the_cheyenne_social_club, segment: "131273", offset: 0 } ] }
     - { id: "016087", count:  27, clips: [ { movie: the_train_robbers, segment: "014427", offset: 0 } ] }
@@ -428,7 +430,8 @@ chapters:
         comment: Ping-pong after frame 34 }
     - { id: "025564", count: 113, clips: [ { movie: firecreek, segment: "079547", offset: 1 } ],
         comment: "Proper syncing can be done on frame with darkest reflection (frame 11)" }
-    - { id: "025677", count: 148, clips: [ { movie: the_cheyenne_social_club, segment: "091767", offset: 0, transform: "hflip" } ] }
+    - { id: "025677", count: 148, clips: [ { movie: the_cheyenne_social_club, segment: "091767", offset: 0, transform: "hflip" } ],
+        comment: 'Frame 091799 was on my DVD but is missing on Apple TV, so I duplicated the previous one' }
     - { id: "025825", count:  53, clips: [ { movie: rio_bravo, segment: "147458", offset: 0, transform: "hflip" } ] }
     - { id: "025878", count: 194, clips: [ { movie: rio_bravo, segment: "148074", offset: 404, transform: "hflip" } ] }
     - { id: "026072", count:  83, clips: [ { movie: the_cheyenne_social_club, segment: "092028", offset: 0, transform: "hflip" } ] }
@@ -600,7 +603,8 @@ chapters:
         comment: 'Sinatra’s face in frames 22-23-24 is different on both versions, that’s strange' }
     - { id: "041439", count:  86, clips: [ { movie: the_cheyenne_social_club, segment: "102100", offset: 0 } ] }
     - { id: "041525", count: 126, clips: [ { movie: four_for_texas, segment: "064346", offset: 42, playback: reverse } ] }
-    - { id: "041651", count: 243, clips: [ { movie: the_cheyenne_social_club, segment: "102295", offset: 0 } ] }
+    - { id: "041651", count: 243, clips: [ { movie: the_cheyenne_social_club, segment: "102295", offset: 0 } ],
+        comment: 'First frame is duplicated on Apple TV, I just deleted it' }
     - { id: "041894", count: 177, clips: [ { movie: oceans_eleven, segment: "078703", offset: 1 } ] }
 
   - id: 065-letter
