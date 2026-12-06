@@ -233,7 +233,8 @@ def render_text(text: str, font: str, size: float, border: int=0):
 
 
 class RenderConfig:
-    def __init__(self, force, debug, verbose, dry_run, container, ratio):
+    def __init__(self, project, force, debug, verbose, dry_run, container, ratio, keystone):
+        self.project = project
         self.force = force
         self.debug = debug
         self.verbose = verbose
@@ -245,6 +246,7 @@ class RenderConfig:
             self.target_ratio = float(a) / float(b)
         else:
             self.target_ratio = float(ratio)
+        self.target_keystone = keystone
 
         # Get media size from the requested container name.
         if container not in CONTAINERS:
@@ -260,8 +262,9 @@ class RenderConfig:
                            (adjusted_w, self.media_size[1]) if adjusted_w <= self.media_size[0] else \
                            self.media_size
 
-        self.render_root = RENDER_ROOT / container
-        self.debug_root = RENDER_ROOT / f'{container}-debug'
+        dirname = project or container
+        self.render_root = RENDER_ROOT / dirname
+        self.debug_root = RENDER_ROOT / f'{dirname}-debug'
 
 
 class Renderer:
@@ -278,7 +281,7 @@ class Renderer:
 
         with open(SUBS, encoding='utf-8') as f:
             data = yaml.safe_load(f)
-        self.subs = list(sorted((int(s['start']), int(s['end']), list(s.items())) for s in data['subtitles']))
+        self.subs = list(sorted((int(s['start']), int(s['end']), list(s.items())) for s in data['subtitles'] if 'start' in s))
 
         self._executor = futures.ProcessPoolExecutor(max_workers=max_workers,
                                                      initializer=self._init_worker)
@@ -330,7 +333,7 @@ class Segment:
         self.count = desc.get('count', 0)
         self.clips = desc.get('clips', [])
 
-        if 'scope' in config.container:
+        if '2k' in config.container: # Presumably targeting a DCP FIXME: find a better heuristic, lol
             self.output_extension = '.j2c'
         else:
             self.output_extension = '.jpeg'
@@ -487,6 +490,9 @@ class Frame:
             self.debug_text(f'Target: {w}x{h} ({w/h:.2f}:1)')
             if scenes := self.segment.desc.get('scenes'):
                 self.debug_text(f'Scenes: {" ".join(scenes)}')
+            if self.config.target_keystone != (0, 0):
+                l, r = self.config.target_keystone
+                self.debug_text(f'Keystone: left {l * 100:.2f}% right {r * 100:.2f}%')
 
             for a, b, sub in self.segment.subs:
                 if self.segment.start+self.n < a or self.segment.start+self.n > b:
@@ -975,7 +981,20 @@ class Frame:
                 src = cv2.warpAffine(src, m_rot, (src.shape[1], src.shape[0]))
                 src = cv2.resize(src, (target_w, target_h), interpolation=cv2.INTER_LANCZOS4)
             elif scale_x != 1.0 or scale_y != 1.0:
-                src = cv2.resize(src, (target_w, target_h), interpolation=cv2.INTER_LANCZOS4)
+                if self.config.target_keystone == (0, 0):
+                    src = cv2.resize(src, (target_w, target_h), interpolation=cv2.INTER_LANCZOS4)
+                else:
+                    k_l,  k_r = self.config.target_keystone
+                    pts1 = np.float32([[final_x * src.shape[1] / target_w, final_y * src.shape[0] / target_h],
+                                       [(final_x + w) * src.shape[1] / target_w, final_y * src.shape[0] / target_h],
+                                       [final_x * src.shape[1] / target_w, (final_y + final_h) * src.shape[0] / target_h],
+                                       [(final_x + w) * src.shape[1] / target_w, (final_y + final_h) * src.shape[0] / target_h]])
+                    pts2 = np.float32([[final_x, final_y],
+                                       [final_x + final_w, final_y],
+                                       [final_x + k_l * final_w, final_y + final_h],
+                                       [final_x + final_w - k_r * final_w, final_y + final_h]])
+                    mat = cv2.getPerspectiveTransform(pts1, pts2)
+                    src = cv2.warpPerspective(src, mat, (target_w, target_h), flags=cv2.INTER_LANCZOS4)
 
             if self.config.verbose:
                 print('  Scaled pick area:', final_x, final_y, final_w, final_h)
@@ -1115,6 +1134,7 @@ class Frame:
     def save(self):
         # FIXME: handle gamma, maybe HDR etc.
         media_image = np.zeros((self.config.media_size[1], self.config.media_size[0], 3), float)
+
         cv2_blend(media_image, self.target_image, (self.config.media_size[0] - self.config.target_size[0]) // 2, (self.config.media_size[1] - self.config.target_size[1]) // 2)
 
         if self.output_file.name.endswith('.j2c'):
@@ -1160,7 +1180,7 @@ class Frame:
 
             if xyz12b.shape[1] == 4096:
                 glymur.Jp2k(self.output_file, data=xyz12b, cinema4k=True)
-            elif xyz12b.shape[1] == 2048:
+            elif xyz12b.shape[1] in (1998, 2048):
                 glymur.Jp2k(self.output_file, data=xyz12b, cinema2k=24)
             else:
                 raise ValueError(f'Can only save 2K or 4K scope images, not {xyz12b.shape}')
@@ -1208,6 +1228,7 @@ class Frame:
 
 
 @click.command()
+@click.option(      '--project',   default='', help='Project name.')
 @click.option('-f', '--force',     is_flag=True, default=False)
 @click.option('-n', '--dry-run',   is_flag=True, default=False)
 @click.option('-d', '--debug',     is_flag=True, default=False, help='Generate images for debugging.')
@@ -1215,22 +1236,27 @@ class Frame:
 @click.option(      '--id',        default='', help='Only render frames from this segment (comma-separated).')
 @click.option(      '--chapter',   default='', help='Only render frames from this chapter (comma-separated).')
 @click.option('-m', '--movie',     default='', help='Only render frames from this movie (comma-separated, partial match OK).')
-@click.option('-p', '--property',  default='', help='Only render frames with this clip property (comma-separated).')
+@click.option(      '--property',  default='', help='Only render frames with this clip property (comma-separated).')
 @click.option('-c', '--container', type=click.Choice(list(CONTAINERS.keys())), default='bluray', help='Set the container image size.')
 @click.option('--1920',    'container', flag_value='1920',    help='Alias for --container=1920')
 @click.option('--bluray',  'container', flag_value='bluray',  help='Alias for --container=bluray')
 @click.option('--2kscope', 'container', flag_value='2kscope', help='Alias for --container=2kscope')
 @click.option('--4kscope', 'container', flag_value='4kscope', help='Alias for --container=4kscope')
 @click.option('--ratio', default='2.10', help='Image aspect ratio: 2.10, 4:3, 16:9... (default 2.10)')
-def render(force: bool, dry_run: bool, debug: bool, verbose: bool, id: str, chapter: str, movie: str, property: str, container: str, ratio: str):
+@click.option('--keystone', default=(0, 0), type=(float, float), help='Keystone parameters to apply to the bottom of the image')
+def render(project: str, force: bool, dry_run: bool, debug: bool, verbose: bool,
+           id: str, chapter: str, movie: str, property: str,
+           container: str, ratio: str, keystone: tuple[float, float]):
 
     """ Render movie frames. """
-    config = RenderConfig(force=force,
+    config = RenderConfig(project=project,
+                          force=force,
                           debug=debug,
                           verbose=verbose,
                           dry_run=dry_run,
                           container=container,
-                          ratio=ratio)
+                          ratio=ratio,
+                          keystone=keystone)
 
     r = Renderer(config, max_workers=6)
 
