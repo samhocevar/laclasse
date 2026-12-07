@@ -2,7 +2,7 @@
 <Metadata>
   <Version>39</Version>
   <LastWrittenBy git="fbcbfffd07">2.18.52</LastWrittenBy>
-  <Name>LaClasseAmeric_FTR-4_F_FR-EN_51_2K_20261207_SMPTE_VF</Name>
+  <Name>LaClasseAmeric_FTR-5_F_FR-EN_51_2K_20261207_SMPTE_VF</Name>
   <UseISDCFName>0</UseISDCFName>
   <DCPContentType>FTR</DCPContentType>
   <Container>185</Container>
@@ -39,7 +39,7 @@
   <ContentVersion>1</ContentVersion>
   <NameLanguage>fr</NameLanguage>
   <TerritoryType>specific</TerritoryType>
-  <VersionNumber>4</VersionNumber>
+  <VersionNumber>5</VersionNumber>
   <Status>temp</Status>
   <TempVersion>0</TempVersion>
   <PreRelease>0</PreRelease>
@@ -52,8 +52,8 @@
   <Playlist>
     <Content>
       <Type>VideoMXF</Type>
-      <Path mtime="1796606167">..\..\..\artifacts\2kflat\000-disclaimer.mxf</Path>
-      <Digest>d9f8256f8314d64175e457a961910eec895367723</Digest>
+      <Path mtime="1796650646">..\..\..\artifacts\2kflat\000-disclaimer.mxf</Path>
+      <Digest>3f6cb829c54492d9f86fa4ee752d41c9895356335</Digest>
       <Position>0</Position>
       <TrimStart>0</TrimStart>
       <TrimEnd>0</TrimEnd>
@@ -80,8 +80,8 @@
     </Content>
     <Content>
       <Type>FFmpeg</Type>
-      <Path mtime="1796606164">..\..\..\artifacts\2kflat\lion.flac</Path>
-      <Digest>76450a87001cbbcf25108e30380f6d9d1568017</Digest>
+      <Path mtime="1796648011">..\..\..\artifacts\2kflat\lion5.1.flac</Path>
+      <Digest>1ecb930f3a06ead202a22ae6227c66cf2349339</Digest>
       <Position>0</Position>
       <TrimStart>0</TrimStart>
       <TrimEnd>0</TrimEnd>
@@ -97,7 +97,7 @@
         <FrameRate>48000</FrameRate>
         <Length>726000</Length>
         <Mapping>
-          <InputChannels>2</InputChannels>
+          <InputChannels>6</InputChannels>
           <OutputChannels>16</OutputChannels>
           <Gain input="0" output="0">1</Gain>
           <Gain input="0" output="1">0</Gain>
@@ -131,6 +131,70 @@
           <Gain input="1" output="13">0</Gain>
           <Gain input="1" output="14">0</Gain>
           <Gain input="1" output="15">0</Gain>
+          <Gain input="2" output="0">0</Gain>
+          <Gain input="2" output="1">0</Gain>
+          <Gain input="2" output="2">1</Gain>
+          <Gain input="2" output="3">0</Gain>
+          <Gain input="2" output="4">0</Gain>
+          <Gain input="2" output="5">0</Gain>
+          <Gain input="2" output="6">0</Gain>
+          <Gain input="2" output="7">0</Gain>
+          <Gain input="2" output="8">0</Gain>
+          <Gain input="2" output="9">0</Gain>
+          <Gain input="2" output="10">0</Gain>
+          <Gain input="2" output="11">0</Gain>
+          <Gain input="2" output="12">0</Gain>
+          <Gain input="2" output="13">0</Gain>
+          <Gain input="2" output="14">0</Gain>
+          <Gain input="2" output="15">0</Gain>
+          <Gain input="3" output="0">0</Gain>
+          <Gain input="3" output="1">0</Gain>
+          <Gain input="3" output="2">0</Gain>
+          <Gain input="3" output="3">1</Gain>
+          <Gain input="3" output="4">0</Gain>
+          <Gain input="3" output="5">0</Gain>
+          <Gain input="3" output="6">0</Gain>
+          <Gain input="3" output="7">0</Gain>
+          <Gain input="3" output="8">0</Gain>
+          <Gain input="3" output="9">0</Gain>
+          <Gain input="3" output="10">0</Gain>
+          <Gain input="3" output="11">0</Gain>
+          <Gain input="3" output="12">0</Gain>
+          <Gain input="3" output="13">0</Gain>
+          <Gain input="3" output="14">0</Gain>
+          <Gain input="3" output="15">0</Gain>
+          <Gain input="4" output="0">0</Gain>
+          <Gain input="4" output="1">0</Gain>
+          <Gain input="4" output="2">0</Gain>
+          <Gain input="4" output="3">0</Gain>
+          <Gain input="4" output="4">1</Gain>
+          <Gain input="4" output="5">0</Gain>
+          <Gain input="4" output="6">0</Gain>
+          <Gain input="4" output="7">0</Gain>
+          <Gain input="4" output="8">0</Gain>
+          <Gain input="4" output="9">0</Gain>
+          <Gain input="4" output="10">0</Gain>
+          <Gain input="4" output="11">0</Gain>
+          <Gain input="4" output="12">0</Gain>
+          <Gain input="4" output="13">0</Gain>
+          <Gain input="4" output="14">0</Gain>
+          <Gain input="4" output="15">0</Gain>
+          <Gain input="5" output="0">0</Gain>
+          <Gain input="5" output="1">0</Gain>
+          <Gain input="5" output="2">0</Gain>
+          <Gain input="5" output="3">0</Gain>
+          <Gain input="5" output="4">0</Gain>
+          <Gain input="5" output="5">1</Gain>
+          <Gain input="5" output="6">0</Gain>
+          <Gain input="5" output="7">0</Gain>
+          <Gain input="5" output="8">0</Gain>
+          <Gain input="5" output="9">0</Gain>
+          <Gain input="5" output="10">0</Gain>
+          <Gain input="5" output="11">0</Gain>
+          <Gain input="5" output="12">0</Gain>
+          <Gain input="5" output="13">0</Gain>
+          <Gain input="5" output="14">0</Gain>
+          <Gain input="5" output="15">0</Gain>
         </Mapping>
         <FirstAudio>0</FirstAudio>
         <CodecName>flac</CodecName>
@@ -139,55 +203,55 @@
     </Content>
     <Content>
       <Type>DCP</Type>
-      <Path mtime="1796601480">..\dcp-ov\LaClasseAmeric_FTR-4_F_FR-XX_51_2K_20261207_SMPTE_OV\ASSETMAP.xml</Path>
-      <Path mtime="1796601480">..\dcp-ov\LaClasseAmeric_FTR-4_F_FR-XX_51_2K_20261207_SMPTE_OV\cpl_9de606f2-6ded-4e97-9f1b-54308341a3ec.xml</Path>
-      <Path mtime="1796601188">..\dcp-ov\LaClasseAmeric_FTR-4_F_FR-XX_51_2K_20261207_SMPTE_OV\j2c_259c6df6-1bfc-4ea3-a3de-2e5628aec1a5.mxf</Path>
-      <Path mtime="1796601188">..\dcp-ov\LaClasseAmeric_FTR-4_F_FR-XX_51_2K_20261207_SMPTE_OV\j2c_3af80faf-aea9-4d65-af86-ced59d6ba8f7.mxf</Path>
-      <Path mtime="1796601188">..\dcp-ov\LaClasseAmeric_FTR-4_F_FR-XX_51_2K_20261207_SMPTE_OV\j2c_4b457318-8e75-4b5f-951a-db07f48a67f0.mxf</Path>
-      <Path mtime="1796601188">..\dcp-ov\LaClasseAmeric_FTR-4_F_FR-XX_51_2K_20261207_SMPTE_OV\j2c_51345325-7c94-457f-a405-6ab3ff400609.mxf</Path>
-      <Path mtime="1796601188">..\dcp-ov\LaClasseAmeric_FTR-4_F_FR-XX_51_2K_20261207_SMPTE_OV\j2c_5923344c-ffaf-4190-9e1c-89e8367b0bb2.mxf</Path>
-      <Path mtime="1796601188">..\dcp-ov\LaClasseAmeric_FTR-4_F_FR-XX_51_2K_20261207_SMPTE_OV\j2c_698134a8-f353-4c52-a78e-727904643215.mxf</Path>
-      <Path mtime="1796601188">..\dcp-ov\LaClasseAmeric_FTR-4_F_FR-XX_51_2K_20261207_SMPTE_OV\j2c_72d16fe7-0ae6-42f1-acd0-593863c1a183.mxf</Path>
-      <Path mtime="1796601188">..\dcp-ov\LaClasseAmeric_FTR-4_F_FR-XX_51_2K_20261207_SMPTE_OV\j2c_822f077d-b2ee-4f75-82e7-eb3f69d494cc.mxf</Path>
-      <Path mtime="1796601188">..\dcp-ov\LaClasseAmeric_FTR-4_F_FR-XX_51_2K_20261207_SMPTE_OV\j2c_83d042ab-a549-40a9-951a-a31950420be2.mxf</Path>
-      <Path mtime="1796601188">..\dcp-ov\LaClasseAmeric_FTR-4_F_FR-XX_51_2K_20261207_SMPTE_OV\j2c_8a0b18fc-e8f5-4f46-bab3-f5a4329ee50f.mxf</Path>
-      <Path mtime="1796601188">..\dcp-ov\LaClasseAmeric_FTR-4_F_FR-XX_51_2K_20261207_SMPTE_OV\j2c_8a5d3c71-6882-429b-8f51-7a1badf69279.mxf</Path>
-      <Path mtime="1796601188">..\dcp-ov\LaClasseAmeric_FTR-4_F_FR-XX_51_2K_20261207_SMPTE_OV\j2c_9062302b-8862-4da2-8689-3f4883b9f5c9.mxf</Path>
-      <Path mtime="1796601188">..\dcp-ov\LaClasseAmeric_FTR-4_F_FR-XX_51_2K_20261207_SMPTE_OV\j2c_9daa6af0-dfb0-41aa-aa64-039fab4525dc.mxf</Path>
-      <Path mtime="1796601188">..\dcp-ov\LaClasseAmeric_FTR-4_F_FR-XX_51_2K_20261207_SMPTE_OV\j2c_a5999ae5-8f24-4ffc-8383-019d02e246d3.mxf</Path>
-      <Path mtime="1796601188">..\dcp-ov\LaClasseAmeric_FTR-4_F_FR-XX_51_2K_20261207_SMPTE_OV\j2c_c781cce4-def8-4e3a-8026-fa814bb9b432.mxf</Path>
-      <Path mtime="1796601188">..\dcp-ov\LaClasseAmeric_FTR-4_F_FR-XX_51_2K_20261207_SMPTE_OV\j2c_c7d663d1-2e2e-4c4d-a8c2-a322e22473c4.mxf</Path>
-      <Path mtime="1796601188">..\dcp-ov\LaClasseAmeric_FTR-4_F_FR-XX_51_2K_20261207_SMPTE_OV\j2c_cb167950-67cb-456e-ae07-990369fee580.mxf</Path>
-      <Path mtime="1796601188">..\dcp-ov\LaClasseAmeric_FTR-4_F_FR-XX_51_2K_20261207_SMPTE_OV\j2c_d35c67bd-4918-48c2-be17-3c1f8aed7b47.mxf</Path>
-      <Path mtime="1796601188">..\dcp-ov\LaClasseAmeric_FTR-4_F_FR-XX_51_2K_20261207_SMPTE_OV\j2c_e28f7797-e131-4a67-96af-2c5b86b9958d.mxf</Path>
-      <Path mtime="1796601188">..\dcp-ov\LaClasseAmeric_FTR-4_F_FR-XX_51_2K_20261207_SMPTE_OV\j2c_e80fe5d0-df34-4be7-829c-941820e14b95.mxf</Path>
-      <Path mtime="1796601188">..\dcp-ov\LaClasseAmeric_FTR-4_F_FR-XX_51_2K_20261207_SMPTE_OV\j2c_f2c3c687-da94-408d-b137-d6f6779105d7.mxf</Path>
-      <Path mtime="1796601188">..\dcp-ov\LaClasseAmeric_FTR-4_F_FR-XX_51_2K_20261207_SMPTE_OV\j2c_f934c3b8-7f81-43af-9738-fd1f723a7b04.mxf</Path>
-      <Path mtime="1796601188">..\dcp-ov\LaClasseAmeric_FTR-4_F_FR-XX_51_2K_20261207_SMPTE_OV\pcm_053109aa-151d-448c-90ad-ba3011cf8b5d.mxf</Path>
-      <Path mtime="1796601188">..\dcp-ov\LaClasseAmeric_FTR-4_F_FR-XX_51_2K_20261207_SMPTE_OV\pcm_060d6008-bd9d-433e-8801-fd3c8ea26ff0.mxf</Path>
-      <Path mtime="1796601188">..\dcp-ov\LaClasseAmeric_FTR-4_F_FR-XX_51_2K_20261207_SMPTE_OV\pcm_16ef843f-9b69-4a1b-803f-0bbe18c58308.mxf</Path>
-      <Path mtime="1796601188">..\dcp-ov\LaClasseAmeric_FTR-4_F_FR-XX_51_2K_20261207_SMPTE_OV\pcm_1930d06d-e632-4d5c-929f-04fae146b0dc.mxf</Path>
-      <Path mtime="1796601188">..\dcp-ov\LaClasseAmeric_FTR-4_F_FR-XX_51_2K_20261207_SMPTE_OV\pcm_1cb4aa15-6286-4d0d-a557-acf1d1e1972c.mxf</Path>
-      <Path mtime="1796601188">..\dcp-ov\LaClasseAmeric_FTR-4_F_FR-XX_51_2K_20261207_SMPTE_OV\pcm_3732d2ce-4af9-4685-bd6f-4c0e199ba0f3.mxf</Path>
-      <Path mtime="1796601188">..\dcp-ov\LaClasseAmeric_FTR-4_F_FR-XX_51_2K_20261207_SMPTE_OV\pcm_3ebffcc2-1ffc-412c-8dfe-9aee0c8ae808.mxf</Path>
-      <Path mtime="1796601188">..\dcp-ov\LaClasseAmeric_FTR-4_F_FR-XX_51_2K_20261207_SMPTE_OV\pcm_4056bbe3-d648-47bf-951e-37b9ccfa71dc.mxf</Path>
-      <Path mtime="1796601188">..\dcp-ov\LaClasseAmeric_FTR-4_F_FR-XX_51_2K_20261207_SMPTE_OV\pcm_4d06bc7f-0071-4f94-89d8-b59687b9301c.mxf</Path>
-      <Path mtime="1796601188">..\dcp-ov\LaClasseAmeric_FTR-4_F_FR-XX_51_2K_20261207_SMPTE_OV\pcm_533f84fd-0367-4274-a43b-dc02713e53c4.mxf</Path>
-      <Path mtime="1796601188">..\dcp-ov\LaClasseAmeric_FTR-4_F_FR-XX_51_2K_20261207_SMPTE_OV\pcm_634b79c6-f6b7-46cd-9a6e-a9908bd7f3cb.mxf</Path>
-      <Path mtime="1796601188">..\dcp-ov\LaClasseAmeric_FTR-4_F_FR-XX_51_2K_20261207_SMPTE_OV\pcm_6f0bafbc-9563-489f-aa51-05c4f767b97b.mxf</Path>
-      <Path mtime="1796601188">..\dcp-ov\LaClasseAmeric_FTR-4_F_FR-XX_51_2K_20261207_SMPTE_OV\pcm_9600aa54-ddf1-4e5e-9208-e775d29f3719.mxf</Path>
-      <Path mtime="1796601188">..\dcp-ov\LaClasseAmeric_FTR-4_F_FR-XX_51_2K_20261207_SMPTE_OV\pcm_9a10a6eb-97c6-4817-8710-a95431d24934.mxf</Path>
-      <Path mtime="1796601188">..\dcp-ov\LaClasseAmeric_FTR-4_F_FR-XX_51_2K_20261207_SMPTE_OV\pcm_9d79957b-02e8-4ba3-b3d1-88907f5d7b0d.mxf</Path>
-      <Path mtime="1796601188">..\dcp-ov\LaClasseAmeric_FTR-4_F_FR-XX_51_2K_20261207_SMPTE_OV\pcm_ad4f5406-47d7-4847-b915-c81efaec52a8.mxf</Path>
-      <Path mtime="1796601188">..\dcp-ov\LaClasseAmeric_FTR-4_F_FR-XX_51_2K_20261207_SMPTE_OV\pcm_bae160fa-2ae7-4b06-a4d6-b02c488a2701.mxf</Path>
-      <Path mtime="1796601188">..\dcp-ov\LaClasseAmeric_FTR-4_F_FR-XX_51_2K_20261207_SMPTE_OV\pcm_cffc9d1e-f7c0-407d-aa46-ea580ecae8fe.mxf</Path>
-      <Path mtime="1796601188">..\dcp-ov\LaClasseAmeric_FTR-4_F_FR-XX_51_2K_20261207_SMPTE_OV\pcm_d211f0f5-17b4-40df-91cd-60f579af5384.mxf</Path>
-      <Path mtime="1796601188">..\dcp-ov\LaClasseAmeric_FTR-4_F_FR-XX_51_2K_20261207_SMPTE_OV\pcm_e1d800d8-bfc6-48f0-922b-17048d18e1c7.mxf</Path>
-      <Path mtime="1796601188">..\dcp-ov\LaClasseAmeric_FTR-4_F_FR-XX_51_2K_20261207_SMPTE_OV\pcm_f4b78271-96af-4d40-ae9f-7f9aa1fbb9cf.mxf</Path>
-      <Path mtime="1796601188">..\dcp-ov\LaClasseAmeric_FTR-4_F_FR-XX_51_2K_20261207_SMPTE_OV\pcm_f6a6f25f-ce2b-4277-983a-68b093d8d1cc.mxf</Path>
-      <Path mtime="1796601480">..\dcp-ov\LaClasseAmeric_FTR-4_F_FR-XX_51_2K_20261207_SMPTE_OV\pkl_7e358a9e-9012-4c63-9e83-a52ff73905d3.xml</Path>
-      <Path mtime="1796601480">..\dcp-ov\LaClasseAmeric_FTR-4_F_FR-XX_51_2K_20261207_SMPTE_OV\VOLINDEX.xml</Path>
-      <Digest>e77c62c6cf5ee66f6c25d80842ad2ab515656</Digest>
+      <Path mtime="1796650437">..\dcp-ov\LaClasseAmeric_FTR-5_F_FR-XX_51_2K_20261207_SMPTE_OV\ASSETMAP.xml</Path>
+      <Path mtime="1796650437">..\dcp-ov\LaClasseAmeric_FTR-5_F_FR-XX_51_2K_20261207_SMPTE_OV\cpl_e113fcca-6a88-4f6d-9ced-4e1436e1f368.xml</Path>
+      <Path mtime="1796649972">..\dcp-ov\LaClasseAmeric_FTR-5_F_FR-XX_51_2K_20261207_SMPTE_OV\j2c_031a1b23-3764-4d4f-ad63-c3cda342052c.mxf</Path>
+      <Path mtime="1796649970">..\dcp-ov\LaClasseAmeric_FTR-5_F_FR-XX_51_2K_20261207_SMPTE_OV\j2c_0a9ffc5b-6d59-422d-b93f-26a8ec0e098a.mxf</Path>
+      <Path mtime="1796649971">..\dcp-ov\LaClasseAmeric_FTR-5_F_FR-XX_51_2K_20261207_SMPTE_OV\j2c_1a21177c-0b44-47f2-8587-632d9ca23b20.mxf</Path>
+      <Path mtime="1796649970">..\dcp-ov\LaClasseAmeric_FTR-5_F_FR-XX_51_2K_20261207_SMPTE_OV\j2c_231ba3df-d2e9-4cd7-b2f5-a587c614f2f4.mxf</Path>
+      <Path mtime="1796649971">..\dcp-ov\LaClasseAmeric_FTR-5_F_FR-XX_51_2K_20261207_SMPTE_OV\j2c_290b8c62-1e4b-47e4-a7b0-7d2639b34dcb.mxf</Path>
+      <Path mtime="1796649971">..\dcp-ov\LaClasseAmeric_FTR-5_F_FR-XX_51_2K_20261207_SMPTE_OV\j2c_3332289b-9697-4311-80e8-e70a0f9e1e30.mxf</Path>
+      <Path mtime="1796649972">..\dcp-ov\LaClasseAmeric_FTR-5_F_FR-XX_51_2K_20261207_SMPTE_OV\j2c_3b7c1862-2d0d-44de-bc19-2c6ba44f867d.mxf</Path>
+      <Path mtime="1796649971">..\dcp-ov\LaClasseAmeric_FTR-5_F_FR-XX_51_2K_20261207_SMPTE_OV\j2c_4ad70a7d-a588-4ab2-996e-ea7c0f076325.mxf</Path>
+      <Path mtime="1796649971">..\dcp-ov\LaClasseAmeric_FTR-5_F_FR-XX_51_2K_20261207_SMPTE_OV\j2c_4b7c2a58-b15e-4b41-84ee-d6958d8e9ac4.mxf</Path>
+      <Path mtime="1796649971">..\dcp-ov\LaClasseAmeric_FTR-5_F_FR-XX_51_2K_20261207_SMPTE_OV\j2c_563362ef-4704-4e92-ad77-086b000eb5a5.mxf</Path>
+      <Path mtime="1796649971">..\dcp-ov\LaClasseAmeric_FTR-5_F_FR-XX_51_2K_20261207_SMPTE_OV\j2c_64c78aba-5b3e-42cb-8353-e59cc04e5b07.mxf</Path>
+      <Path mtime="1796649970">..\dcp-ov\LaClasseAmeric_FTR-5_F_FR-XX_51_2K_20261207_SMPTE_OV\j2c_66694fef-3f70-4942-bf78-49bc124a3544.mxf</Path>
+      <Path mtime="1796649971">..\dcp-ov\LaClasseAmeric_FTR-5_F_FR-XX_51_2K_20261207_SMPTE_OV\j2c_92f2f375-f270-4091-8a6d-dd6d67e1460a.mxf</Path>
+      <Path mtime="1796649971">..\dcp-ov\LaClasseAmeric_FTR-5_F_FR-XX_51_2K_20261207_SMPTE_OV\j2c_946aefa5-7e1d-4247-bfca-df134147ef1b.mxf</Path>
+      <Path mtime="1796649971">..\dcp-ov\LaClasseAmeric_FTR-5_F_FR-XX_51_2K_20261207_SMPTE_OV\j2c_a959329d-7ca9-4baa-94a2-26525de3751b.mxf</Path>
+      <Path mtime="1796649970">..\dcp-ov\LaClasseAmeric_FTR-5_F_FR-XX_51_2K_20261207_SMPTE_OV\j2c_b80084d1-7fe9-40ef-8787-24af3dc5d92f.mxf</Path>
+      <Path mtime="1796649971">..\dcp-ov\LaClasseAmeric_FTR-5_F_FR-XX_51_2K_20261207_SMPTE_OV\j2c_baf5c710-3a79-4408-90d1-2a9020d93b1a.mxf</Path>
+      <Path mtime="1796649971">..\dcp-ov\LaClasseAmeric_FTR-5_F_FR-XX_51_2K_20261207_SMPTE_OV\j2c_bc6bd323-2857-47cf-a5ad-7fdb11d39b66.mxf</Path>
+      <Path mtime="1796649971">..\dcp-ov\LaClasseAmeric_FTR-5_F_FR-XX_51_2K_20261207_SMPTE_OV\j2c_befa665f-5dfe-4a00-8d9a-bb8b9b1cf96d.mxf</Path>
+      <Path mtime="1796649972">..\dcp-ov\LaClasseAmeric_FTR-5_F_FR-XX_51_2K_20261207_SMPTE_OV\j2c_c276df7d-a8af-4179-9472-9f117264000c.mxf</Path>
+      <Path mtime="1796649972">..\dcp-ov\LaClasseAmeric_FTR-5_F_FR-XX_51_2K_20261207_SMPTE_OV\j2c_e869cde8-6a57-405b-a52b-59608660aac0.mxf</Path>
+      <Path mtime="1796649972">..\dcp-ov\LaClasseAmeric_FTR-5_F_FR-XX_51_2K_20261207_SMPTE_OV\j2c_ff29039b-7361-40e3-b07d-13f3b525cdfd.mxf</Path>
+      <Path mtime="1796649971">..\dcp-ov\LaClasseAmeric_FTR-5_F_FR-XX_51_2K_20261207_SMPTE_OV\pcm_090f4138-3354-44ed-a707-0bac917a10d4.mxf</Path>
+      <Path mtime="1796649971">..\dcp-ov\LaClasseAmeric_FTR-5_F_FR-XX_51_2K_20261207_SMPTE_OV\pcm_09fa6867-bfe1-4111-a55b-3bf9a68eefdc.mxf</Path>
+      <Path mtime="1796649971">..\dcp-ov\LaClasseAmeric_FTR-5_F_FR-XX_51_2K_20261207_SMPTE_OV\pcm_0e4d3f32-f835-4bf7-97bb-2c0148759584.mxf</Path>
+      <Path mtime="1796649972">..\dcp-ov\LaClasseAmeric_FTR-5_F_FR-XX_51_2K_20261207_SMPTE_OV\pcm_2ec0dc78-2b6e-4168-b87d-cfa0b926f628.mxf</Path>
+      <Path mtime="1796649972">..\dcp-ov\LaClasseAmeric_FTR-5_F_FR-XX_51_2K_20261207_SMPTE_OV\pcm_4259106e-b6c4-48b4-979a-443acdaee062.mxf</Path>
+      <Path mtime="1796649970">..\dcp-ov\LaClasseAmeric_FTR-5_F_FR-XX_51_2K_20261207_SMPTE_OV\pcm_5b52d7e3-b3fb-456b-a07c-c4a53163f049.mxf</Path>
+      <Path mtime="1796649971">..\dcp-ov\LaClasseAmeric_FTR-5_F_FR-XX_51_2K_20261207_SMPTE_OV\pcm_61f5061a-ec0c-4e27-b0f7-fd74d47cde0a.mxf</Path>
+      <Path mtime="1796649972">..\dcp-ov\LaClasseAmeric_FTR-5_F_FR-XX_51_2K_20261207_SMPTE_OV\pcm_62524d4a-397a-46c4-84e4-ffbf3c7b2893.mxf</Path>
+      <Path mtime="1796649972">..\dcp-ov\LaClasseAmeric_FTR-5_F_FR-XX_51_2K_20261207_SMPTE_OV\pcm_7b509cda-8746-4b83-87e4-cbb82196d4dc.mxf</Path>
+      <Path mtime="1796649971">..\dcp-ov\LaClasseAmeric_FTR-5_F_FR-XX_51_2K_20261207_SMPTE_OV\pcm_7e54cfd1-f3b9-490a-ac10-9ad5f9dd8b5c.mxf</Path>
+      <Path mtime="1796649971">..\dcp-ov\LaClasseAmeric_FTR-5_F_FR-XX_51_2K_20261207_SMPTE_OV\pcm_a5a74438-83e5-4298-ba7c-0f95a89ace7b.mxf</Path>
+      <Path mtime="1796649971">..\dcp-ov\LaClasseAmeric_FTR-5_F_FR-XX_51_2K_20261207_SMPTE_OV\pcm_af8027e0-864e-4bb8-b24c-4475c994cd0a.mxf</Path>
+      <Path mtime="1796649971">..\dcp-ov\LaClasseAmeric_FTR-5_F_FR-XX_51_2K_20261207_SMPTE_OV\pcm_b6854179-3f71-4ee2-9224-eedfac8bc847.mxf</Path>
+      <Path mtime="1796649971">..\dcp-ov\LaClasseAmeric_FTR-5_F_FR-XX_51_2K_20261207_SMPTE_OV\pcm_b8f60a71-36c0-40ee-ba00-3ad3078668b3.mxf</Path>
+      <Path mtime="1796649972">..\dcp-ov\LaClasseAmeric_FTR-5_F_FR-XX_51_2K_20261207_SMPTE_OV\pcm_ba290aab-8719-4a68-82dc-09e9783f49c6.mxf</Path>
+      <Path mtime="1796649971">..\dcp-ov\LaClasseAmeric_FTR-5_F_FR-XX_51_2K_20261207_SMPTE_OV\pcm_c893ac40-56ea-4a4d-a946-256c37027753.mxf</Path>
+      <Path mtime="1796649971">..\dcp-ov\LaClasseAmeric_FTR-5_F_FR-XX_51_2K_20261207_SMPTE_OV\pcm_cd6b7eeb-4d3a-4b58-9a87-b691652937ff.mxf</Path>
+      <Path mtime="1796649971">..\dcp-ov\LaClasseAmeric_FTR-5_F_FR-XX_51_2K_20261207_SMPTE_OV\pcm_d5e2af3b-b5ee-4505-b712-d0ec77cd2332.mxf</Path>
+      <Path mtime="1796649971">..\dcp-ov\LaClasseAmeric_FTR-5_F_FR-XX_51_2K_20261207_SMPTE_OV\pcm_d7128346-251b-4453-ba8f-166990321a72.mxf</Path>
+      <Path mtime="1796649970">..\dcp-ov\LaClasseAmeric_FTR-5_F_FR-XX_51_2K_20261207_SMPTE_OV\pcm_e7526c1d-3be6-42e3-bd12-984592aec062.mxf</Path>
+      <Path mtime="1796649971">..\dcp-ov\LaClasseAmeric_FTR-5_F_FR-XX_51_2K_20261207_SMPTE_OV\pcm_ee254f92-02ff-401b-893e-b0270c6e7834.mxf</Path>
+      <Path mtime="1796649970">..\dcp-ov\LaClasseAmeric_FTR-5_F_FR-XX_51_2K_20261207_SMPTE_OV\pcm_ef4eb08c-472d-4c56-808d-f749ea285b80.mxf</Path>
+      <Path mtime="1796650437">..\dcp-ov\LaClasseAmeric_FTR-5_F_FR-XX_51_2K_20261207_SMPTE_OV\pkl_a3ddb96d-6a64-45c7-874b-c5b999dfad74.xml</Path>
+      <Path mtime="1796650437">..\dcp-ov\LaClasseAmeric_FTR-5_F_FR-XX_51_2K_20261207_SMPTE_OV\VOLINDEX.xml</Path>
+      <Digest>f1ab58a410b37b198885a932ac2d359115656</Digest>
       <Position>3252000</Position>
       <TrimStart>0</TrimStart>
       <TrimEnd>0</TrimEnd>
@@ -349,7 +413,7 @@
         <Gain input="7" output="14">0</Gain>
         <Gain input="7" output="15">0</Gain>
       </AudioMapping>
-      <Name>LaClasseAmeric_FTR-4_F_FR-XX_51_2K_20261207_SMPTE_OV</Name>
+      <Name>LaClasseAmeric_FTR-5_F_FR-XX_51_2K_20261207_SMPTE_OV</Name>
       <Encrypted>0</Encrypted>
       <PictureEncrypted>0</PictureEncrypted>
       <SoundEncrypted>0</SoundEncrypted>
@@ -365,7 +429,7 @@
       <VideoEncoding>jpeg2000</VideoEncoding>
       <ThreeD>0</ThreeD>
       <ContentKind>feature</ContentKind>
-      <CPL>9de606f2-6ded-4e97-9f1b-54308341a3ec</CPL>
+      <CPL>e113fcca-6a88-4f6d-9ced-4e1436e1f368</CPL>
       <ReelLength>302</ReelLength>
       <ReelLength>4896</ReelLength>
       <ReelLength>1934</ReelLength>
@@ -406,8 +470,8 @@
     </Content>
     <Content>
       <Type>TextSubtitle</Type>
-      <Path mtime="1796606164">..\..\..\artifacts\2kflat\subtitles-en.srt</Path>
-      <Digest>880e05558ee2c83bea39851c02cac58c97181</Digest>
+      <Path mtime="1796643254">..\..\..\artifacts\2kflat\subtitles-en.srt</Path>
+      <Digest>16f4654e4531f1b8fc0017e25395273b97404</Digest>
       <Position>3252000</Position>
       <TrimStart>0</TrimStart>
       <TrimEnd>0</TrimEnd>
@@ -429,7 +493,7 @@
         <OutlineWidth>4</OutlineWidth>
         <Font>
           <Id></Id>
-          <File>E:\laclasse\artifacts\grandrex\subtitles-font.ttf</File>
+          <File>E:\laclasse\artifacts\2kflat\subtitles-font.ttf</File>
         </Font>
         <Type>open-subtitle</Type>
         <OriginalType>unknown</OriginalType>

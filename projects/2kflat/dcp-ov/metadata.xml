@@ -36,7 +36,7 @@
   <Marker type="LFMC">429808000</Marker>
   <NameLanguage>fr</NameLanguage>
   <TerritoryType>specific</TerritoryType>
-  <VersionNumber>4</VersionNumber>
+  <VersionNumber>5</VersionNumber>
   <Status>final</Status>
   <TempVersion>0</TempVersion>
   <PreRelease>0</PreRelease>
@@ -77,8 +77,8 @@
     </Content>
     <Content>
       <Type>FFmpeg</Type>
-      <Path mtime="1796584947">..\..\..\artifacts\2kflat\audio.flac</Path>
-      <Digest>82fdb53b62f07b9893b6f47b27d6179d1845768491</Digest>
+      <Path mtime="1796648008">..\..\..\artifacts\2kflat\audio5.1.flac</Path>
+      <Digest>f20cd5e10c3a280852f0a47bbf61aef61260651006</Digest>
       <Position>0</Position>
       <TrimStart>0</TrimStart>
       <TrimEnd>0</TrimEnd>
@@ -340,8 +340,8 @@
     </Content>
     <Content>
       <Type>VideoMXF</Type>
-      <Path mtime="1796585718">..\..\..\artifacts\2kflat\050-jacques.mxf</Path>
-      <Digest>3bc95cd45608dab4207b52cb4cfcc8b910023850828</Digest>
+      <Path mtime="1796643482">..\..\..\artifacts\2kflat\050-jacques.mxf</Path>
+      <Digest>66c8ceb83e71e0726d85163bee4dd12d10023859277</Digest>
       <Position>78940000</Position>
       <TrimStart>0</TrimStart>
       <TrimEnd>0</TrimEnd>
