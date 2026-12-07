@@ -80,8 +80,8 @@ subtitles:
 - start: "000318"
   end:   "000416" # 99 frames
   style: italics
-  fr: "Entre l’Australia et la South America,\ndans l’Océan South Pacific,"
-  en: "[strong French accent] Between Australia\nand South America, in the South Pacific Ocean,"
+  fr: "Entre l’Australia et la South America,\ndans l’Océan South Pacific"
+  en: "[strong French accent] Between Australia\nand South America, in the South Pacific Ocean"
 
   # 0:00:13 The Sea Chase (0:48:20)
 - speaker: "Deuxième voix off"
@@ -181,7 +181,7 @@ subtitles:
 
 - start: "001431"
   end:   "001473" # 43 frames
-  en: "Listen to me carefully, my little José."
+  en: "Listen to me carefully, my dear José boy."
 
 - start: "001443"
   end:   "001548" # 106 frames
@@ -224,8 +224,8 @@ subtitles:
   # recognition at some point, so I’m keeping the name.
 - start: "001769"
   end:   "001835" # 67 frames
-  fr: "Rien de tel qu’Azzedine Alaïa,"
-  en: "There’s nothing like\ngoing to Azzedine Alaia’s,"
+  fr: "Rien de tel qu’Azzedine Alaïa"
+  en: "There’s nothing like\ngoing to Azzedine Alaia’s"
 
   # 0:01:11 The Crimson Pirate
 - speaker: "José"
@@ -490,7 +490,7 @@ subtitles:
 
 - start: "004062"
   end:   "004129" # 68 frames
-  en: "What boss? You want me to tell\neveryone your real name isn’t V12,"
+  en: "What, boss? You want me to tell\neveryone your real name isn’t V12"
 
 - start: "004131"
   end:   "004168" # 38 frames
@@ -595,7 +595,7 @@ subtitles:
 - start: "005260"
   end:   "005336" # 77 frames
   style: italics
-  en: "And now, a reminder of the\ntop story in this edition:"
+  en: "A reminder of the top story in this edition:"
 
 - start: "005274"
   end:   "005402" # 129 frames
@@ -607,7 +607,7 @@ subtitles:
 - start: "005338"
   end:   "005387" # 50 frames
   style: italics
-  en: "the sudden passing of George Abitbol,"
+  en: "the sudden passing of George Abitbol"
 
 - start: "005389"
   end:   "005486" # 98 frames
@@ -631,7 +631,7 @@ subtitles:
   end:   "005660" # 95 frames
   style: italics
   fr: "Maintenant, un peu de musique\navec Alain Souchon."
-  en: "And now, a little music\nwith Alain Souchon."
+  en: "And now, a little music with Billy Joel."
 
   # 0:03:44 The Arrangement
 - speaker: "Dave"
@@ -726,7 +726,7 @@ subtitles:
 - start: "007508"
   end:   "007547" # 40 frames
   fr: "Parce que t’es trop mauvais."
-  en: "Because you’re too lousy."
+  en: "Because you suck at your job."
 
   # 0:05:01 Harper (0:21:26) (mirrored)
 - speaker: "Dave"
@@ -735,7 +735,7 @@ subtitles:
 - start: "007549"
   end:   "007657" # 109 frames
   fr: "C’est une bonne raison…\nJe vais travailler avec Peter et Steven."
-  en: "Well boss, you’ve convinced me, good\nreason. I’ll work with Peter and Steven."
+  en: "Well boss, you’ve convinced me.\nValid reason. I’ll work with Peter and Steven."
 
   # 0:05:04 All the President’s Men
 - speaker: "Le patron du journal"
@@ -752,13 +752,13 @@ subtitles:
   end:   "007730" # 33 frames
   en: "Well then?"
 
-  # 0:05:09 All the President’s Men
-- speaker: "Steven"
-  script: "Ce charlot ? Je savais pas qu’il existait encore."
-
 - start: "007754"
   end:   "007783" # 30 frames
   en: "Okay fine, I’m going."
+
+  # 0:05:09 All the President’s Men
+- speaker: "Steven"
+  script: "Ce charlot ? Je savais pas qu’il existait encore."
 
   # 0:05:13 All the President’s Men
 - speaker: "Le patron du journal"
@@ -872,7 +872,7 @@ subtitles:
 
 - start: "008563"
   end:   "008633" # 71 frames
-  en: "We’ll interview loads of people,\nall who loved him, who hated him,"
+  en: "We’ll interview loads of people,\nall who loved him, who hated him"
 
   # 0:05:44 All the President’s Men
 - speaker: "Peter"
@@ -1131,7 +1131,7 @@ subtitles:
 
 - start: "010790"
   end:   "010858" # 69 frames
-  en: "Oh, by the way, Callaghan could help you,"
+  en: "Oh, by the way, Callaghan could help you"
 
 - start: "010860"
   end:   "010954" # 95 frames
@@ -1141,9 +1141,6 @@ subtitles:
 - speaker: "Le patron du journal"
   script: "… ce gros porc."
 
-- speaker: "Callaghan"
-  script: "Je suis peut-être payé à rien foutre, mais mes tuyaux, je les garde pour mon fils."
-
 - start: "010910"
   end:   "010990" # 81 frames
   fr: "…autant qu’il serve à quelque\nchose, ce gros porc."
@@ -1152,19 +1149,33 @@ subtitles:
   end:   "010981" # 26 frames
   en: "… the fat pig."
 
+- speaker: "Callaghan"
+  script: "Je suis peut-être payé à rien foutre, mais mes tuyaux, je les garde pour mon fils."
+
 - start: "010983"
   end:   "011078" # 96 frames
   fr: "Mes tuyaux je les garde\npour mon fils."
-  en: "I may get paid to do fuck all,\nbut my tips, I save them for my son."
+  en: "I may get paid to do fuck all,\nbut I save my tips for my son."
 
   # 0:07:22 All the President’s Men (1:30:14)
 - speaker: "Callaghan"
   script: "Mais comprenez-moi mes amis, c’est mon fils, ma bataille, c’est le fruit de mes entrailles quoi."
 
+  # This dialogue is a quote from the song "Mon fils, ma bataille" by Daniel
+  # Balavoine. A piece of trivia: it was partly inspired by the movie "Kramer v. Kramer"
+  # starring Dustin Hoffman, but I could not find anything interesting in the dialogues
+  # of that movie that would work.
+  # Instead, I think we can go for the iconic song "A Boy Named Sue" by Johnny Cash,
+  # which is rather well known and also about a father/son relationship, even though
+  # it's a bit toxic:
+  #   | And he said, "Son, this world is rough
+  #   | And if a man's gonna make it, he's gotta be tough
+  #   | And I knew I wouldn't be there to help you along
+  #   | So I give you that name and I said goodbye
 - start: "011080"
   end:   "011173" # 94 frames
   fr: "Comprenez-moi, c’est mon fils, ma\nbataille, c’est le fruit de mes entrailles."
-  en: "But understand, friends, he’s my son,\nmy battle, the fruit of my loins."
+  en: "But he’s my son, this world is rough\nand if a man’s gonna make it, he’s gotta be tough."
 
   # 0:07:24 All the President’s Men
 - speaker: "Callaghan"
@@ -1179,7 +1190,7 @@ subtitles:
 - start: "011175"
   end:   "011223" # 49 frames
   fr: "Je lui ai donné\nun nom et une adresse."
-  en: "I had a name and an address,\nso I gave it to him."
+  en: "So I gave him that name and address and I said goodbye."
 
 - start: "011225"
   end:   "011253" # 29 frames
@@ -1234,7 +1245,7 @@ subtitles:
 - start: "011624"
   end:   "011670" # 47 frames
   fr: "Bonjour. Je viens voir M. Hugues."
-  en: "Hello, I’m here to see\na certain Mr. Hugues."
+  en: "Hello, I’m here to see a certain Mr. Hugues."
 
   # 0:07:46 Harper (0:54:48)
 - speaker: "Le policier chez Hugues"
@@ -1365,7 +1376,7 @@ subtitles:
   end:   "012846" # 80 frames
   style: italics
   fr: "C’est facile de traiter\nles gens de pédés…"
-  en: "… it’s easy to call people queers,"
+  en: "… it’s easy to call people queers"
 
   # 0:08:32 The Cheyenne Social Club (1:38:02) (mirrored)
 - speaker: "Hugues"
@@ -1594,7 +1605,7 @@ subtitles:
 
 - start: "014979"
   end:   "015046" # 68 frames
-  en: "Ah, it’s a long epistolary\nletter from my friend Dino,"
+  en: "Ah, it’s a long epistolary\nletter from my friend Dino"
 
 - start: "015048"
   end:   "015154" # 107 frames
@@ -1703,7 +1714,7 @@ subtitles:
 
 - start: "015892"
   end:   "015955" # 64 frames
-  en: "… cuts off bits of her\ntits to make ravioli."
+  en: "… cuts off bits of her tits to make ravioli."
 
 - start: "015957"
   end:   "015988" # 32 frames
@@ -1735,7 +1746,7 @@ subtitles:
 
 - start: "016114"
   end:   "016199" # 86 frames
-  en: "… shove your apologies up your ass,\nlike your steak, except no need,"
+  en: "shove your apologies up your ass,\nlike your steak, except no need"
 
   # 0:10:45 The Cheyenne Social Club
 - speaker: "George"
@@ -1752,7 +1763,7 @@ subtitles:
 
 - start: "016201"
   end:   "016237" # 37 frames
-  en: "the owner already did it."
+  en: "the chef already did it."
 
 - start: "016202"
   end:   "016277" # 76 frames
@@ -1765,12 +1776,12 @@ subtitles:
 - start: "016275"
   end:   "016347" # 73 frames
   fr: "Ah non, le patron\ncrache pas dans les plats!"
-  en: "Ah no, not spat. The owner\ndoesn’t spit in the dishes."
+  en: "Ah no, not spat. The chef\ndoesn’t spit in the dishes."
 
 - start: "016349"
   end:   "016408" # 60 frames
   fr: "Même dans les grands restaurants\non crache dans les plats…"
-  en: "Come on, even fancy\nrestaurants spit in the dishes,"
+  en: "Come on, even fancy\nrestaurants spit in the dishes"
 
   # 0:10:56 The Cheyenne Social Club (1:28:01)
 - speaker: "George"
@@ -1801,7 +1812,7 @@ subtitles:
 - start: "016791"
   end:   "016911" # 121 frames
   fr: "Ah, encore une chose.\nÉvitez la mousse au chocolat du patron."
-  en: "Ah, one more thing. I’d advise you to\navoid the owner’s chocolate mousse."
+  en: "Ah, one more thing. I’d advise you to\navoid the chef’s chocolate mousse."
 
   # 0:11:17 Harper
 - speaker: "Dave"
@@ -2101,26 +2112,22 @@ subtitles:
 - start: "019747"
   end:   "019847" # 101 frames
   fr: "Allo Peter ? Prends un papier,\nil faudrait interroger un certain Jacques."
-
-- start: "019749"
-  end:   "019828" # 80 frames
-  en: "Grab some paper, I’m going to give you\nthe number of some guy named Jacques,"
-
-- start: "019830"
-  end:   "020182" # 353 frames
-  en: "we should interview him. So it’s 19 94\n0 18 13 24 32 49 26 24 40 4 16 70933,"
+  en: "Grab some paper, I’m going to give you\nthe number of some guy named Jacques"
 
 - start: "019854"
   end:   "019996" # 143 frames
   fr: "Alors c’est le 19 94 0 18 13…"
+  en: "we should interview him.\nSo it’s 19 94 0 18 13…"
 
 - start: "019997"
   end:   "020109" # 113 frames
-  fr: "…24 32 49 26 24…"
+  fr: "24 32 49 26 24…"
+  en: "24 32 49 26 24…"
 
 - start: "020109"
   end:   "020206" # 98 frames
-  fr: "…40 4 16 70933…"
+  fr: "40 4 16 70933…"
+  en: "40 4 16 70933…"
 
 - start: "020206"
   end:   "020289" # 84 frames
@@ -2128,7 +2135,7 @@ subtitles:
 
 - start: "020206"
   end:   "020354" # 149 frames
-  fr: "— …16 moins 4, attention il y a un piège…\n— Bon merci, on l’appelle."
+  fr: "— 16 moins 4, attention il y a un piège…\n— Bon merci, on l’appelle."
 
 - start: "020291"
   end:   "020366" # 76 frames
@@ -2157,7 +2164,7 @@ subtitles:
 
 - start: "020601"
   end:   "020641" # 41 frames
-  en: "Hello, you’ve reached Steven,"
+  en: "Hello, you’ve reached Steven"
 
 - start: "020609"
   end:   "020753" # 145 frames
@@ -2305,7 +2312,7 @@ subtitles:
 
 - start: "021847"
   end:   "021912" # 66 frames
-  en: "Listen, don’t take this as\nany ill will on my part,"
+  en: "Listen, don’t take this as\nany ill will on my part"
 
 - start: "021852"
   end:   "022012" # 161 frames
@@ -2405,7 +2412,7 @@ subtitles:
 - start: "022681"
   end:   "022778" # 98 frames
   style: italics
-  en: "Indeed, the sender had taken care to write\non the back of the envelope “make haste,"
+  en: "Indeed, the sender had taken care to write\non the back of the envelope “make haste"
 
 - start: "022693"
   end:   "022826" # 134 frames
@@ -2461,7 +2468,7 @@ subtitles:
 
 - start: "023235"
   end:   "023272" # 38 frames
-  en: "Listen to me, Hugues my friend,"
+  en: "Listen to me, Hugues my friend"
 
 - start: "023242"
   end:   "023374" # 133 frames
@@ -2519,7 +2526,7 @@ subtitles:
 
 - start: "023909"
   end:   "024012" # 104 frames
-  en: "Absolutely. After lunch, it was time\nthat I should betake myself to work,"
+  en: "Absolutely. After lunch, it was time\nthat I should betake myself to work"
 
 - start: "023949"
   end:   "024069" # 121 frames
@@ -3013,7 +3020,7 @@ subtitles:
 
 - start: "028550"
   end:   "028596" # 47 frames
-  en: "Staying in town despite George’s threats,"
+  en: "Staying in town despite George’s threats"
 
 - start: "028563"
   end:   "028658" # 96 frames
@@ -4027,7 +4034,7 @@ subtitles:
   end:   "037951" # 76 frames
   style: italics
   fr: "Le temps a passé…\nJe pensais ne plus jamais revoir ce type."
-  en: "Time went by… I thought I’d\nnever see that guy again,"
+  en: "Time went by… I thought I’d\nnever see that guy again"
 
   # 0:25:18 The FBI Story (1:25:08)
   # Fondu (déjà dans le flim)
@@ -4050,7 +4057,7 @@ subtitles:
 - start: "038039"
   end:   "038142" # 104 frames
   style: italics
-  en: "Back then I hung out at a bar its owner,\none Bazounga, had cleverly named…"
+  en: "Back then I hung out at a bar the keeper,\none Bazounga, had cleverly named…"
 
   # 0:25:23 4 for Texas (0:49:35)
 - speaker: "Dino"
@@ -4060,6 +4067,11 @@ subtitles:
   end:   "038173" # 62 frames
   style: italics
   fr: "avait intelligemment baptisé\nle Orlando’s."
+
+- start: "038144"
+  end:   "038172" # 29 frames
+  style: italics
+  en: "… the Orlando’s."
 
   # 0:25:25 4 for Texas (0:54:23)
 - speaker: "Dino"
@@ -4082,11 +4094,6 @@ subtitles:
 
 - speaker: "Dino"
   script: "Bon, ben lui il va me prendre la tête."
-
-- start: "038144"
-  end:   "038172" # 29 frames
-  style: italics
-  en: "… the Orlando’s."
 
 - start: "038174"
   end:   "038231" # 58 frames
@@ -4548,13 +4555,15 @@ subtitles:
 
 - start: "042796"
   end:   "042889" # 94 frames
+  style: italics
   fr: "C’est George qui a besoin d’aide.\nIl ne supporte plus la vie au Texas."
-  en: "It’s George who needs help.\nHe can’t stand life in Texas anymore,"
+  en: "It’s George who needs help.\nHe can’t stand life in Texas anymore."
 
 - start: "042891"
   end:   "042980" # 90 frames
+  style: italics
   fr: "Pas de clim’, pas de téléphone,\npas de télé, pas de chauffage…"
-  en: "no A/C when it’s hot,\nno phone, no TV, no heating…"
+  en: "No A/C when it’s hot,\nno phone, no TV, no heating…"
 
   # 0:28:38 Carson City (0:25:42)
 - speaker: "Dino"
@@ -4611,15 +4620,18 @@ subtitles:
 
 - start: "043433"
   end:   "043479" # 47 frames
+  style: italics
   fr: "Avant c’était pas comme ça."
   en: "And besides, it wasn’t like that before."
 
 - start: "043481"
   end:   "043635" # 155 frames
-  en: "With George, I remember, we’d spend whole\nafternoons in our room squabbling sweetly,"
+  style: italics
+  en: "With George, I remember, we’d spend whole\nafternoons in our room squabbling sweetly"
 
 - start: "043489"
   end:   "043619" # 131 frames
+  style: italics
   fr: "Avec George, on passait\ndes après-midi dans notre chambre…"
 
   # 0:29:04 The Searchers (0:49:43)
@@ -4823,14 +4835,17 @@ subtitles:
 
 - start: "045177"
   end:   "045291" # 115 frames
+  style: italics
   en: "There. Sadly, today it’s all over.\nGeorge isn’t the same man anymore."
 
 - start: "045183"
   end:   "045258" # 76 frames
+  style: italics
   fr: "Voilà. Malheureusement,\naujourd’hui c’est bien fini."
 
 - start: "045262"
   end:   "045303" # 42 frames
+  style: italics
   fr: "George n’est plus le même homme."
 
   # 0:30:11 4 for Texas (1:17:14) (ping-pong)
@@ -4984,7 +4999,7 @@ subtitles:
 - start: "046805"
   end:   "046869" # 65 frames
   fr: "M’emmerde pas avec tes histoires,\nje te dis que j’ai mal au bide."
-  en: "Don’t bug me with your stories,\nI’m telling you I’ve got a bellyache,"
+  en: "Don’t bug me with your stories,\nI’m telling you I’ve got a bellyache"
 
 - start: "046871"
   end:   "046916" # 46 frames
@@ -5938,7 +5953,7 @@ subtitles:
 - start: "056885"
   end:   "056985" # 101 frames
   fr: "Tu vois, au début je trouvais\nça con de se déguiser."
-  en: "You see, me, for example, as much as at\nfirst I thought dressing up was dumb,"
+  en: "You see, me, for example, as much as at\nfirst I thought dressing up was dumb"
 
 - start: "056987"
   end:   "057082" # 96 frames
@@ -6015,7 +6030,7 @@ subtitles:
 
 - start: "057975"
   end:   "058028" # 54 frames
-  en: "I tell myself that even\nthough he’s on foot,"
+  en: "I tell myself that even\nthough he’s on foot"
 
 - start: "057978"
   end:   "058118" # 141 frames
@@ -6199,7 +6214,7 @@ subtitles:
   end:   "059510" # 59 frames
   style: italics
   fr: "En fait, je ne vois pas\nce que je pourrais vous raconter."
-  en: "Actually, I don’t see\nwhat I could tell you,"
+  en: "Actually, I don’t see what I could tell you"
 
 - start: "059512"
   end:   "059613" # 102 frames
@@ -6245,7 +6260,7 @@ subtitles:
 - start: "059883"
   end:   "059995" # 113 frames
   style: italics
-  en: "My dear Peter, here I am in Alaska,\ndespite the cold, despite a crippled mule,"
+  en: "My dear Peter, here I am in Alaska,\ndespite the cold and a crippled mule"
 
 - start: "059887"
   end:   "059951" # 65 frames
@@ -6374,7 +6389,7 @@ subtitles:
 
 - start: "061130"
   end:   "061181" # 52 frames
-  en: "Okay, you’re not saying\nanything, that’s normal,"
+  en: "Okay, you’re not saying anything, that’s normal"
 
 - start: "061147"
   end:   "061210" # 64 frames
@@ -6551,7 +6566,7 @@ subtitles:
 - start: "063230"
   end:   "063299" # 70 frames
   fr: "J’aurais peut-être dû agir autrement,\nmais c’était impossible."
-  en: "Looking back I tell myself maybe\nI should’ve acted differently,"
+  en: "Looking back I tell myself maybe\nI should’ve acted differently"
 
 - start: "063301"
   end:   "063436" # 136 frames
@@ -7805,7 +7820,7 @@ subtitles:
   end:   "075695" # 72 frames
   style: italics
   fr: "La communion intime avec la nature,\nl’extase des sens."
-  en: "Intimate communion with nature,\nthe ecstasy of the senses,"
+  en: "Intimate communion with nature,\nthe ecstasy of the senses"
 
 - start: "075697"
   end:   "075767" # 71 frames
@@ -7908,7 +7923,7 @@ subtitles:
 
 - start: "076795"
   end:   "076928" # 134 frames
-  en: "Very well. It’s a riddle.\nWhat has three arms, only one hat,"
+  en: "Very well. It’s a riddle.\nWhat has three arms, only one hat"
 
 - start: "076796"
   end:   "076823" # 28 frames
@@ -8034,7 +8049,7 @@ subtitles:
 - start: "078477"
   end:   "078526" # 50 frames
   fr: "L’affaire Abitbol, c’est pas\nune affaire pour vous."
-  en: "The Abitbol case isn’t\na case for you guys,"
+  en: "The Abitbol case isn’t a case for you guys"
 
   # 0:52:21 Harper (0:39:16)
 - speaker: "La brute"
@@ -8153,7 +8168,7 @@ subtitles:
 
 - start: "079483"
   end:   "079534" # 52 frames
-  en: "Professor, I’m investigating\nGeorge Abitbol,"
+  en: "Professor, I’m investigating George Abitbol"
 
 - start: "079504"
   end:   "079582" # 79 frames
@@ -8161,7 +8176,7 @@ subtitles:
 
 - start: "079536"
   end:   "079619" # 84 frames
-  en: "and I’d like to ask you two or three\nquestions about your father, Joël Hammond."
+  en: "and I have a couple questions\nabout your father, Joël Hammond."
 
 - start: "079584"
   end:   "079653" # 70 frames
@@ -8177,7 +8192,7 @@ subtitles:
 
 - start: "079676"
   end:   "079763" # 88 frames
-  en: "That’s good. At the moment,\nI have a slight costume problem,"
+  en: "That’s good. At the moment\nI have a slight costume problem"
 
 - start: "079681"
   end:   "079703" # 23 frames
@@ -8259,11 +8274,11 @@ subtitles:
 
 - start: "080526"
   end:   "080631" # 106 frames
-  en: "… you show up 45 minutes late, no hello,\nno thanks, straight to the fridge,"
+  en: "you show up 45 minutes late, no hello,\nno thanks, straight to the fridge"
 
 - start: "080534"
   end:   "080609" # 76 frames
-  fr: "… trois quarts d’heure de retard,\npas bonjour, pas merci…"
+  fr: "trois quarts d’heure de retard,\npas bonjour, pas merci…"
 
   # 0:53:44 When Time Ran Out…
 - speaker: "Pr Hammond"
@@ -9166,7 +9181,7 @@ subtitles:
 
 - start: "089374"
   end:   "089434" # 61 frames
-  en: "A guy there’s no reason to\nsuspect steers me toward Joël,"
+  en: "A guy there’s no reason to suspect\nsteers me toward Joël"
 
 - start: "089383"
   end:   "089463" # 81 frames
@@ -10381,7 +10396,7 @@ subtitles:
 
 - start: "101762"
   end:   "101794" # 33 frames
-  en: "So, we slogged through a tough"
+  en: "So, we slogged through a tough investigation"
 
   # 1:07:51 All the President’s Men
 
@@ -10391,7 +10406,7 @@ subtitles:
 
 - start: "101796"
   end:   "101864" # 69 frames
-  en: "investigation when if\nwe’d met you earlier,"
+  en: "whereas had we met you earlier"
 
   # 1:07:52 All the President’s Men
 
@@ -10401,7 +10416,7 @@ subtitles:
 
 - start: "101866"
   end:   "101939" # 74 frames
-  en: "we could’ve screwed right\naway without being famous."
+  en: "we could’ve screwed\nright away without being famous."
 
   # 1:07:55 All the President’s Men
 - speaker: "Sosso"
@@ -10414,7 +10429,7 @@ subtitles:
 - start: "101969"
   end:   "102052" # 84 frames
   fr: "Alors que pendant ce temps,\nje me la suis donnée grave."
-  en: "Whereas me, in the meantime, I’ve\nbeen giving it to myself big time."
+  en: "Whereas me, in the meantime,\nI had an absolute blast."
 
   # 1:08:01 All the President’s Men
 - speaker: "Steven"
@@ -10446,7 +10461,7 @@ subtitles:
 
 - start: "102409"
   end:   "102463" # 55 frames
-  en: "We want to know if we can\ntake the afternoon off."
+  en: "We want to know if we can take the afternoon off."
 
 - start: "102418"
   end:   "102477" # 60 frames
