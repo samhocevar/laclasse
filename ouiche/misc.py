@@ -94,8 +94,8 @@ def audio(source: str, dest: str, repair: bool, upmix: bool):
         frames = f.frames
         rate = f.samplerate
         data = np.zeros((frames, 2)).astype(float)
-        with click.progressbar(label='Loading audio data', length=f.frames) as bar:
-            while f.tell() < f.frames:
+        with click.progressbar(label='Loading audio data', length=frames) as bar:
+            while f.tell() < frames:
                 pos = f.tell()
                 buf = f.read(1024 * 100)
                 data[pos:pos+len(buf)] = buf
@@ -149,5 +149,9 @@ def audio(source: str, dest: str, repair: bool, upmix: bool):
 
         data = upmix
 
-    click.echo(f'Saving audio data')
-    sf.write(dest, data, samplerate=rate)
+    with sf.SoundFile(dest, mode='w', channels=data.shape[1], samplerate=rate, subtype='PCM_24', format='FLAC') as f:
+        with click.progressbar(label='Saving audio data', length=frames) as bar:
+            for n in range(0, frames, 1024 * 100):
+                buf = data[n:n+1024*100]
+                f.write(buf)
+                bar.update(len(buf))
