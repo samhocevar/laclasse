@@ -18,10 +18,11 @@ def frame_to_ts(frame, rate, delay=0):
 @click.option('-r', '--rate', default=24, type=click.Choice([24, 25]), help='Target framerate (24 of 25)')
 @click.option('-d', '--delay', default=0, help='Delay (in milliseconds)')
 @click.option('-l', '--lang', default='fr', help='Language to export')
+@click.argument('file', nargs=1)
 @click_log.simple_verbosity_option(logger)
-def subtitles(lang: str, rate: int, delay: int):
+def subtitles(file: str, lang: str, rate: int, delay: int):
 
-    with resources.open_text('ouiche.data', 'subtitles.yaml') as f:
+    with open(file, 'r', encoding='utf-8') as f:
         subs = yaml.safe_load(f)
 
     langs = []
@@ -67,7 +68,7 @@ import numpy as np
 import soundfile as sf
 from scipy.signal import butter, sosfilt
 
-def audio_repair(data, start, end):
+def fill_audio(data, start, end):
     w = end - start
     ctx = w * 2
 
@@ -83,11 +84,13 @@ def audio_repair(data, start, end):
 
 
 @click.command()
-@click.argument('input', nargs=1)
-@click.argument('output', nargs=1)
-def audio(input: str, output: str):
+@click.option('--repair', is_flag=True, help='Repair audio issues')
+@click.option('--upmix', is_flag=True, help='Upmix from 2.0 to 5.1')
+@click.argument('source', nargs=1)
+@click.argument('dest', nargs=1)
+def audio(source: str, dest: str, repair: bool, upmix: bool):
 
-    with sf.SoundFile(input) as f:
+    with sf.SoundFile(source) as f:
         frames = f.frames
         rate = f.samplerate
         data = np.zeros((frames, 2)).astype(float)
@@ -98,7 +101,7 @@ def audio(input: str, output: str):
                 data[pos:pos+len(buf)] = buf
                 bar.update(len(buf))
 
-    if True:
+    if repair:
         # Repair offsets we know about (not very nice)
         data[64697879:64697886,...] = (0, 0)
         data[120999728] = (0, 0)
@@ -110,37 +113,41 @@ def audio(input: str, output: str):
         window = cumsum[wsize:] - cumsum[:-wsize]
 
         for ch in range(2):
-            click.echo(f'Repairing {['Left', 'Right'][ch]} channel...')
+            click.echo(f'Repairing {['left', 'right'][ch]} channel...')
             zeroes = np.concatenate(([False], window[:,ch] == 0, [False]))
             transitions = np.diff(zeroes.astype(int))
             starts = np.where(transitions == 1)[0]
             stops = np.where(transitions == -1)[0]
 
             for a, b in zip(starts, stops):
-                audio_repair(data[...,ch], a, b)
+                fill_audio(data[...,ch], a, b)
 
-    # Create a 5.1 mix
-    mono = 0.5 * (data[...,0] + data[...,1]) # XXX: the input is actually already mono, but whatever
+    if upmix:
+        click.echo(f'Upmixing to 5.1')
+        # Create a 5.1 mix
+        mono = 0.5 * (data[...,0] + data[...,1]) # XXX: the input is actually already mono, but whatever
 
-    upmix = np.zeros((frames, 6))
+        upmix = np.zeros((frames, 6))
 
-    # Center has full audio
-    upmix[...,2] = mono
+        # Center has full audio
+        upmix[...,2] = mono
 
-    # L and R have -14dB mono audio
-    upmix[...,0] = mono * 0.2
-    upmix[...,1] = mono * 0.2
+        # L and R have -14dB mono audio
+        upmix[...,0] = mono * 0.2
+        upmix[...,1] = mono * 0.2
 
-    # Ls and Rs have slight delay (using https://en.wikipedia.org/wiki/Precedence_effect).
-    # "The first arrival of sound from the source on stage determines perceived localization whereas
-    #  the slightly later sound from delayed loudspeakers simply increases the perceived sound level
-    #  without negatively affecting localization."
-    # Apply -20dB attenuation and invert polarity of Rs (apparently it reduces comb filter issues)
-    surround = sosfilt(butter(4, [200, 400], btype='bandpass', fs=rate, output='sos'), mono)
-    ls_delay = int(0.017 * rate)
-    upmix[ls_delay:,4] = 0.10 * surround[:-ls_delay]
-    rs_delay = int(0.023 * rate)
-    upmix[rs_delay:,5] = -0.10 * surround[:-rs_delay]
+        # Ls and Rs have slight delay (using https://en.wikipedia.org/wiki/Precedence_effect).
+        # "The first arrival of sound from the source on stage determines perceived localization whereas
+        #  the slightly later sound from delayed loudspeakers simply increases the perceived sound level
+        #  without negatively affecting localization."
+        # Apply -20dB attenuation and invert polarity of Rs (apparently it reduces comb filter issues)
+        surround = sosfilt(butter(4, [200, 400], btype='bandpass', fs=rate, output='sos'), mono)
+        ls_delay = int(0.017 * rate)
+        upmix[ls_delay:,4] = 0.10 * surround[:-ls_delay]
+        rs_delay = int(0.023 * rate)
+        upmix[rs_delay:,5] = -0.10 * surround[:-rs_delay]
 
-    click.echo(f'Saving data')
-    sf.write(output, upmix, samplerate=rate)
+        data = upmix
+
+    click.echo(f'Saving audio data')
+    sf.write(dest, data, samplerate=rate)

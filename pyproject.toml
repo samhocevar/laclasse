@@ -29,13 +29,3 @@ build-backend = 'hatchling.build'
 
 [tool.hatch.build.targets.wheel]
 packages = ['ouiche']
-
-[tool.hatch.build.targets.wheel.force-include]
-'data/laclasse.yaml'  = 'ouiche/data/laclasse.yaml'
-'data/subtitles.yaml' = 'ouiche/data/subtitles.yaml'
-
-[tool.hatch.build.targets.wheel.sdist]
-include = [
-    '/ouiche',
-    '/data/*.yaml',
-]
