@@ -55,11 +55,11 @@
        gradientUnits="userSpaceOnUse" />
   </defs>
   <sodipodi:namedview
-     inkscape:cy="555"
-     inkscape:cx="1005"
-     inkscape:zoom="0.5"
-     inkscape:window-height="1701"
-     inkscape:window-width="2675"
+     inkscape:cy="554.37172"
+     inkscape:cx="1001.2632"
+     inkscape:zoom="0.35355339"
+     inkscape:window-height="2054"
+     inkscape:window-width="3840"
      inkscape:pageshadow="2"
      inkscape:pageopacity="0.0"
      guidetolerance="10.0"
@@ -69,8 +69,8 @@
      bordercolor="#666666"
      pagecolor="#ffffff"
      id="base"
-     inkscape:window-x="938"
-     inkscape:window-y="133"
+     inkscape:window-x="-11"
+     inkscape:window-y="-11"
      inkscape:current-layer="layer1"
      inkscape:showpageshadow="2"
      inkscape:pagecheckerboard="0"
@@ -112,6 +112,13 @@
      id="layer1"
      inkscape:label="Text">
     <rect
+       style="fill:#14001a;stroke:none;stroke-width:1.69732;stroke-linecap:round;fill-opacity:1"
+       id="rect1"
+       width="1920"
+       height="800"
+       x="0"
+       y="0" />
+    <rect
        style="opacity:0.6;fill:url(#radialGradient9);stroke:none;stroke-width:1.73182;stroke-linecap:round"
        id="rect8"
        width="1920"
@@ -138,7 +145,7 @@
            sodipodi:role="line"
            id="tspan42"
            x="1071.7803"
-           y="247.89859">indignes à l'époque de sa création, et qui le sont encore aujourd’hui.</tspan></text>
+           y="247.89859">qui étaient indignes à l'époque de sa création, et le sont encore aujourd’hui.</tspan></text>
       <text
          xml:space="preserve"
          style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:42.6667px;line-height:1.25;font-family:Optima;text-align:center;writing-mode:lr-tb;text-anchor:middle;display:inline;fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:1.77778pt;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
@@ -150,12 +157,12 @@
            sodipodi:role="line"
            x="1071.7803"
            y="319.79721"
-           id="tspan2">Les dialogues sont présentés dans leur version d’origine, mais ils ne</tspan><tspan
+           id="tspan2">Les dialogues sont présentés dans leur version d’origine, mais</tspan><tspan
            style="font-size:42.6667px;line-height:1.25;stroke-width:1.77778pt"
            sodipodi:role="line"
            x="1078.5216"
            y="373.13058"
-           id="tspan4">reflètent en aucun cas nos valeurs de respect et d’inclusion. </tspan></text>
+           id="tspan4">ils ne reflètent en aucun cas nos valeurs de respect et d’inclusion. </tspan></text>
     </g>
     <g
        id="g2"
@@ -172,12 +179,12 @@
            sodipodi:role="line"
            id="tspan53"
            x="1071.7803"
-           y="498.7001">The following work depicts behaviours and stereotypes that were</tspan><tspan
+           y="498.7001">The following work depicts behaviours and stereotypes</tspan><tspan
            style="font-style:italic;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:42.6667px;line-height:1.25;font-family:Optima;-inkscape-font-specification:'Optima Italic';stroke-width:1.77778pt"
            sodipodi:role="line"
            x="1071.7803"
            y="553.60242"
-           id="tspan60">disgraceful at the time of its creation and remain so today.</tspan></text>
+           id="tspan60">that were disgraceful at the time of its creation and remain so today.</tspan></text>
       <text
          xml:space="preserve"
          style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:42.6667px;line-height:1.25;font-family:Optima;text-align:center;writing-mode:lr-tb;text-anchor:middle;display:inline;fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:1.77778pt;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
@@ -196,5 +203,15 @@
            y="678.83423"
            id="tspan5">in no way does it reflect our values of respect and inclusion.</tspan></text>
     </g>
+    <text
+       xml:space="preserve"
+       style="font-weight:bold;font-size:14.6667px;line-height:1.48;font-family:'DejaVu Sans Mono';-inkscape-font-specification:'DejaVu Sans Mono Bold';letter-spacing:0px;writing-mode:lr-tb;direction:ltr;fill:#22002b;stroke-width:1.33333;stroke-linecap:round"
+       x="968"
+       y="-622"
+       id="text8"><tspan
+         sodipodi:role="line"
+         id="tspan7"
+         x="968"
+         y="-622"> </tspan></text>
   </g>
 </svg>

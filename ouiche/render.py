@@ -541,9 +541,9 @@ class Frame:
                 root = tree.getroot()
                 w, h = float(root.get('width')), float(root.get('height'))
 
-                if 'shake' in transforms:
+                if 'shake' in transforms or 'lightshake' in transforms:
                     # Slightly move the viewport
-                    dx, dy = np_rng.normal(0, 0.4, 2)
+                    dx, dy = np_rng.normal(0, 0.4 if 'shake' in transforms else 0.2, 2)
                     # Excess shaking for frames 41..44
                     if self.n > 40 and self.n < 45:
                         dy += (2 - abs(self.n - 42.5)) * 70
@@ -574,7 +574,7 @@ class Frame:
                 png = svg2png(bytestring=ET.tostring(root, encoding='utf-8'), scale=scale)
                 src = cv2_from_srgb8(cv2.imdecode(np.frombuffer(png, np.uint8), cv2.IMREAD_UNCHANGED))
 
-                if 'shake' in transforms:
+                if 'shake' in transforms or 'lightshake' in transforms:
                     # Outline the text (just use the first color component)
                     # FIXME: this operation is not iamge size independent
                     _, mask = cv2.threshold(src[...,0], 0.5, 1.0, cv2.THRESH_BINARY)
@@ -590,9 +590,10 @@ class Frame:
                     src[...,:3] *= np.clip(1.5 - 1.2 * outline[...,None], None, 1.0)
 
                     # Slightly rotate the viewport
-                    angle = np_rng.normal(0, 0.04)
-                    m_rot = cv2.getRotationMatrix2D((src.shape[1] / 2, src.shape[0] / 2), angle, 1.0)
-                    src = cv2.warpAffine(src, m_rot, (src.shape[1], src.shape[0]))
+                    if 'shake' in transforms:
+                        angle = np_rng.normal(0, 0.04)
+                        m_rot = cv2.getRotationMatrix2D((src.shape[1] / 2, src.shape[0] / 2), angle, 1.0)
+                        src = cv2.warpAffine(src, m_rot, (src.shape[1], src.shape[0]))
 
                     # Add dust and spots
                     tmp = np.zeros((64, 64, 4)).astype(np.float32)
@@ -623,9 +624,14 @@ class Frame:
                         cv2_blend(src[...,:3], tmp, x, y)
 
                     # Add noise
-                    src[...,:3] += np_rng.normal(0, 0.029, src[...,:3].shape).astype(float)
-                    src[...,:3] = cv2.blur(src[...,:3], (5, 5))
-                    src[...,:3] += np_rng.normal(0, 0.015, src[...,:3].shape).astype(float)
+                    if 'shake' in transforms:
+                        src[...,:3] += np_rng.normal(0, 0.029, src[...,:3].shape).astype(float)
+                        src[...,:3] = cv2.blur(src[...,:3], (5, 5))
+                        src[...,:3] += np_rng.normal(0, 0.015, src[...,:3].shape).astype(float)
+                    else:
+                        src[...,:3] += np_rng.normal(0, 0.012, src[...,:3].shape).astype(float)
+                        src[...,:3] = cv2.blur(src[...,:3], (3, 3))
+                        src[...,:3] += np_rng.normal(0, 0.005, src[...,:3].shape).astype(float)
 
                     # Play with brightness
                     if np_rng.uniform(0, 10) < 1.0:

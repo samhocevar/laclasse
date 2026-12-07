@@ -54,8 +54,8 @@ chapters:
 
     # 12.5 seconds of content advisory
     - { id: "200100", count: 363, clips: [ { movie: lion_final, segment: "000000", offset: 0 } ] }
-    - { id: "200200", count: 250, clips: [ { svg: advisory.svg, scrolling: 0, fade-in: [0, 25], fade-out: [224, 249] } ] }
-    - { id: "200300", count: 200, clips: [ { svg: manifesto.svg, scrolling: 0, fade-in: [0, 25], fade-out: [174, 199] } ] }
+    - { id: "200200", count: 250, clips: [ { svg: advisory.svg, scrolling: 0, fade-in: [0, 25], fade-out: [224, 249], transform: lightshake } ] }
+    - { id: "200300", count: 200, clips: [ { svg: manifesto.svg, scrolling: 0, fade-in: [0, 25], fade-out: [174, 199], transform: lightshake } ] }
 
   - id: 005-intro
     segments:

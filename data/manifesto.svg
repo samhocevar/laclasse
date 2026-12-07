@@ -55,11 +55,11 @@
        gradientUnits="userSpaceOnUse" />
   </defs>
   <sodipodi:namedview
-     inkscape:cy="557"
+     inkscape:cy="554"
      inkscape:cx="1006"
      inkscape:zoom="0.5"
-     inkscape:window-height="1701"
-     inkscape:window-width="2675"
+     inkscape:window-height="2054"
+     inkscape:window-width="3840"
      inkscape:pageshadow="2"
      inkscape:pageopacity="0.0"
      guidetolerance="10.0"
@@ -69,14 +69,15 @@
      bordercolor="#666666"
      pagecolor="#ffffff"
      id="base"
-     inkscape:window-x="434"
-     inkscape:window-y="237"
+     inkscape:window-x="-11"
+     inkscape:window-y="-11"
      inkscape:current-layer="layer1"
      inkscape:showpageshadow="2"
      inkscape:pagecheckerboard="0"
      inkscape:deskcolor="#d1d1d1"
-     inkscape:window-maximized="0"
-     showguides="true">
+     inkscape:window-maximized="1"
+     showguides="true"
+     showgrid="false">
     <sodipodi:guide
        position="120,800"
        orientation="-1,0"
@@ -111,6 +112,13 @@
      id="layer1"
      inkscape:label="Text">
     <rect
+       style="fill:#1a0000;stroke:none;stroke-width:2.16385;stroke-linecap:round;fill-opacity:1"
+       id="rect1"
+       width="1920"
+       height="800"
+       x="0"
+       y="0" />
+    <rect
        style="opacity:0.6;fill:url(#radialGradient9);stroke:none;stroke-width:1.73182;stroke-linecap:round"
        id="rect8"
        width="1920"
@@ -118,64 +126,78 @@
        x="0"
        y="-1140" />
     <g
-       id="g14"
-       transform="translate(0,53.749919)">
+       id="g4"
+       transform="translate(0,-22.757954)">
       <text
          xml:space="preserve"
          style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:31.6902px;line-height:1.25;font-family:Optima;text-align:center;writing-mode:lr-tb;text-anchor:middle;display:inline;fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:1.32043pt;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
          x="1071.9882"
-         y="391.18179"
+         y="439.26187"
          id="text53"
          transform="scale(0.89451423,1.1179252)"><tspan
            style="font-style:italic;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:31.6902px;line-height:1.25;font-family:Optima;-inkscape-font-specification:'Optima Italic';stroke-width:1.32043pt"
            sodipodi:role="line"
            x="1071.9882"
-           y="391.18179"
-           id="tspan60">No generative AI tool was used during the remastering of this work.</tspan></text>
+           y="439.26187"
+           id="tspan60">No generative AI tool was used</tspan><tspan
+           style="font-style:italic;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:31.6902px;line-height:1.25;font-family:Optima;-inkscape-font-specification:'Optima Italic';stroke-width:1.32043pt"
+           sodipodi:role="line"
+           x="1071.9882"
+           y="480.03992"
+           id="tspan3">during the remastering of this work.</tspan></text>
       <text
          xml:space="preserve"
          style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:31.6902px;line-height:1.25;font-family:Optima;text-align:center;writing-mode:lr-tb;text-anchor:middle;display:inline;fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:1.32043pt;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
          x="1071.9882"
-         y="448.41568"
+         y="532.27631"
          id="text55"
          transform="scale(0.89451423,1.1179252)"><tspan
            style="font-style:italic;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:31.6902px;line-height:1.25;font-family:Optima;-inkscape-font-specification:'Optima Italic';stroke-width:1.32043pt"
            sodipodi:role="line"
            x="1071.9882"
-           y="448.41568"
-           id="tspan13">Let us respect human craft, support jobs in industries that suffer, and protect our planet.</tspan></text>
+           y="532.27631"
+           id="tspan13">Let us respect human craft, support jobs</tspan><tspan
+           style="font-style:italic;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:31.6902px;line-height:1.25;font-family:Optima;-inkscape-font-specification:'Optima Italic';stroke-width:1.32043pt"
+           sodipodi:role="line"
+           x="1071.9882"
+           y="573.05438"
+           id="tspan4">in industries that suffer, and protect our planet.</tspan></text>
     </g>
     <g
-       id="g15"
-       transform="translate(0,-6.250081)">
+       id="g5">
       <text
          xml:space="preserve"
          style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:31.6902px;line-height:1.25;font-family:Optima;text-align:center;writing-mode:lr-tb;text-anchor:middle;display:inline;fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:1.32043pt;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
          x="1072.4001"
-         y="240.8367"
+         y="179.10802"
          id="text7"
          transform="scale(0.89451423,1.1179252)"><tspan
            style="font-size:31.6902px;line-height:1.25;stroke-width:1.32043pt"
            sodipodi:role="line"
            x="1072.4001"
-           y="240.8367"
-           id="tspan9">Aucun outil d’IA générative n’a été utilisé dans la remasterisation de cette œuvre.</tspan></text>
+           y="179.10802"
+           id="tspan9">Aucun outil d’IA générative n’a été utilisé</tspan><tspan
+           style="font-size:31.6902px;line-height:1.25;stroke-width:1.32043pt"
+           sodipodi:role="line"
+           x="1072.4001"
+           y="218.72076"
+           id="tspan2">lors de la remasterisation de cette œuvre.</tspan></text>
       <text
          xml:space="preserve"
          style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:31.6902px;line-height:1.25;font-family:Optima;text-align:center;writing-mode:lr-tb;text-anchor:middle;display:inline;fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:1.32043pt;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
          x="1072.4001"
-         y="298.07071"
+         y="272.12262"
          id="text47"
          transform="scale(0.89451423,1.1179252)"><tspan
            style="font-size:31.6902px;line-height:1.25;stroke-width:1.32043pt"
            sodipodi:role="line"
            x="1072.4001"
-           y="298.07071"
+           y="272.12262"
            id="tspan11">Respectons la créativité humaine, soutenons les emplois</tspan><tspan
            style="font-size:31.6902px;line-height:1.25;stroke-width:1.32043pt"
            sodipodi:role="line"
            x="1072.4001"
-           y="337.68347"
+           y="311.73538"
            id="tspan1">des indutries menacées, et préservons notre planète.</tspan></text>
     </g>
   </g>
