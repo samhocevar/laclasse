@@ -220,7 +220,7 @@
       <AudioMapping>
         <InputChannels>8</InputChannels>
         <OutputChannels>16</OutputChannels>
-        <Gain input="0" output="0">1</Gain>
+        <Gain input="0" output="0">0</Gain>
         <Gain input="0" output="1">0</Gain>
         <Gain input="0" output="2">0</Gain>
         <Gain input="0" output="3">0</Gain>
@@ -237,7 +237,7 @@
         <Gain input="0" output="14">0</Gain>
         <Gain input="0" output="15">0</Gain>
         <Gain input="1" output="0">0</Gain>
-        <Gain input="1" output="1">1</Gain>
+        <Gain input="1" output="1">0</Gain>
         <Gain input="1" output="2">0</Gain>
         <Gain input="1" output="3">0</Gain>
         <Gain input="1" output="4">0</Gain>
@@ -254,7 +254,7 @@
         <Gain input="1" output="15">0</Gain>
         <Gain input="2" output="0">0</Gain>
         <Gain input="2" output="1">0</Gain>
-        <Gain input="2" output="2">1</Gain>
+        <Gain input="2" output="2">0</Gain>
         <Gain input="2" output="3">0</Gain>
         <Gain input="2" output="4">0</Gain>
         <Gain input="2" output="5">0</Gain>
@@ -271,7 +271,7 @@
         <Gain input="3" output="0">0</Gain>
         <Gain input="3" output="1">0</Gain>
         <Gain input="3" output="2">0</Gain>
-        <Gain input="3" output="3">1</Gain>
+        <Gain input="3" output="3">0</Gain>
         <Gain input="3" output="4">0</Gain>
         <Gain input="3" output="5">0</Gain>
         <Gain input="3" output="6">0</Gain>
@@ -288,7 +288,7 @@
         <Gain input="4" output="1">0</Gain>
         <Gain input="4" output="2">0</Gain>
         <Gain input="4" output="3">0</Gain>
-        <Gain input="4" output="4">1</Gain>
+        <Gain input="4" output="4">0</Gain>
         <Gain input="4" output="5">0</Gain>
         <Gain input="4" output="6">0</Gain>
         <Gain input="4" output="7">0</Gain>
@@ -305,7 +305,7 @@
         <Gain input="5" output="2">0</Gain>
         <Gain input="5" output="3">0</Gain>
         <Gain input="5" output="4">0</Gain>
-        <Gain input="5" output="5">1</Gain>
+        <Gain input="5" output="5">0</Gain>
         <Gain input="5" output="6">0</Gain>
         <Gain input="5" output="7">0</Gain>
         <Gain input="5" output="8">0</Gain>
@@ -322,7 +322,7 @@
         <Gain input="6" output="3">0</Gain>
         <Gain input="6" output="4">0</Gain>
         <Gain input="6" output="5">0</Gain>
-        <Gain input="6" output="6">1</Gain>
+        <Gain input="6" output="6">0</Gain>
         <Gain input="6" output="7">0</Gain>
         <Gain input="6" output="8">0</Gain>
         <Gain input="6" output="9">0</Gain>
@@ -339,7 +339,7 @@
         <Gain input="7" output="4">0</Gain>
         <Gain input="7" output="5">0</Gain>
         <Gain input="7" output="6">0</Gain>
-        <Gain input="7" output="7">1</Gain>
+        <Gain input="7" output="7">0</Gain>
         <Gain input="7" output="8">0</Gain>
         <Gain input="7" output="9">0</Gain>
         <Gain input="7" output="10">0</Gain>
