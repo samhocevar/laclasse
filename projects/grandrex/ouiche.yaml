@@ -1,0 +1,7 @@
+
+project:
+  name: 'grandrex'
+  container: [1998, 1080]
+  ratio: 2.10
+  keystone: [0.035, 0.02]
+  subtitles: 'en'

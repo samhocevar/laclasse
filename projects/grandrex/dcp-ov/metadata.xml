@@ -1,0 +1,790 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Metadata>
+  <Version>39</Version>
+  <LastWrittenBy git="fbcbfffd07">2.18.52</LastWrittenBy>
+  <Name>La Classe - Gd Rex</Name>
+  <UseISDCFName>1</UseISDCFName>
+  <DCPContentType>FTR</DCPContentType>
+  <Container>185</Container>
+  <Resolution>2K</Resolution>
+  <J2KVideoBitRate>150000000</J2KVideoBitRate>
+  <MPEG2VideoBitRate>5000000</MPEG2VideoBitRate>
+  <VideoFrameRate>24</VideoFrameRate>
+  <AudioFrameRate>48000</AudioFrameRate>
+  <ISDCFDate>20261130</ISDCFDate>
+  <AudioChannels>8</AudioChannels>
+  <ThreeD>0</ThreeD>
+  <Sequence>0</Sequence>
+  <Interop>0</Interop>
+  <VideoEncoding>jpeg2000</VideoEncoding>
+  <LimitToSMPTEBv20>0</LimitToSMPTEBv20>
+  <Encrypted>0</Encrypted>
+  <EncryptPicture>0</EncryptPicture>
+  <EncryptSound>0</EncryptSound>
+  <EncryptText>0</EncryptText>
+  <Key>b11d631e6f79b80eb0dd4d877d6d42ab</Key>
+  <ContextID>8be86e32-8782-482f-b02d-1d12b43bd455</ContextID>
+  <ReelType>1</ReelType>
+  <ReelLength>2000000000</ReelLength>
+  <ReencodeJ2K>0</ReencodeJ2K>
+  <UserExplicitVideoFrameRate>0</UserExplicitVideoFrameRate>
+  <Marker type="FFTC">20792000</Marker>
+  <Marker type="LFTC">28524000</Marker>
+  <Marker type="FFEC">421968000</Marker>
+  <Marker type="LFEC">429808000</Marker>
+  <Marker type="FFMC">421968000</Marker>
+  <Marker type="LFMC">429808000</Marker>
+  <NameLanguage>fr</NameLanguage>
+  <TerritoryType>specific</TerritoryType>
+  <VersionNumber>4</VersionNumber>
+  <Status>final</Status>
+  <TempVersion>0</TempVersion>
+  <PreRelease>0</PreRelease>
+  <RedBand>0</RedBand>
+  <TwoDVersionOfThreeD>0</TwoDVersionOfThreeD>
+  <UserExplicitContainer>1</UserExplicitContainer>
+  <UserExplicitResolution>0</UserExplicitResolution>
+  <UserExplicitInterop>0</UserExplicitInterop>
+  <AudioLanguage>fr</AudioLanguage>
+  <Playlist>
+    <Content>
+      <Type>VideoMXF</Type>
+      <Path mtime="1796587342">..\..\..\artifacts\grandrex\005-intro.mxf</Path>
+      <Digest>f0af5e577cdcc9ea245165cca7047dd9313990423</Digest>
+      <Position>0</Position>
+      <TrimStart>0</TrimStart>
+      <TrimEnd>0</TrimEnd>
+      <VideoFrameRate>24</VideoFrameRate>
+      <Use>1</Use>
+      <VideoLength>302</VideoLength>
+      <VideoWidth>1998</VideoWidth>
+      <VideoHeight>1080</VideoHeight>
+      <VideoFrameType>2d</VideoFrameType>
+      <SampleAspectRatio>1</SampleAspectRatio>
+      <LeftCrop>0</LeftCrop>
+      <RightCrop>0</RightCrop>
+      <TopCrop>0</TopCrop>
+      <BottomCrop>0</BottomCrop>
+      <YUV>0</YUV>
+      <VideoFadeIn>0</VideoFadeIn>
+      <VideoFadeOut>0</VideoFadeOut>
+      <Range>full</Range>
+      <PixelQuanta>
+        <X>1</X>
+        <Y>1</Y>
+      </PixelQuanta>
+      <HasAlpha>0</HasAlpha>
+    </Content>
+    <Content>
+      <Type>FFmpeg</Type>
+      <Path mtime="1796576050">..\..\..\artifacts\grandrex\audio.flac</Path>
+      <Digest>82fdb53b62f07b9893b6f47b27d6179d1845768491</Digest>
+      <Position>0</Position>
+      <TrimStart>0</TrimStart>
+      <TrimEnd>0</TrimEnd>
+      <AudioGain>0</AudioGain>
+      <AudioDelay>0</AudioDelay>
+      <AudioFadeIn>0</AudioFadeIn>
+      <AudioFadeOut>0</AudioFadeOut>
+      <AudioUseSameFadesAsVideo>0</AudioUseSameFadesAsVideo>
+      <AudioStream>
+        <Name></Name>
+        <Id>0</Id>
+        <Index>0</Index>
+        <FrameRate>48000</FrameRate>
+        <Length>214904083</Length>
+        <Mapping>
+          <InputChannels>6</InputChannels>
+          <OutputChannels>16</OutputChannels>
+          <Gain input="0" output="0">1</Gain>
+          <Gain input="0" output="1">0</Gain>
+          <Gain input="0" output="2">0</Gain>
+          <Gain input="0" output="3">0</Gain>
+          <Gain input="0" output="4">0</Gain>
+          <Gain input="0" output="5">0</Gain>
+          <Gain input="0" output="6">0</Gain>
+          <Gain input="0" output="7">0</Gain>
+          <Gain input="0" output="8">0</Gain>
+          <Gain input="0" output="9">0</Gain>
+          <Gain input="0" output="10">0</Gain>
+          <Gain input="0" output="11">0</Gain>
+          <Gain input="0" output="12">0</Gain>
+          <Gain input="0" output="13">0</Gain>
+          <Gain input="0" output="14">0</Gain>
+          <Gain input="0" output="15">0</Gain>
+          <Gain input="1" output="0">0</Gain>
+          <Gain input="1" output="1">1</Gain>
+          <Gain input="1" output="2">0</Gain>
+          <Gain input="1" output="3">0</Gain>
+          <Gain input="1" output="4">0</Gain>
+          <Gain input="1" output="5">0</Gain>
+          <Gain input="1" output="6">0</Gain>
+          <Gain input="1" output="7">0</Gain>
+          <Gain input="1" output="8">0</Gain>
+          <Gain input="1" output="9">0</Gain>
+          <Gain input="1" output="10">0</Gain>
+          <Gain input="1" output="11">0</Gain>
+          <Gain input="1" output="12">0</Gain>
+          <Gain input="1" output="13">0</Gain>
+          <Gain input="1" output="14">0</Gain>
+          <Gain input="1" output="15">0</Gain>
+          <Gain input="2" output="0">0</Gain>
+          <Gain input="2" output="1">0</Gain>
+          <Gain input="2" output="2">1</Gain>
+          <Gain input="2" output="3">0</Gain>
+          <Gain input="2" output="4">0</Gain>
+          <Gain input="2" output="5">0</Gain>
+          <Gain input="2" output="6">0</Gain>
+          <Gain input="2" output="7">0</Gain>
+          <Gain input="2" output="8">0</Gain>
+          <Gain input="2" output="9">0</Gain>
+          <Gain input="2" output="10">0</Gain>
+          <Gain input="2" output="11">0</Gain>
+          <Gain input="2" output="12">0</Gain>
+          <Gain input="2" output="13">0</Gain>
+          <Gain input="2" output="14">0</Gain>
+          <Gain input="2" output="15">0</Gain>
+          <Gain input="3" output="0">0</Gain>
+          <Gain input="3" output="1">0</Gain>
+          <Gain input="3" output="2">0</Gain>
+          <Gain input="3" output="3">1</Gain>
+          <Gain input="3" output="4">0</Gain>
+          <Gain input="3" output="5">0</Gain>
+          <Gain input="3" output="6">0</Gain>
+          <Gain input="3" output="7">0</Gain>
+          <Gain input="3" output="8">0</Gain>
+          <Gain input="3" output="9">0</Gain>
+          <Gain input="3" output="10">0</Gain>
+          <Gain input="3" output="11">0</Gain>
+          <Gain input="3" output="12">0</Gain>
+          <Gain input="3" output="13">0</Gain>
+          <Gain input="3" output="14">0</Gain>
+          <Gain input="3" output="15">0</Gain>
+          <Gain input="4" output="0">0</Gain>
+          <Gain input="4" output="1">0</Gain>
+          <Gain input="4" output="2">0</Gain>
+          <Gain input="4" output="3">0</Gain>
+          <Gain input="4" output="4">1</Gain>
+          <Gain input="4" output="5">0</Gain>
+          <Gain input="4" output="6">0</Gain>
+          <Gain input="4" output="7">0</Gain>
+          <Gain input="4" output="8">0</Gain>
+          <Gain input="4" output="9">0</Gain>
+          <Gain input="4" output="10">0</Gain>
+          <Gain input="4" output="11">0</Gain>
+          <Gain input="4" output="12">0</Gain>
+          <Gain input="4" output="13">0</Gain>
+          <Gain input="4" output="14">0</Gain>
+          <Gain input="4" output="15">0</Gain>
+          <Gain input="5" output="0">0</Gain>
+          <Gain input="5" output="1">0</Gain>
+          <Gain input="5" output="2">0</Gain>
+          <Gain input="5" output="3">0</Gain>
+          <Gain input="5" output="4">0</Gain>
+          <Gain input="5" output="5">1</Gain>
+          <Gain input="5" output="6">0</Gain>
+          <Gain input="5" output="7">0</Gain>
+          <Gain input="5" output="8">0</Gain>
+          <Gain input="5" output="9">0</Gain>
+          <Gain input="5" output="10">0</Gain>
+          <Gain input="5" output="11">0</Gain>
+          <Gain input="5" output="12">0</Gain>
+          <Gain input="5" output="13">0</Gain>
+          <Gain input="5" output="14">0</Gain>
+          <Gain input="5" output="15">0</Gain>
+        </Mapping>
+        <FirstAudio>0</FirstAudio>
+        <CodecName>flac</CodecName>
+        <BitDepth>24</BitDepth>
+      </AudioStream>
+    </Content>
+    <Content>
+      <Type>VideoMXF</Type>
+      <Path mtime="1796583168">..\..\..\artifacts\grandrex\010-boat.mxf</Path>
+      <Digest>ab7a9ea876bbce0bea3c3d8f026778b25608839128</Digest>
+      <Position>1208000</Position>
+      <TrimStart>0</TrimStart>
+      <TrimEnd>0</TrimEnd>
+      <VideoFrameRate>24</VideoFrameRate>
+      <Use>1</Use>
+      <VideoLength>4896</VideoLength>
+      <VideoWidth>1998</VideoWidth>
+      <VideoHeight>1080</VideoHeight>
+      <VideoFrameType>2d</VideoFrameType>
+      <SampleAspectRatio>1</SampleAspectRatio>
+      <LeftCrop>0</LeftCrop>
+      <RightCrop>0</RightCrop>
+      <TopCrop>0</TopCrop>
+      <BottomCrop>0</BottomCrop>
+      <YUV>0</YUV>
+      <VideoFadeIn>0</VideoFadeIn>
+      <VideoFadeOut>0</VideoFadeOut>
+      <Range>full</Range>
+      <PixelQuanta>
+        <X>1</X>
+        <Y>1</Y>
+      </PixelQuanta>
+      <HasAlpha>0</HasAlpha>
+    </Content>
+    <Content>
+      <Type>VideoMXF</Type>
+      <Path mtime="1796583182">..\..\..\artifacts\grandrex\020-opening.mxf</Path>
+      <Digest>0c34129106f18b04cf0dd7138b7a6bbf2216079749</Digest>
+      <Position>20792000</Position>
+      <TrimStart>0</TrimStart>
+      <TrimEnd>0</TrimEnd>
+      <VideoFrameRate>24</VideoFrameRate>
+      <Use>1</Use>
+      <VideoLength>1934</VideoLength>
+      <VideoWidth>1998</VideoWidth>
+      <VideoHeight>1080</VideoHeight>
+      <VideoFrameType>2d</VideoFrameType>
+      <SampleAspectRatio>1</SampleAspectRatio>
+      <LeftCrop>0</LeftCrop>
+      <RightCrop>0</RightCrop>
+      <TopCrop>0</TopCrop>
+      <BottomCrop>0</BottomCrop>
+      <YUV>0</YUV>
+      <VideoFadeIn>0</VideoFadeIn>
+      <VideoFadeOut>0</VideoFadeOut>
+      <Range>full</Range>
+      <PixelQuanta>
+        <X>1</X>
+        <Y>1</Y>
+      </PixelQuanta>
+      <HasAlpha>0</HasAlpha>
+    </Content>
+    <Content>
+      <Type>VideoMXF</Type>
+      <Path mtime="1796583214">..\..\..\artifacts\grandrex\030-meeting.mxf</Path>
+      <Digest>e210ed99026d54498fc06c0028695a154778187848</Digest>
+      <Position>28528000</Position>
+      <TrimStart>0</TrimStart>
+      <TrimEnd>0</TrimEnd>
+      <VideoFrameRate>24</VideoFrameRate>
+      <Use>1</Use>
+      <VideoLength>4170</VideoLength>
+      <VideoWidth>1998</VideoWidth>
+      <VideoHeight>1080</VideoHeight>
+      <VideoFrameType>2d</VideoFrameType>
+      <SampleAspectRatio>1</SampleAspectRatio>
+      <LeftCrop>0</LeftCrop>
+      <RightCrop>0</RightCrop>
+      <TopCrop>0</TopCrop>
+      <BottomCrop>0</BottomCrop>
+      <YUV>0</YUV>
+      <VideoFadeIn>0</VideoFadeIn>
+      <VideoFadeOut>0</VideoFadeOut>
+      <Range>full</Range>
+      <PixelQuanta>
+        <X>1</X>
+        <Y>1</Y>
+      </PixelQuanta>
+      <HasAlpha>0</HasAlpha>
+    </Content>
+    <Content>
+      <Type>VideoMXF</Type>
+      <Path mtime="1796583260">..\..\..\artifacts\grandrex\040-hugues.mxf</Path>
+      <Digest>8b379f3ace44a7733c7f05907ab2d9536404301637</Digest>
+      <Position>45208000</Position>
+      <TrimStart>0</TrimStart>
+      <TrimEnd>0</TrimEnd>
+      <VideoFrameRate>24</VideoFrameRate>
+      <Use>1</Use>
+      <VideoLength>5651</VideoLength>
+      <VideoWidth>1998</VideoWidth>
+      <VideoHeight>1080</VideoHeight>
+      <VideoFrameType>2d</VideoFrameType>
+      <SampleAspectRatio>1</SampleAspectRatio>
+      <LeftCrop>0</LeftCrop>
+      <RightCrop>0</RightCrop>
+      <TopCrop>0</TopCrop>
+      <BottomCrop>0</BottomCrop>
+      <YUV>0</YUV>
+      <VideoFadeIn>0</VideoFadeIn>
+      <VideoFadeOut>0</VideoFadeOut>
+      <Range>full</Range>
+      <PixelQuanta>
+        <X>1</X>
+        <Y>1</Y>
+      </PixelQuanta>
+      <HasAlpha>0</HasAlpha>
+    </Content>
+    <Content>
+      <Type>VideoMXF</Type>
+      <Path mtime="1796583280">..\..\..\artifacts\grandrex\045-indien.mxf</Path>
+      <Digest>f067cd54852ecd8e8fe2928c01505c2c3141241219</Digest>
+      <Position>67812000</Position>
+      <TrimStart>0</TrimStart>
+      <TrimEnd>0</TrimEnd>
+      <VideoFrameRate>24</VideoFrameRate>
+      <Use>1</Use>
+      <VideoLength>2782</VideoLength>
+      <VideoWidth>1998</VideoWidth>
+      <VideoHeight>1080</VideoHeight>
+      <VideoFrameType>2d</VideoFrameType>
+      <SampleAspectRatio>1</SampleAspectRatio>
+      <LeftCrop>0</LeftCrop>
+      <RightCrop>0</RightCrop>
+      <TopCrop>0</TopCrop>
+      <BottomCrop>0</BottomCrop>
+      <YUV>0</YUV>
+      <VideoFadeIn>0</VideoFadeIn>
+      <VideoFadeOut>0</VideoFadeOut>
+      <Range>full</Range>
+      <PixelQuanta>
+        <X>1</X>
+        <Y>1</Y>
+      </PixelQuanta>
+      <HasAlpha>0</HasAlpha>
+    </Content>
+    <Content>
+      <Type>VideoMXF</Type>
+      <Path mtime="1796583342">..\..\..\artifacts\grandrex\050-jacques.mxf</Path>
+      <Digest>01ff2af78619301f327ffe1b0182528910023846098</Digest>
+      <Position>78940000</Position>
+      <TrimStart>0</TrimStart>
+      <TrimEnd>0</TrimEnd>
+      <VideoFrameRate>24</VideoFrameRate>
+      <Use>1</Use>
+      <VideoLength>8748</VideoLength>
+      <VideoWidth>1998</VideoWidth>
+      <VideoHeight>1080</VideoHeight>
+      <VideoFrameType>2d</VideoFrameType>
+      <SampleAspectRatio>1</SampleAspectRatio>
+      <LeftCrop>0</LeftCrop>
+      <RightCrop>0</RightCrop>
+      <TopCrop>0</TopCrop>
+      <BottomCrop>0</BottomCrop>
+      <YUV>0</YUV>
+      <VideoFadeIn>0</VideoFadeIn>
+      <VideoFadeOut>0</VideoFadeOut>
+      <Range>full</Range>
+      <PixelQuanta>
+        <X>1</X>
+        <Y>1</Y>
+      </PixelQuanta>
+      <HasAlpha>0</HasAlpha>
+    </Content>
+    <Content>
+      <Type>VideoMXF</Type>
+      <Path mtime="1796583378">..\..\..\artifacts\grandrex\055-standoff.mxf</Path>
+      <Digest>19a8e54011746a14420630ad9d6f2ddb5636427751</Digest>
+      <Position>113932000</Position>
+      <TrimStart>0</TrimStart>
+      <TrimEnd>0</TrimEnd>
+      <VideoFrameRate>24</VideoFrameRate>
+      <Use>1</Use>
+      <VideoLength>4919</VideoLength>
+      <VideoWidth>1998</VideoWidth>
+      <VideoHeight>1080</VideoHeight>
+      <VideoFrameType>2d</VideoFrameType>
+      <SampleAspectRatio>1</SampleAspectRatio>
+      <LeftCrop>0</LeftCrop>
+      <RightCrop>0</RightCrop>
+      <TopCrop>0</TopCrop>
+      <BottomCrop>0</BottomCrop>
+      <YUV>0</YUV>
+      <VideoFadeIn>0</VideoFadeIn>
+      <VideoFadeOut>0</VideoFadeOut>
+      <Range>full</Range>
+      <PixelQuanta>
+        <X>1</X>
+        <Y>1</Y>
+      </PixelQuanta>
+      <HasAlpha>0</HasAlpha>
+    </Content>
+    <Content>
+      <Type>VideoMXF</Type>
+      <Path mtime="1796583446">..\..\..\artifacts\grandrex\060-dino.mxf</Path>
+      <Digest>a22b125f669f919eb3b306ab27017bf09893835391</Digest>
+      <Position>133608000</Position>
+      <TrimStart>0</TrimStart>
+      <TrimEnd>0</TrimEnd>
+      <VideoFrameRate>24</VideoFrameRate>
+      <Use>1</Use>
+      <VideoLength>8669</VideoLength>
+      <VideoWidth>1998</VideoWidth>
+      <VideoHeight>1080</VideoHeight>
+      <VideoFrameType>2d</VideoFrameType>
+      <SampleAspectRatio>1</SampleAspectRatio>
+      <LeftCrop>0</LeftCrop>
+      <RightCrop>0</RightCrop>
+      <TopCrop>0</TopCrop>
+      <BottomCrop>0</BottomCrop>
+      <YUV>0</YUV>
+      <VideoFadeIn>0</VideoFadeIn>
+      <VideoFadeOut>0</VideoFadeOut>
+      <Range>full</Range>
+      <PixelQuanta>
+        <X>1</X>
+        <Y>1</Y>
+      </PixelQuanta>
+      <HasAlpha>0</HasAlpha>
+    </Content>
+    <Content>
+      <Type>VideoMXF</Type>
+      <Path mtime="1796583476">..\..\..\artifacts\grandrex\065-letter.mxf</Path>
+      <Digest>3379588015a32a24cabc8e34ef6219694763396792</Digest>
+      <Position>168284000</Position>
+      <TrimStart>0</TrimStart>
+      <TrimEnd>0</TrimEnd>
+      <VideoFrameRate>24</VideoFrameRate>
+      <Use>1</Use>
+      <VideoLength>4511</VideoLength>
+      <VideoWidth>1998</VideoWidth>
+      <VideoHeight>1080</VideoHeight>
+      <VideoFrameType>2d</VideoFrameType>
+      <SampleAspectRatio>1</SampleAspectRatio>
+      <LeftCrop>0</LeftCrop>
+      <RightCrop>0</RightCrop>
+      <TopCrop>0</TopCrop>
+      <BottomCrop>0</BottomCrop>
+      <YUV>0</YUV>
+      <VideoFadeIn>0</VideoFadeIn>
+      <VideoFadeOut>0</VideoFadeOut>
+      <Range>full</Range>
+      <PixelQuanta>
+        <X>1</X>
+        <Y>1</Y>
+      </PixelQuanta>
+      <HasAlpha>0</HasAlpha>
+    </Content>
+    <Content>
+      <Type>VideoMXF</Type>
+      <Path mtime="1796583498">..\..\..\artifacts\grandrex\070-waters.mxf</Path>
+      <Digest>d1c0f7a793aebbd4e8bbfc5f15888d883479929172</Digest>
+      <Position>186328000</Position>
+      <TrimStart>0</TrimStart>
+      <TrimEnd>0</TrimEnd>
+      <VideoFrameRate>24</VideoFrameRate>
+      <Use>1</Use>
+      <VideoLength>3037</VideoLength>
+      <VideoWidth>1998</VideoWidth>
+      <VideoHeight>1080</VideoHeight>
+      <VideoFrameType>2d</VideoFrameType>
+      <SampleAspectRatio>1</SampleAspectRatio>
+      <LeftCrop>0</LeftCrop>
+      <RightCrop>0</RightCrop>
+      <TopCrop>0</TopCrop>
+      <BottomCrop>0</BottomCrop>
+      <YUV>0</YUV>
+      <VideoFadeIn>0</VideoFadeIn>
+      <VideoFadeOut>0</VideoFadeOut>
+      <Range>full</Range>
+      <PixelQuanta>
+        <X>1</X>
+        <Y>1</Y>
+      </PixelQuanta>
+      <HasAlpha>0</HasAlpha>
+    </Content>
+    <Content>
+      <Type>VideoMXF</Type>
+      <Path mtime="1796583544">..\..\..\artifacts\grandrex\080-jose.mxf</Path>
+      <Digest>70a0a2c3216b688e0d34e44262cc895c7515606992</Digest>
+      <Position>198476000</Position>
+      <TrimStart>0</TrimStart>
+      <TrimEnd>0</TrimEnd>
+      <VideoFrameRate>24</VideoFrameRate>
+      <Use>1</Use>
+      <VideoLength>6559</VideoLength>
+      <VideoWidth>1998</VideoWidth>
+      <VideoHeight>1080</VideoHeight>
+      <VideoFrameType>2d</VideoFrameType>
+      <SampleAspectRatio>1</SampleAspectRatio>
+      <LeftCrop>0</LeftCrop>
+      <RightCrop>0</RightCrop>
+      <TopCrop>0</TopCrop>
+      <BottomCrop>0</BottomCrop>
+      <YUV>0</YUV>
+      <VideoFadeIn>0</VideoFadeIn>
+      <VideoFadeOut>0</VideoFadeOut>
+      <Range>full</Range>
+      <PixelQuanta>
+        <X>1</X>
+        <Y>1</Y>
+      </PixelQuanta>
+      <HasAlpha>0</HasAlpha>
+    </Content>
+    <Content>
+      <Type>VideoMXF</Type>
+      <Path mtime="1796583606">..\..\..\artifacts\grandrex\090-frederic.mxf</Path>
+      <Digest>7dcdb69ad5c45ce57d7baab4ffcd9cee7169259875</Digest>
+      <Position>224712000</Position>
+      <TrimStart>0</TrimStart>
+      <TrimEnd>0</TrimEnd>
+      <VideoFrameRate>24</VideoFrameRate>
+      <Use>1</Use>
+      <VideoLength>6415</VideoLength>
+      <VideoWidth>1998</VideoWidth>
+      <VideoHeight>1080</VideoHeight>
+      <VideoFrameType>2d</VideoFrameType>
+      <SampleAspectRatio>1</SampleAspectRatio>
+      <LeftCrop>0</LeftCrop>
+      <RightCrop>0</RightCrop>
+      <TopCrop>0</TopCrop>
+      <BottomCrop>0</BottomCrop>
+      <YUV>0</YUV>
+      <VideoFadeIn>0</VideoFadeIn>
+      <VideoFadeOut>0</VideoFadeOut>
+      <Range>full</Range>
+      <PixelQuanta>
+        <X>1</X>
+        <Y>1</Y>
+      </PixelQuanta>
+      <HasAlpha>0</HasAlpha>
+    </Content>
+    <Content>
+      <Type>VideoMXF</Type>
+      <Path mtime="1796583640">..\..\..\artifacts\grandrex\100-jacqueline.mxf</Path>
+      <Digest>b8d7e207522d517f7cbb7b6d809299b15435798124</Digest>
+      <Position>250372000</Position>
+      <TrimStart>0</TrimStart>
+      <TrimEnd>0</TrimEnd>
+      <VideoFrameRate>24</VideoFrameRate>
+      <Use>1</Use>
+      <VideoLength>4826</VideoLength>
+      <VideoWidth>1998</VideoWidth>
+      <VideoHeight>1080</VideoHeight>
+      <VideoFrameType>2d</VideoFrameType>
+      <SampleAspectRatio>1</SampleAspectRatio>
+      <LeftCrop>0</LeftCrop>
+      <RightCrop>0</RightCrop>
+      <TopCrop>0</TopCrop>
+      <BottomCrop>0</BottomCrop>
+      <YUV>0</YUV>
+      <VideoFadeIn>0</VideoFadeIn>
+      <VideoFadeOut>0</VideoFadeOut>
+      <Range>full</Range>
+      <PixelQuanta>
+        <X>1</X>
+        <Y>1</Y>
+      </PixelQuanta>
+      <HasAlpha>0</HasAlpha>
+    </Content>
+    <Content>
+      <Type>VideoMXF</Type>
+      <Path mtime="1796583692">..\..\..\artifacts\grandrex\110-actor.mxf</Path>
+      <Digest>bb37bb0aaa2e390bd36fdffcf8681cc18616563396</Digest>
+      <Position>269676000</Position>
+      <TrimStart>0</TrimStart>
+      <TrimEnd>0</TrimEnd>
+      <VideoFrameRate>24</VideoFrameRate>
+      <Use>1</Use>
+      <VideoLength>7601</VideoLength>
+      <VideoWidth>1998</VideoWidth>
+      <VideoHeight>1080</VideoHeight>
+      <VideoFrameType>2d</VideoFrameType>
+      <SampleAspectRatio>1</SampleAspectRatio>
+      <LeftCrop>0</LeftCrop>
+      <RightCrop>0</RightCrop>
+      <TopCrop>0</TopCrop>
+      <BottomCrop>0</BottomCrop>
+      <YUV>0</YUV>
+      <VideoFadeIn>0</VideoFadeIn>
+      <VideoFadeOut>0</VideoFadeOut>
+      <Range>full</Range>
+      <PixelQuanta>
+        <X>1</X>
+        <Y>1</Y>
+      </PixelQuanta>
+      <HasAlpha>0</HasAlpha>
+    </Content>
+    <Content>
+      <Type>VideoMXF</Type>
+      <Path mtime="1796583718">..\..\..\artifacts\grandrex\120-yves.mxf</Path>
+      <Digest>99a5b4f4f2bc46b9da646a03ce61d1974089032134</Digest>
+      <Position>300080000</Position>
+      <TrimStart>0</TrimStart>
+      <TrimEnd>0</TrimEnd>
+      <VideoFrameRate>24</VideoFrameRate>
+      <Use>1</Use>
+      <VideoLength>3729</VideoLength>
+      <VideoWidth>1998</VideoWidth>
+      <VideoHeight>1080</VideoHeight>
+      <VideoFrameType>2d</VideoFrameType>
+      <SampleAspectRatio>1</SampleAspectRatio>
+      <LeftCrop>0</LeftCrop>
+      <RightCrop>0</RightCrop>
+      <TopCrop>0</TopCrop>
+      <BottomCrop>0</BottomCrop>
+      <YUV>0</YUV>
+      <VideoFadeIn>0</VideoFadeIn>
+      <VideoFadeOut>0</VideoFadeOut>
+      <Range>full</Range>
+      <PixelQuanta>
+        <X>1</X>
+        <Y>1</Y>
+      </PixelQuanta>
+      <HasAlpha>0</HasAlpha>
+    </Content>
+    <Content>
+      <Type>VideoMXF</Type>
+      <Path mtime="1796583786">..\..\..\artifacts\grandrex\125-hammond.mxf</Path>
+      <Digest>538f44604f13a5108bbbef4659d9bd156663031044</Digest>
+      <Position>314996000</Position>
+      <TrimStart>0</TrimStart>
+      <TrimEnd>0</TrimEnd>
+      <VideoFrameRate>24</VideoFrameRate>
+      <Use>1</Use>
+      <VideoLength>5933</VideoLength>
+      <VideoWidth>1998</VideoWidth>
+      <VideoHeight>1080</VideoHeight>
+      <VideoFrameType>2d</VideoFrameType>
+      <SampleAspectRatio>1</SampleAspectRatio>
+      <LeftCrop>0</LeftCrop>
+      <RightCrop>0</RightCrop>
+      <TopCrop>0</TopCrop>
+      <BottomCrop>0</BottomCrop>
+      <YUV>0</YUV>
+      <VideoFadeIn>0</VideoFadeIn>
+      <VideoFadeOut>0</VideoFadeOut>
+      <Range>full</Range>
+      <PixelQuanta>
+        <X>1</X>
+        <Y>1</Y>
+      </PixelQuanta>
+      <HasAlpha>0</HasAlpha>
+    </Content>
+    <Content>
+      <Type>VideoMXF</Type>
+      <Path mtime="1796583824">..\..\..\artifacts\grandrex\130-christelle.mxf</Path>
+      <Digest>cd647037318376afc1e975c2370a32c36328851726</Digest>
+      <Position>338728000</Position>
+      <TrimStart>0</TrimStart>
+      <TrimEnd>0</TrimEnd>
+      <VideoFrameRate>24</VideoFrameRate>
+      <Use>1</Use>
+      <VideoLength>5525</VideoLength>
+      <VideoWidth>1998</VideoWidth>
+      <VideoHeight>1080</VideoHeight>
+      <VideoFrameType>2d</VideoFrameType>
+      <SampleAspectRatio>1</SampleAspectRatio>
+      <LeftCrop>0</LeftCrop>
+      <RightCrop>0</RightCrop>
+      <TopCrop>0</TopCrop>
+      <BottomCrop>0</BottomCrop>
+      <YUV>0</YUV>
+      <VideoFadeIn>0</VideoFadeIn>
+      <VideoFadeOut>0</VideoFadeOut>
+      <Range>full</Range>
+      <PixelQuanta>
+        <X>1</X>
+        <Y>1</Y>
+      </PixelQuanta>
+      <HasAlpha>0</HasAlpha>
+    </Content>
+    <Content>
+      <Type>VideoMXF</Type>
+      <Path mtime="1796583862">..\..\..\artifacts\grandrex\140-alive.mxf</Path>
+      <Digest>78d28dd1c417387c427d545cccc6c1dc6132595684</Digest>
+      <Position>360828000</Position>
+      <TrimStart>0</TrimStart>
+      <TrimEnd>0</TrimEnd>
+      <VideoFrameRate>24</VideoFrameRate>
+      <Use>1</Use>
+      <VideoLength>5352</VideoLength>
+      <VideoWidth>1998</VideoWidth>
+      <VideoHeight>1080</VideoHeight>
+      <VideoFrameType>2d</VideoFrameType>
+      <SampleAspectRatio>1</SampleAspectRatio>
+      <LeftCrop>0</LeftCrop>
+      <RightCrop>0</RightCrop>
+      <TopCrop>0</TopCrop>
+      <BottomCrop>0</BottomCrop>
+      <YUV>0</YUV>
+      <VideoFadeIn>0</VideoFadeIn>
+      <VideoFadeOut>0</VideoFadeOut>
+      <Range>full</Range>
+      <PixelQuanta>
+        <X>1</X>
+        <Y>1</Y>
+      </PixelQuanta>
+      <HasAlpha>0</HasAlpha>
+    </Content>
+    <Content>
+      <Type>VideoMXF</Type>
+      <Path mtime="1796583890">..\..\..\artifacts\grandrex\145-huggy.mxf</Path>
+      <Digest>d6085be0a5f364af81f24ca584a0c5034529974185</Digest>
+      <Position>382236000</Position>
+      <TrimStart>0</TrimStart>
+      <TrimEnd>0</TrimEnd>
+      <VideoFrameRate>24</VideoFrameRate>
+      <Use>1</Use>
+      <VideoLength>3954</VideoLength>
+      <VideoWidth>1998</VideoWidth>
+      <VideoHeight>1080</VideoHeight>
+      <VideoFrameType>2d</VideoFrameType>
+      <SampleAspectRatio>1</SampleAspectRatio>
+      <LeftCrop>0</LeftCrop>
+      <RightCrop>0</RightCrop>
+      <TopCrop>0</TopCrop>
+      <BottomCrop>0</BottomCrop>
+      <YUV>0</YUV>
+      <VideoFadeIn>0</VideoFadeIn>
+      <VideoFadeOut>0</VideoFadeOut>
+      <Range>full</Range>
+      <PixelQuanta>
+        <X>1</X>
+        <Y>1</Y>
+      </PixelQuanta>
+      <HasAlpha>0</HasAlpha>
+    </Content>
+    <Content>
+      <Type>VideoMXF</Type>
+      <Path mtime="1796583932">..\..\..\artifacts\grandrex\150-ending.mxf</Path>
+      <Digest>73f19c472f90d7ab393d56fa5d621da96848391272</Digest>
+      <Position>398052000</Position>
+      <TrimStart>0</TrimStart>
+      <TrimEnd>0</TrimEnd>
+      <VideoFrameRate>24</VideoFrameRate>
+      <Use>1</Use>
+      <VideoLength>5979</VideoLength>
+      <VideoWidth>1998</VideoWidth>
+      <VideoHeight>1080</VideoHeight>
+      <VideoFrameType>2d</VideoFrameType>
+      <SampleAspectRatio>1</SampleAspectRatio>
+      <LeftCrop>0</LeftCrop>
+      <RightCrop>0</RightCrop>
+      <TopCrop>0</TopCrop>
+      <BottomCrop>0</BottomCrop>
+      <YUV>0</YUV>
+      <VideoFadeIn>0</VideoFadeIn>
+      <VideoFadeOut>0</VideoFadeOut>
+      <Range>full</Range>
+      <PixelQuanta>
+        <X>1</X>
+        <Y>1</Y>
+      </PixelQuanta>
+      <HasAlpha>0</HasAlpha>
+    </Content>
+    <Content>
+      <Type>VideoMXF</Type>
+      <Path mtime="1796590036">..\..\..\artifacts\grandrex\160-credits.mxf</Path>
+      <Digest>e3b20553dfc9c49c70700c98957c15de790668027</Digest>
+      <Position>421968000</Position>
+      <TrimStart>0</TrimStart>
+      <TrimEnd>0</TrimEnd>
+      <VideoFrameRate>24</VideoFrameRate>
+      <Use>1</Use>
+      <VideoLength>1961</VideoLength>
+      <VideoWidth>1998</VideoWidth>
+      <VideoHeight>1080</VideoHeight>
+      <VideoFrameType>2d</VideoFrameType>
+      <SampleAspectRatio>1</SampleAspectRatio>
+      <LeftCrop>0</LeftCrop>
+      <RightCrop>0</RightCrop>
+      <TopCrop>0</TopCrop>
+      <BottomCrop>0</BottomCrop>
+      <YUV>0</YUV>
+      <VideoFadeIn>0</VideoFadeIn>
+      <VideoFadeOut>0</VideoFadeOut>
+      <Range>full</Range>
+      <PixelQuanta>
+        <X>1</X>
+        <Y>1</Y>
+      </PixelQuanta>
+      <HasAlpha>0</HasAlpha>
+    </Content>
+  </Playlist>
+</Metadata>

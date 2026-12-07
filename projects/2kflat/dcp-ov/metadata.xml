@@ -1,0 +1,790 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Metadata>
+  <Version>39</Version>
+  <LastWrittenBy git="fbcbfffd07">2.18.52</LastWrittenBy>
+  <Name>La Classe Américaine</Name>
+  <UseISDCFName>1</UseISDCFName>
+  <DCPContentType>FTR</DCPContentType>
+  <Container>185</Container>
+  <Resolution>2K</Resolution>
+  <J2KVideoBitRate>150000000</J2KVideoBitRate>
+  <MPEG2VideoBitRate>5000000</MPEG2VideoBitRate>
+  <VideoFrameRate>24</VideoFrameRate>
+  <AudioFrameRate>48000</AudioFrameRate>
+  <ISDCFDate>20261130</ISDCFDate>
+  <AudioChannels>8</AudioChannels>
+  <ThreeD>0</ThreeD>
+  <Sequence>0</Sequence>
+  <Interop>0</Interop>
+  <VideoEncoding>jpeg2000</VideoEncoding>
+  <LimitToSMPTEBv20>0</LimitToSMPTEBv20>
+  <Encrypted>0</Encrypted>
+  <EncryptPicture>0</EncryptPicture>
+  <EncryptSound>0</EncryptSound>
+  <EncryptText>0</EncryptText>
+  <Key>b11d631e6f79b80eb0dd4d877d6d42ab</Key>
+  <ContextID>8be86e32-8782-482f-b02d-1d12b43bd455</ContextID>
+  <ReelType>1</ReelType>
+  <ReelLength>2000000000</ReelLength>
+  <ReencodeJ2K>0</ReencodeJ2K>
+  <UserExplicitVideoFrameRate>0</UserExplicitVideoFrameRate>
+  <Marker type="FFTC">20792000</Marker>
+  <Marker type="LFTC">28524000</Marker>
+  <Marker type="FFEC">421968000</Marker>
+  <Marker type="LFEC">429808000</Marker>
+  <Marker type="FFMC">421968000</Marker>
+  <Marker type="LFMC">429808000</Marker>
+  <NameLanguage>fr</NameLanguage>
+  <TerritoryType>specific</TerritoryType>
+  <VersionNumber>4</VersionNumber>
+  <Status>final</Status>
+  <TempVersion>0</TempVersion>
+  <PreRelease>0</PreRelease>
+  <RedBand>0</RedBand>
+  <TwoDVersionOfThreeD>0</TwoDVersionOfThreeD>
+  <UserExplicitContainer>1</UserExplicitContainer>
+  <UserExplicitResolution>0</UserExplicitResolution>
+  <UserExplicitInterop>0</UserExplicitInterop>
+  <AudioLanguage>fr</AudioLanguage>
+  <Playlist>
+    <Content>
+      <Type>VideoMXF</Type>
+      <Path mtime="1796587335">..\..\..\artifacts\2kflat\005-intro.mxf</Path>
+      <Digest>c1caf9a21d23783bd9ef74375bdbb00a313990402</Digest>
+      <Position>0</Position>
+      <TrimStart>0</TrimStart>
+      <TrimEnd>0</TrimEnd>
+      <VideoFrameRate>24</VideoFrameRate>
+      <Use>1</Use>
+      <VideoLength>302</VideoLength>
+      <VideoWidth>1998</VideoWidth>
+      <VideoHeight>1080</VideoHeight>
+      <VideoFrameType>2d</VideoFrameType>
+      <SampleAspectRatio>1</SampleAspectRatio>
+      <LeftCrop>0</LeftCrop>
+      <RightCrop>0</RightCrop>
+      <TopCrop>0</TopCrop>
+      <BottomCrop>0</BottomCrop>
+      <YUV>0</YUV>
+      <VideoFadeIn>0</VideoFadeIn>
+      <VideoFadeOut>0</VideoFadeOut>
+      <Range>full</Range>
+      <PixelQuanta>
+        <X>1</X>
+        <Y>1</Y>
+      </PixelQuanta>
+      <HasAlpha>0</HasAlpha>
+    </Content>
+    <Content>
+      <Type>FFmpeg</Type>
+      <Path mtime="1796584947">..\..\..\artifacts\2kflat\audio.flac</Path>
+      <Digest>82fdb53b62f07b9893b6f47b27d6179d1845768491</Digest>
+      <Position>0</Position>
+      <TrimStart>0</TrimStart>
+      <TrimEnd>0</TrimEnd>
+      <AudioGain>0</AudioGain>
+      <AudioDelay>0</AudioDelay>
+      <AudioFadeIn>0</AudioFadeIn>
+      <AudioFadeOut>0</AudioFadeOut>
+      <AudioUseSameFadesAsVideo>0</AudioUseSameFadesAsVideo>
+      <AudioStream>
+        <Name></Name>
+        <Id>0</Id>
+        <Index>0</Index>
+        <FrameRate>48000</FrameRate>
+        <Length>214904083</Length>
+        <Mapping>
+          <InputChannels>6</InputChannels>
+          <OutputChannels>16</OutputChannels>
+          <Gain input="0" output="0">1</Gain>
+          <Gain input="0" output="1">0</Gain>
+          <Gain input="0" output="2">0</Gain>
+          <Gain input="0" output="3">0</Gain>
+          <Gain input="0" output="4">0</Gain>
+          <Gain input="0" output="5">0</Gain>
+          <Gain input="0" output="6">0</Gain>
+          <Gain input="0" output="7">0</Gain>
+          <Gain input="0" output="8">0</Gain>
+          <Gain input="0" output="9">0</Gain>
+          <Gain input="0" output="10">0</Gain>
+          <Gain input="0" output="11">0</Gain>
+          <Gain input="0" output="12">0</Gain>
+          <Gain input="0" output="13">0</Gain>
+          <Gain input="0" output="14">0</Gain>
+          <Gain input="0" output="15">0</Gain>
+          <Gain input="1" output="0">0</Gain>
+          <Gain input="1" output="1">1</Gain>
+          <Gain input="1" output="2">0</Gain>
+          <Gain input="1" output="3">0</Gain>
+          <Gain input="1" output="4">0</Gain>
+          <Gain input="1" output="5">0</Gain>
+          <Gain input="1" output="6">0</Gain>
+          <Gain input="1" output="7">0</Gain>
+          <Gain input="1" output="8">0</Gain>
+          <Gain input="1" output="9">0</Gain>
+          <Gain input="1" output="10">0</Gain>
+          <Gain input="1" output="11">0</Gain>
+          <Gain input="1" output="12">0</Gain>
+          <Gain input="1" output="13">0</Gain>
+          <Gain input="1" output="14">0</Gain>
+          <Gain input="1" output="15">0</Gain>
+          <Gain input="2" output="0">0</Gain>
+          <Gain input="2" output="1">0</Gain>
+          <Gain input="2" output="2">1</Gain>
+          <Gain input="2" output="3">0</Gain>
+          <Gain input="2" output="4">0</Gain>
+          <Gain input="2" output="5">0</Gain>
+          <Gain input="2" output="6">0</Gain>
+          <Gain input="2" output="7">0</Gain>
+          <Gain input="2" output="8">0</Gain>
+          <Gain input="2" output="9">0</Gain>
+          <Gain input="2" output="10">0</Gain>
+          <Gain input="2" output="11">0</Gain>
+          <Gain input="2" output="12">0</Gain>
+          <Gain input="2" output="13">0</Gain>
+          <Gain input="2" output="14">0</Gain>
+          <Gain input="2" output="15">0</Gain>
+          <Gain input="3" output="0">0</Gain>
+          <Gain input="3" output="1">0</Gain>
+          <Gain input="3" output="2">0</Gain>
+          <Gain input="3" output="3">1</Gain>
+          <Gain input="3" output="4">0</Gain>
+          <Gain input="3" output="5">0</Gain>
+          <Gain input="3" output="6">0</Gain>
+          <Gain input="3" output="7">0</Gain>
+          <Gain input="3" output="8">0</Gain>
+          <Gain input="3" output="9">0</Gain>
+          <Gain input="3" output="10">0</Gain>
+          <Gain input="3" output="11">0</Gain>
+          <Gain input="3" output="12">0</Gain>
+          <Gain input="3" output="13">0</Gain>
+          <Gain input="3" output="14">0</Gain>
+          <Gain input="3" output="15">0</Gain>
+          <Gain input="4" output="0">0</Gain>
+          <Gain input="4" output="1">0</Gain>
+          <Gain input="4" output="2">0</Gain>
+          <Gain input="4" output="3">0</Gain>
+          <Gain input="4" output="4">1</Gain>
+          <Gain input="4" output="5">0</Gain>
+          <Gain input="4" output="6">0</Gain>
+          <Gain input="4" output="7">0</Gain>
+          <Gain input="4" output="8">0</Gain>
+          <Gain input="4" output="9">0</Gain>
+          <Gain input="4" output="10">0</Gain>
+          <Gain input="4" output="11">0</Gain>
+          <Gain input="4" output="12">0</Gain>
+          <Gain input="4" output="13">0</Gain>
+          <Gain input="4" output="14">0</Gain>
+          <Gain input="4" output="15">0</Gain>
+          <Gain input="5" output="0">0</Gain>
+          <Gain input="5" output="1">0</Gain>
+          <Gain input="5" output="2">0</Gain>
+          <Gain input="5" output="3">0</Gain>
+          <Gain input="5" output="4">0</Gain>
+          <Gain input="5" output="5">1</Gain>
+          <Gain input="5" output="6">0</Gain>
+          <Gain input="5" output="7">0</Gain>
+          <Gain input="5" output="8">0</Gain>
+          <Gain input="5" output="9">0</Gain>
+          <Gain input="5" output="10">0</Gain>
+          <Gain input="5" output="11">0</Gain>
+          <Gain input="5" output="12">0</Gain>
+          <Gain input="5" output="13">0</Gain>
+          <Gain input="5" output="14">0</Gain>
+          <Gain input="5" output="15">0</Gain>
+        </Mapping>
+        <FirstAudio>0</FirstAudio>
+        <CodecName>flac</CodecName>
+        <BitDepth>24</BitDepth>
+      </AudioStream>
+    </Content>
+    <Content>
+      <Type>VideoMXF</Type>
+      <Path mtime="1796585552">..\..\..\artifacts\2kflat\010-boat.mxf</Path>
+      <Digest>d8ce52ee0765819b854825791c103b3a5608827678</Digest>
+      <Position>1208000</Position>
+      <TrimStart>0</TrimStart>
+      <TrimEnd>0</TrimEnd>
+      <VideoFrameRate>24</VideoFrameRate>
+      <Use>1</Use>
+      <VideoLength>4896</VideoLength>
+      <VideoWidth>1998</VideoWidth>
+      <VideoHeight>1080</VideoHeight>
+      <VideoFrameType>2d</VideoFrameType>
+      <SampleAspectRatio>1</SampleAspectRatio>
+      <LeftCrop>0</LeftCrop>
+      <RightCrop>0</RightCrop>
+      <TopCrop>0</TopCrop>
+      <BottomCrop>0</BottomCrop>
+      <YUV>0</YUV>
+      <VideoFadeIn>0</VideoFadeIn>
+      <VideoFadeOut>0</VideoFadeOut>
+      <Range>full</Range>
+      <PixelQuanta>
+        <X>1</X>
+        <Y>1</Y>
+      </PixelQuanta>
+      <HasAlpha>0</HasAlpha>
+    </Content>
+    <Content>
+      <Type>VideoMXF</Type>
+      <Path mtime="1796585566">..\..\..\artifacts\2kflat\020-opening.mxf</Path>
+      <Digest>cac7e54858876c4f73999cc412c4d81a2216080817</Digest>
+      <Position>20792000</Position>
+      <TrimStart>0</TrimStart>
+      <TrimEnd>0</TrimEnd>
+      <VideoFrameRate>24</VideoFrameRate>
+      <Use>1</Use>
+      <VideoLength>1934</VideoLength>
+      <VideoWidth>1998</VideoWidth>
+      <VideoHeight>1080</VideoHeight>
+      <VideoFrameType>2d</VideoFrameType>
+      <SampleAspectRatio>1</SampleAspectRatio>
+      <LeftCrop>0</LeftCrop>
+      <RightCrop>0</RightCrop>
+      <TopCrop>0</TopCrop>
+      <BottomCrop>0</BottomCrop>
+      <YUV>0</YUV>
+      <VideoFadeIn>0</VideoFadeIn>
+      <VideoFadeOut>0</VideoFadeOut>
+      <Range>full</Range>
+      <PixelQuanta>
+        <X>1</X>
+        <Y>1</Y>
+      </PixelQuanta>
+      <HasAlpha>0</HasAlpha>
+    </Content>
+    <Content>
+      <Type>VideoMXF</Type>
+      <Path mtime="1796585596">..\..\..\artifacts\2kflat\030-meeting.mxf</Path>
+      <Digest>9b672019322b2e2c56f85e088d042c0e4778189823</Digest>
+      <Position>28528000</Position>
+      <TrimStart>0</TrimStart>
+      <TrimEnd>0</TrimEnd>
+      <VideoFrameRate>24</VideoFrameRate>
+      <Use>1</Use>
+      <VideoLength>4170</VideoLength>
+      <VideoWidth>1998</VideoWidth>
+      <VideoHeight>1080</VideoHeight>
+      <VideoFrameType>2d</VideoFrameType>
+      <SampleAspectRatio>1</SampleAspectRatio>
+      <LeftCrop>0</LeftCrop>
+      <RightCrop>0</RightCrop>
+      <TopCrop>0</TopCrop>
+      <BottomCrop>0</BottomCrop>
+      <YUV>0</YUV>
+      <VideoFadeIn>0</VideoFadeIn>
+      <VideoFadeOut>0</VideoFadeOut>
+      <Range>full</Range>
+      <PixelQuanta>
+        <X>1</X>
+        <Y>1</Y>
+      </PixelQuanta>
+      <HasAlpha>0</HasAlpha>
+    </Content>
+    <Content>
+      <Type>VideoMXF</Type>
+      <Path mtime="1796585638">..\..\..\artifacts\2kflat\040-hugues.mxf</Path>
+      <Digest>33e45e3919f624fc376026d73add629f6404305024</Digest>
+      <Position>45208000</Position>
+      <TrimStart>0</TrimStart>
+      <TrimEnd>0</TrimEnd>
+      <VideoFrameRate>24</VideoFrameRate>
+      <Use>1</Use>
+      <VideoLength>5651</VideoLength>
+      <VideoWidth>1998</VideoWidth>
+      <VideoHeight>1080</VideoHeight>
+      <VideoFrameType>2d</VideoFrameType>
+      <SampleAspectRatio>1</SampleAspectRatio>
+      <LeftCrop>0</LeftCrop>
+      <RightCrop>0</RightCrop>
+      <TopCrop>0</TopCrop>
+      <BottomCrop>0</BottomCrop>
+      <YUV>0</YUV>
+      <VideoFadeIn>0</VideoFadeIn>
+      <VideoFadeOut>0</VideoFadeOut>
+      <Range>full</Range>
+      <PixelQuanta>
+        <X>1</X>
+        <Y>1</Y>
+      </PixelQuanta>
+      <HasAlpha>0</HasAlpha>
+    </Content>
+    <Content>
+      <Type>VideoMXF</Type>
+      <Path mtime="1796585658">..\..\..\artifacts\2kflat\045-indien.mxf</Path>
+      <Digest>d260191e801414e024ebc77e05b3beef3141108320</Digest>
+      <Position>67812000</Position>
+      <TrimStart>0</TrimStart>
+      <TrimEnd>0</TrimEnd>
+      <VideoFrameRate>24</VideoFrameRate>
+      <Use>1</Use>
+      <VideoLength>2782</VideoLength>
+      <VideoWidth>1998</VideoWidth>
+      <VideoHeight>1080</VideoHeight>
+      <VideoFrameType>2d</VideoFrameType>
+      <SampleAspectRatio>1</SampleAspectRatio>
+      <LeftCrop>0</LeftCrop>
+      <RightCrop>0</RightCrop>
+      <TopCrop>0</TopCrop>
+      <BottomCrop>0</BottomCrop>
+      <YUV>0</YUV>
+      <VideoFadeIn>0</VideoFadeIn>
+      <VideoFadeOut>0</VideoFadeOut>
+      <Range>full</Range>
+      <PixelQuanta>
+        <X>1</X>
+        <Y>1</Y>
+      </PixelQuanta>
+      <HasAlpha>0</HasAlpha>
+    </Content>
+    <Content>
+      <Type>VideoMXF</Type>
+      <Path mtime="1796585718">..\..\..\artifacts\2kflat\050-jacques.mxf</Path>
+      <Digest>3bc95cd45608dab4207b52cb4cfcc8b910023850828</Digest>
+      <Position>78940000</Position>
+      <TrimStart>0</TrimStart>
+      <TrimEnd>0</TrimEnd>
+      <VideoFrameRate>24</VideoFrameRate>
+      <Use>1</Use>
+      <VideoLength>8748</VideoLength>
+      <VideoWidth>1998</VideoWidth>
+      <VideoHeight>1080</VideoHeight>
+      <VideoFrameType>2d</VideoFrameType>
+      <SampleAspectRatio>1</SampleAspectRatio>
+      <LeftCrop>0</LeftCrop>
+      <RightCrop>0</RightCrop>
+      <TopCrop>0</TopCrop>
+      <BottomCrop>0</BottomCrop>
+      <YUV>0</YUV>
+      <VideoFadeIn>0</VideoFadeIn>
+      <VideoFadeOut>0</VideoFadeOut>
+      <Range>full</Range>
+      <PixelQuanta>
+        <X>1</X>
+        <Y>1</Y>
+      </PixelQuanta>
+      <HasAlpha>0</HasAlpha>
+    </Content>
+    <Content>
+      <Type>VideoMXF</Type>
+      <Path mtime="1796585752">..\..\..\artifacts\2kflat\055-standoff.mxf</Path>
+      <Digest>4e1cc347829dc73a67d5deb53447dcc45636423524</Digest>
+      <Position>113932000</Position>
+      <TrimStart>0</TrimStart>
+      <TrimEnd>0</TrimEnd>
+      <VideoFrameRate>24</VideoFrameRate>
+      <Use>1</Use>
+      <VideoLength>4919</VideoLength>
+      <VideoWidth>1998</VideoWidth>
+      <VideoHeight>1080</VideoHeight>
+      <VideoFrameType>2d</VideoFrameType>
+      <SampleAspectRatio>1</SampleAspectRatio>
+      <LeftCrop>0</LeftCrop>
+      <RightCrop>0</RightCrop>
+      <TopCrop>0</TopCrop>
+      <BottomCrop>0</BottomCrop>
+      <YUV>0</YUV>
+      <VideoFadeIn>0</VideoFadeIn>
+      <VideoFadeOut>0</VideoFadeOut>
+      <Range>full</Range>
+      <PixelQuanta>
+        <X>1</X>
+        <Y>1</Y>
+      </PixelQuanta>
+      <HasAlpha>0</HasAlpha>
+    </Content>
+    <Content>
+      <Type>VideoMXF</Type>
+      <Path mtime="1796585815">..\..\..\artifacts\2kflat\060-dino.mxf</Path>
+      <Digest>dfff7f124064b8ed444b1b20c86841099893832684</Digest>
+      <Position>133608000</Position>
+      <TrimStart>0</TrimStart>
+      <TrimEnd>0</TrimEnd>
+      <VideoFrameRate>24</VideoFrameRate>
+      <Use>1</Use>
+      <VideoLength>8669</VideoLength>
+      <VideoWidth>1998</VideoWidth>
+      <VideoHeight>1080</VideoHeight>
+      <VideoFrameType>2d</VideoFrameType>
+      <SampleAspectRatio>1</SampleAspectRatio>
+      <LeftCrop>0</LeftCrop>
+      <RightCrop>0</RightCrop>
+      <TopCrop>0</TopCrop>
+      <BottomCrop>0</BottomCrop>
+      <YUV>0</YUV>
+      <VideoFadeIn>0</VideoFadeIn>
+      <VideoFadeOut>0</VideoFadeOut>
+      <Range>full</Range>
+      <PixelQuanta>
+        <X>1</X>
+        <Y>1</Y>
+      </PixelQuanta>
+      <HasAlpha>0</HasAlpha>
+    </Content>
+    <Content>
+      <Type>VideoMXF</Type>
+      <Path mtime="1796585844">..\..\..\artifacts\2kflat\065-letter.mxf</Path>
+      <Digest>231a56a8626b6c8b2080ee48397d7d234760590922</Digest>
+      <Position>168284000</Position>
+      <TrimStart>0</TrimStart>
+      <TrimEnd>0</TrimEnd>
+      <VideoFrameRate>24</VideoFrameRate>
+      <Use>1</Use>
+      <VideoLength>4511</VideoLength>
+      <VideoWidth>1998</VideoWidth>
+      <VideoHeight>1080</VideoHeight>
+      <VideoFrameType>2d</VideoFrameType>
+      <SampleAspectRatio>1</SampleAspectRatio>
+      <LeftCrop>0</LeftCrop>
+      <RightCrop>0</RightCrop>
+      <TopCrop>0</TopCrop>
+      <BottomCrop>0</BottomCrop>
+      <YUV>0</YUV>
+      <VideoFadeIn>0</VideoFadeIn>
+      <VideoFadeOut>0</VideoFadeOut>
+      <Range>full</Range>
+      <PixelQuanta>
+        <X>1</X>
+        <Y>1</Y>
+      </PixelQuanta>
+      <HasAlpha>0</HasAlpha>
+    </Content>
+    <Content>
+      <Type>VideoMXF</Type>
+      <Path mtime="1796585865">..\..\..\artifacts\2kflat\070-waters.mxf</Path>
+      <Digest>0b391db2a05dc7c7711cca629ccb76963479925345</Digest>
+      <Position>186328000</Position>
+      <TrimStart>0</TrimStart>
+      <TrimEnd>0</TrimEnd>
+      <VideoFrameRate>24</VideoFrameRate>
+      <Use>1</Use>
+      <VideoLength>3037</VideoLength>
+      <VideoWidth>1998</VideoWidth>
+      <VideoHeight>1080</VideoHeight>
+      <VideoFrameType>2d</VideoFrameType>
+      <SampleAspectRatio>1</SampleAspectRatio>
+      <LeftCrop>0</LeftCrop>
+      <RightCrop>0</RightCrop>
+      <TopCrop>0</TopCrop>
+      <BottomCrop>0</BottomCrop>
+      <YUV>0</YUV>
+      <VideoFadeIn>0</VideoFadeIn>
+      <VideoFadeOut>0</VideoFadeOut>
+      <Range>full</Range>
+      <PixelQuanta>
+        <X>1</X>
+        <Y>1</Y>
+      </PixelQuanta>
+      <HasAlpha>0</HasAlpha>
+    </Content>
+    <Content>
+      <Type>VideoMXF</Type>
+      <Path mtime="1796585909">..\..\..\artifacts\2kflat\080-jose.mxf</Path>
+      <Digest>8876ebd84e6480896556bda2c6b1a7807515605901</Digest>
+      <Position>198476000</Position>
+      <TrimStart>0</TrimStart>
+      <TrimEnd>0</TrimEnd>
+      <VideoFrameRate>24</VideoFrameRate>
+      <Use>1</Use>
+      <VideoLength>6559</VideoLength>
+      <VideoWidth>1998</VideoWidth>
+      <VideoHeight>1080</VideoHeight>
+      <VideoFrameType>2d</VideoFrameType>
+      <SampleAspectRatio>1</SampleAspectRatio>
+      <LeftCrop>0</LeftCrop>
+      <RightCrop>0</RightCrop>
+      <TopCrop>0</TopCrop>
+      <BottomCrop>0</BottomCrop>
+      <YUV>0</YUV>
+      <VideoFadeIn>0</VideoFadeIn>
+      <VideoFadeOut>0</VideoFadeOut>
+      <Range>full</Range>
+      <PixelQuanta>
+        <X>1</X>
+        <Y>1</Y>
+      </PixelQuanta>
+      <HasAlpha>0</HasAlpha>
+    </Content>
+    <Content>
+      <Type>VideoMXF</Type>
+      <Path mtime="1796585951">..\..\..\artifacts\2kflat\090-frederic.mxf</Path>
+      <Digest>0ae7f6c0bf7475da1426964ad15f89207169166402</Digest>
+      <Position>224712000</Position>
+      <TrimStart>0</TrimStart>
+      <TrimEnd>0</TrimEnd>
+      <VideoFrameRate>24</VideoFrameRate>
+      <Use>1</Use>
+      <VideoLength>6415</VideoLength>
+      <VideoWidth>1998</VideoWidth>
+      <VideoHeight>1080</VideoHeight>
+      <VideoFrameType>2d</VideoFrameType>
+      <SampleAspectRatio>1</SampleAspectRatio>
+      <LeftCrop>0</LeftCrop>
+      <RightCrop>0</RightCrop>
+      <TopCrop>0</TopCrop>
+      <BottomCrop>0</BottomCrop>
+      <YUV>0</YUV>
+      <VideoFadeIn>0</VideoFadeIn>
+      <VideoFadeOut>0</VideoFadeOut>
+      <Range>full</Range>
+      <PixelQuanta>
+        <X>1</X>
+        <Y>1</Y>
+      </PixelQuanta>
+      <HasAlpha>0</HasAlpha>
+    </Content>
+    <Content>
+      <Type>VideoMXF</Type>
+      <Path mtime="1796585984">..\..\..\artifacts\2kflat\100-jacqueline.mxf</Path>
+      <Digest>50c89f1b5cb015bde2268e289b8707ad5435824521</Digest>
+      <Position>250372000</Position>
+      <TrimStart>0</TrimStart>
+      <TrimEnd>0</TrimEnd>
+      <VideoFrameRate>24</VideoFrameRate>
+      <Use>1</Use>
+      <VideoLength>4826</VideoLength>
+      <VideoWidth>1998</VideoWidth>
+      <VideoHeight>1080</VideoHeight>
+      <VideoFrameType>2d</VideoFrameType>
+      <SampleAspectRatio>1</SampleAspectRatio>
+      <LeftCrop>0</LeftCrop>
+      <RightCrop>0</RightCrop>
+      <TopCrop>0</TopCrop>
+      <BottomCrop>0</BottomCrop>
+      <YUV>0</YUV>
+      <VideoFadeIn>0</VideoFadeIn>
+      <VideoFadeOut>0</VideoFadeOut>
+      <Range>full</Range>
+      <PixelQuanta>
+        <X>1</X>
+        <Y>1</Y>
+      </PixelQuanta>
+      <HasAlpha>0</HasAlpha>
+    </Content>
+    <Content>
+      <Type>VideoMXF</Type>
+      <Path mtime="1796586035">..\..\..\artifacts\2kflat\110-actor.mxf</Path>
+      <Digest>5e473e6fae5fd65324fbbfb88b4b35298616625612</Digest>
+      <Position>269676000</Position>
+      <TrimStart>0</TrimStart>
+      <TrimEnd>0</TrimEnd>
+      <VideoFrameRate>24</VideoFrameRate>
+      <Use>1</Use>
+      <VideoLength>7601</VideoLength>
+      <VideoWidth>1998</VideoWidth>
+      <VideoHeight>1080</VideoHeight>
+      <VideoFrameType>2d</VideoFrameType>
+      <SampleAspectRatio>1</SampleAspectRatio>
+      <LeftCrop>0</LeftCrop>
+      <RightCrop>0</RightCrop>
+      <TopCrop>0</TopCrop>
+      <BottomCrop>0</BottomCrop>
+      <YUV>0</YUV>
+      <VideoFadeIn>0</VideoFadeIn>
+      <VideoFadeOut>0</VideoFadeOut>
+      <Range>full</Range>
+      <PixelQuanta>
+        <X>1</X>
+        <Y>1</Y>
+      </PixelQuanta>
+      <HasAlpha>0</HasAlpha>
+    </Content>
+    <Content>
+      <Type>VideoMXF</Type>
+      <Path mtime="1796586060">..\..\..\artifacts\2kflat\120-yves.mxf</Path>
+      <Digest>d29ab1ee5f9162de5d8c4a01afa774194088896397</Digest>
+      <Position>300080000</Position>
+      <TrimStart>0</TrimStart>
+      <TrimEnd>0</TrimEnd>
+      <VideoFrameRate>24</VideoFrameRate>
+      <Use>1</Use>
+      <VideoLength>3729</VideoLength>
+      <VideoWidth>1998</VideoWidth>
+      <VideoHeight>1080</VideoHeight>
+      <VideoFrameType>2d</VideoFrameType>
+      <SampleAspectRatio>1</SampleAspectRatio>
+      <LeftCrop>0</LeftCrop>
+      <RightCrop>0</RightCrop>
+      <TopCrop>0</TopCrop>
+      <BottomCrop>0</BottomCrop>
+      <YUV>0</YUV>
+      <VideoFadeIn>0</VideoFadeIn>
+      <VideoFadeOut>0</VideoFadeOut>
+      <Range>full</Range>
+      <PixelQuanta>
+        <X>1</X>
+        <Y>1</Y>
+      </PixelQuanta>
+      <HasAlpha>0</HasAlpha>
+    </Content>
+    <Content>
+      <Type>VideoMXF</Type>
+      <Path mtime="1796586100">..\..\..\artifacts\2kflat\125-hammond.mxf</Path>
+      <Digest>7d596cb4d517a17f0bd2efe9793a81866661409116</Digest>
+      <Position>314996000</Position>
+      <TrimStart>0</TrimStart>
+      <TrimEnd>0</TrimEnd>
+      <VideoFrameRate>24</VideoFrameRate>
+      <Use>1</Use>
+      <VideoLength>5933</VideoLength>
+      <VideoWidth>1998</VideoWidth>
+      <VideoHeight>1080</VideoHeight>
+      <VideoFrameType>2d</VideoFrameType>
+      <SampleAspectRatio>1</SampleAspectRatio>
+      <LeftCrop>0</LeftCrop>
+      <RightCrop>0</RightCrop>
+      <TopCrop>0</TopCrop>
+      <BottomCrop>0</BottomCrop>
+      <YUV>0</YUV>
+      <VideoFadeIn>0</VideoFadeIn>
+      <VideoFadeOut>0</VideoFadeOut>
+      <Range>full</Range>
+      <PixelQuanta>
+        <X>1</X>
+        <Y>1</Y>
+      </PixelQuanta>
+      <HasAlpha>0</HasAlpha>
+    </Content>
+    <Content>
+      <Type>VideoMXF</Type>
+      <Path mtime="1796586138">..\..\..\artifacts\2kflat\130-christelle.mxf</Path>
+      <Digest>3cc6e9529fe8c019320a8c63644ab13b6316302435</Digest>
+      <Position>338728000</Position>
+      <TrimStart>0</TrimStart>
+      <TrimEnd>0</TrimEnd>
+      <VideoFrameRate>24</VideoFrameRate>
+      <Use>1</Use>
+      <VideoLength>5525</VideoLength>
+      <VideoWidth>1998</VideoWidth>
+      <VideoHeight>1080</VideoHeight>
+      <VideoFrameType>2d</VideoFrameType>
+      <SampleAspectRatio>1</SampleAspectRatio>
+      <LeftCrop>0</LeftCrop>
+      <RightCrop>0</RightCrop>
+      <TopCrop>0</TopCrop>
+      <BottomCrop>0</BottomCrop>
+      <YUV>0</YUV>
+      <VideoFadeIn>0</VideoFadeIn>
+      <VideoFadeOut>0</VideoFadeOut>
+      <Range>full</Range>
+      <PixelQuanta>
+        <X>1</X>
+        <Y>1</Y>
+      </PixelQuanta>
+      <HasAlpha>0</HasAlpha>
+    </Content>
+    <Content>
+      <Type>VideoMXF</Type>
+      <Path mtime="1796586175">..\..\..\artifacts\2kflat\140-alive.mxf</Path>
+      <Digest>9c1323441094d471ae3bca5d0273cbbd6132593385</Digest>
+      <Position>360828000</Position>
+      <TrimStart>0</TrimStart>
+      <TrimEnd>0</TrimEnd>
+      <VideoFrameRate>24</VideoFrameRate>
+      <Use>1</Use>
+      <VideoLength>5352</VideoLength>
+      <VideoWidth>1998</VideoWidth>
+      <VideoHeight>1080</VideoHeight>
+      <VideoFrameType>2d</VideoFrameType>
+      <SampleAspectRatio>1</SampleAspectRatio>
+      <LeftCrop>0</LeftCrop>
+      <RightCrop>0</RightCrop>
+      <TopCrop>0</TopCrop>
+      <BottomCrop>0</BottomCrop>
+      <YUV>0</YUV>
+      <VideoFadeIn>0</VideoFadeIn>
+      <VideoFadeOut>0</VideoFadeOut>
+      <Range>full</Range>
+      <PixelQuanta>
+        <X>1</X>
+        <Y>1</Y>
+      </PixelQuanta>
+      <HasAlpha>0</HasAlpha>
+    </Content>
+    <Content>
+      <Type>VideoMXF</Type>
+      <Path mtime="1796586202">..\..\..\artifacts\2kflat\145-huggy.mxf</Path>
+      <Digest>789b3e885da927034bdd1e6004b9423f4526236437</Digest>
+      <Position>382236000</Position>
+      <TrimStart>0</TrimStart>
+      <TrimEnd>0</TrimEnd>
+      <VideoFrameRate>24</VideoFrameRate>
+      <Use>1</Use>
+      <VideoLength>3954</VideoLength>
+      <VideoWidth>1998</VideoWidth>
+      <VideoHeight>1080</VideoHeight>
+      <VideoFrameType>2d</VideoFrameType>
+      <SampleAspectRatio>1</SampleAspectRatio>
+      <LeftCrop>0</LeftCrop>
+      <RightCrop>0</RightCrop>
+      <TopCrop>0</TopCrop>
+      <BottomCrop>0</BottomCrop>
+      <YUV>0</YUV>
+      <VideoFadeIn>0</VideoFadeIn>
+      <VideoFadeOut>0</VideoFadeOut>
+      <Range>full</Range>
+      <PixelQuanta>
+        <X>1</X>
+        <Y>1</Y>
+      </PixelQuanta>
+      <HasAlpha>0</HasAlpha>
+    </Content>
+    <Content>
+      <Type>VideoMXF</Type>
+      <Path mtime="1796586243">..\..\..\artifacts\2kflat\150-ending.mxf</Path>
+      <Digest>ba2c9339b404bab2a0515ed166575b3e6848380253</Digest>
+      <Position>398052000</Position>
+      <TrimStart>0</TrimStart>
+      <TrimEnd>0</TrimEnd>
+      <VideoFrameRate>24</VideoFrameRate>
+      <Use>1</Use>
+      <VideoLength>5979</VideoLength>
+      <VideoWidth>1998</VideoWidth>
+      <VideoHeight>1080</VideoHeight>
+      <VideoFrameType>2d</VideoFrameType>
+      <SampleAspectRatio>1</SampleAspectRatio>
+      <LeftCrop>0</LeftCrop>
+      <RightCrop>0</RightCrop>
+      <TopCrop>0</TopCrop>
+      <BottomCrop>0</BottomCrop>
+      <YUV>0</YUV>
+      <VideoFadeIn>0</VideoFadeIn>
+      <VideoFadeOut>0</VideoFadeOut>
+      <Range>full</Range>
+      <PixelQuanta>
+        <X>1</X>
+        <Y>1</Y>
+      </PixelQuanta>
+      <HasAlpha>0</HasAlpha>
+    </Content>
+    <Content>
+      <Type>VideoMXF</Type>
+      <Path mtime="1796600239">..\..\..\artifacts\2kflat\160-credits.mxf</Path>
+      <Digest>1bfa64e084b4e652c5ebf4a52f73585e790668027</Digest>
+      <Position>421968000</Position>
+      <TrimStart>0</TrimStart>
+      <TrimEnd>0</TrimEnd>
+      <VideoFrameRate>24</VideoFrameRate>
+      <Use>1</Use>
+      <VideoLength>1961</VideoLength>
+      <VideoWidth>1998</VideoWidth>
+      <VideoHeight>1080</VideoHeight>
+      <VideoFrameType>2d</VideoFrameType>
+      <SampleAspectRatio>1</SampleAspectRatio>
+      <LeftCrop>0</LeftCrop>
+      <RightCrop>0</RightCrop>
+      <TopCrop>0</TopCrop>
+      <BottomCrop>0</BottomCrop>
+      <YUV>0</YUV>
+      <VideoFadeIn>0</VideoFadeIn>
+      <VideoFadeOut>0</VideoFadeOut>
+      <Range>full</Range>
+      <PixelQuanta>
+        <X>1</X>
+        <Y>1</Y>
+      </PixelQuanta>
+      <HasAlpha>0</HasAlpha>
+    </Content>
+  </Playlist>
+</Metadata>

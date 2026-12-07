@@ -34,8 +34,8 @@
        id="linearGradient8"
        inkscape:collect="always">
       <stop
-         style="stop-color:#211e5b;stop-opacity:1;"
-         offset="0.31712061"
+         style="stop-color:#120f3b;stop-opacity:1;"
+         offset="0.19597989"
          id="stop8" />
       <stop
          style="stop-color:#000000;stop-opacity:0;"
@@ -51,11 +51,11 @@
        fx="909.25461"
        fy="319.77023"
        r="456.98288"
-       gradientTransform="matrix(2.1007351,0,0,1.1816635,-950.10312,22.13917)"
+       gradientTransform="matrix(2.1007351,0,0,1.1816635,-950.10312,-977.86083)"
        gradientUnits="userSpaceOnUse" />
   </defs>
   <sodipodi:namedview
-     inkscape:cy="557"
+     inkscape:cy="555"
      inkscape:cx="1005"
      inkscape:zoom="0.5"
      inkscape:window-height="1701"
@@ -75,8 +75,9 @@
      inkscape:showpageshadow="2"
      inkscape:pagecheckerboard="0"
      inkscape:deskcolor="#d1d1d1"
-     inkscape:window-maximized="0"
-     showguides="true">
+     inkscape:window-maximized="1"
+     showguides="true"
+     showgrid="false">
     <sodipodi:guide
        position="120,800"
        orientation="-1,0"
@@ -116,7 +117,7 @@
        width="1920"
        height="1080"
        x="0"
-       y="-140" />
+       y="-1140" />
     <g
        id="g1"
        transform="matrix(0.74273815,0,0,0.74273815,247.19722,47.684904)"
@@ -137,7 +138,7 @@
            sodipodi:role="line"
            id="tspan42"
            x="1071.7803"
-           y="247.89859">indignes aujourd’hui comme à l'époque de sa création.</tspan></text>
+           y="247.89859">indignes à l'époque de sa création, et qui le sont encore aujourd’hui.</tspan></text>
       <text
          xml:space="preserve"
          style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:42.6667px;line-height:1.25;font-family:Optima;text-align:center;writing-mode:lr-tb;text-anchor:middle;display:inline;fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:1.77778pt;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
@@ -149,7 +150,7 @@
            sodipodi:role="line"
            x="1071.7803"
            y="319.79721"
-           id="tspan2">Les dialogues sont diffusés dans leur version d’origine, mais ils ne</tspan><tspan
+           id="tspan2">Les dialogues sont présentés dans leur version d’origine, mais ils ne</tspan><tspan
            style="font-size:42.6667px;line-height:1.25;stroke-width:1.77778pt"
            sodipodi:role="line"
            x="1078.5216"

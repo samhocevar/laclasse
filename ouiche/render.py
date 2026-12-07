@@ -528,6 +528,14 @@ class Frame:
             np_rng = np.random.default_rng(self.n)
 
             if svg := c.get('svg'):
+                # TEMP test code
+                if False:
+                    from wand.image import Image
+                    with Image(filename=DATA_ROOT / svg, resolution=300) as img:
+                        img.depth = 16
+                        pixels = img.export_pixels(channel_map='RGB', storage='short')
+                        arr = np.asarray(pixels, dtype=np.uint16).reshape((img.height, img.width, 3))
+
                 scrolling = c.get('scrolling', 0)
                 tree = ET.parse(DATA_ROOT / svg)
                 root = tree.getroot()
@@ -622,6 +630,11 @@ class Frame:
                     # Play with brightness
                     if np_rng.uniform(0, 10) < 1.0:
                         opacity *= np_rng.uniform(0.8, 1.0)
+
+                else:
+                    src[...,:3] += np_rng.normal(0, 0.003, src[...,:3].shape).astype(float)
+                    src[...,:3] = cv2.blur(src[...,:3], (3, 3))
+                    #src[...,:3] += np_rng.normal(0, 0.015, src[...,:3].shape).astype(float)
 
                 if motion_blur > 0:
                     src = cv2.blur(src, (1, 1 + motion_blur))
@@ -745,7 +758,7 @@ class Frame:
             src, filename = self.load_image(clip_movie, clip_segment, src_offset)
 
             if src is None:
-                errors.append(f'cannot find image {src_offset:+d} for {clip_movie}/{clip_segment} in {', '.join(SEARCH_ROOTS)}')
+                errors.append(f'cannot find image {src_offset:+d} for {clip_movie}/{clip_segment} in {', '.join(map(str, SEARCH_ROOTS))}')
                 continue
 
             if 'woodpanel' in transforms:

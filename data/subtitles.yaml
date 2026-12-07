@@ -64,12 +64,17 @@ subtitles:
 
   # Though “cylcing” was proposed, I thought the joke worked slightly
   # better with “cyclign”.
-  # XXX: For now this subtitle is disabled, because we are able to generate a
-  # version of the movie where the title screen is translated.
-#- start: "000144"
-#  end:   "000295" # 152 frames
-#  style: italics
-#  en: "Warning: this flim is not a flim about\ncyclign. Thank you for your understanding."
+- start: "000130"
+  end:   "000220" # 91 frames
+  style: italics
+  en: "Warning: this flim is not a flim about cyclign."
+
+  # The subtitle is purposedly on a single line because there is not a lot of space
+  # at the bottom of this specific screen.
+- start: "000222"
+  end:   "000295" # 74 frames
+  style: italics
+  en: "Thank you for your understanding."
 
   # I decided against finding a joke here. It’s the accent that does it.
 - start: "000318"

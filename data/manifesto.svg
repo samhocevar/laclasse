@@ -34,8 +34,8 @@
        id="linearGradient8"
        inkscape:collect="always">
       <stop
-         style="stop-color:#381a1a;stop-opacity:1;"
-         offset="0.31712061"
+         style="stop-color:#211111;stop-opacity:1;"
+         offset="0.19149247"
          id="stop8" />
       <stop
          style="stop-color:#000000;stop-opacity:0;"
@@ -51,12 +51,12 @@
        fx="909.25461"
        fy="319.77023"
        r="456.98288"
-       gradientTransform="matrix(2.1007351,0,0,1.1816635,-950.10312,22.13917)"
+       gradientTransform="matrix(2.1007351,0,0,1.1816635,-950.10312,-977.86083)"
        gradientUnits="userSpaceOnUse" />
   </defs>
   <sodipodi:namedview
      inkscape:cy="557"
-     inkscape:cx="1005"
+     inkscape:cx="1006"
      inkscape:zoom="0.5"
      inkscape:window-height="1701"
      inkscape:window-width="2675"
@@ -69,8 +69,8 @@
      bordercolor="#666666"
      pagecolor="#ffffff"
      id="base"
-     inkscape:window-x="789"
-     inkscape:window-y="109"
+     inkscape:window-x="434"
+     inkscape:window-y="237"
      inkscape:current-layer="layer1"
      inkscape:showpageshadow="2"
      inkscape:pagecheckerboard="0"
@@ -116,9 +116,10 @@
        width="1920"
        height="1080"
        x="0"
-       y="-140" />
+       y="-1140" />
     <g
-       id="g14">
+       id="g14"
+       transform="translate(0,53.749919)">
       <text
          xml:space="preserve"
          style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:31.6902px;line-height:1.25;font-family:Optima;text-align:center;writing-mode:lr-tb;text-anchor:middle;display:inline;fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:1.32043pt;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
@@ -145,7 +146,8 @@
            id="tspan13">Let us respect human craft, support jobs in industries that suffer, and protect our planet.</tspan></text>
     </g>
     <g
-       id="g15">
+       id="g15"
+       transform="translate(0,-6.250081)">
       <text
          xml:space="preserve"
          style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:31.6902px;line-height:1.25;font-family:Optima;text-align:center;writing-mode:lr-tb;text-anchor:middle;display:inline;fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:1.32043pt;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
@@ -169,7 +171,12 @@
            sodipodi:role="line"
            x="1072.4001"
            y="298.07071"
-           id="tspan11">Respectons la créativité humaine, préservons les emplois et notre planète.</tspan></text>
+           id="tspan11">Respectons la créativité humaine, soutenons les emplois</tspan><tspan
+           style="font-size:31.6902px;line-height:1.25;stroke-width:1.32043pt"
+           sodipodi:role="line"
+           x="1072.4001"
+           y="337.68347"
+           id="tspan1">des indutries menacées, et préservons notre planète.</tspan></text>
     </g>
   </g>
 </svg>

@@ -1,0 +1,6 @@
+
+project:
+  name: 2kflat
+  container: [1998, 1080]
+  ratio: 2.10
+  subtitles: en

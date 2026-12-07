@@ -1,3 +1,9 @@
+# Our data
+sources
+clips
+render
+artifacts
+
 # Python packaging artifacts
 __pycache__
 *.egg-info
@@ -9,6 +15,7 @@ projects/**/*.dcpdig
 projects/**/analysis
 projects/**/assets.xml
 projects/**/backtrace.txt
+projects/**/COVER_SHEET.txt
 projects/**/ffprobe.log
 projects/**/hints/
 projects/**/info/
