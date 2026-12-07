@@ -36,7 +36,7 @@
   <Marker type="LFMC">429808000</Marker>
   <NameLanguage>fr</NameLanguage>
   <TerritoryType>specific</TerritoryType>
-  <VersionNumber>4</VersionNumber>
+  <VersionNumber>5</VersionNumber>
   <Status>final</Status>
   <TempVersion>0</TempVersion>
   <PreRelease>0</PreRelease>
@@ -77,8 +77,8 @@
     </Content>
     <Content>
       <Type>FFmpeg</Type>
-      <Path mtime="1796576050">..\..\..\artifacts\grandrex\audio.flac</Path>
-      <Digest>82fdb53b62f07b9893b6f47b27d6179d1845768491</Digest>
+      <Path mtime="1796647990">..\..\..\artifacts\grandrex\audio5.1.flac</Path>
+      <Digest>f20cd5e10c3a280852f0a47bbf61aef61260651006</Digest>
       <Position>0</Position>
       <TrimStart>0</TrimStart>
       <TrimEnd>0</TrimEnd>
@@ -340,8 +340,8 @@
     </Content>
     <Content>
       <Type>VideoMXF</Type>
-      <Path mtime="1796583342">..\..\..\artifacts\grandrex\050-jacques.mxf</Path>
-      <Digest>01ff2af78619301f327ffe1b0182528910023846098</Digest>
+      <Path mtime="1796643441">..\..\..\artifacts\grandrex\050-jacques.mxf</Path>
+      <Digest>51e4c0e4adc39f405c89fc0624d4be9510023866858</Digest>
       <Position>78940000</Position>
       <TrimStart>0</TrimStart>
       <TrimEnd>0</TrimEnd>

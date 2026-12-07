@@ -1,0 +1,500 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Metadata>
+  <Version>39</Version>
+  <LastWrittenBy git="fbcbfffd07">2.18.52</LastWrittenBy>
+  <Name>LaClasse-GdRex_FTR-5_F_FR-EN_20_2K_20261207_SMPTE_VF</Name>
+  <UseISDCFName>0</UseISDCFName>
+  <DCPContentType>FTR</DCPContentType>
+  <Container>185</Container>
+  <Resolution>2K</Resolution>
+  <J2KVideoBitRate>150000000</J2KVideoBitRate>
+  <MPEG2VideoBitRate>5000000</MPEG2VideoBitRate>
+  <VideoFrameRate>24</VideoFrameRate>
+  <AudioFrameRate>48000</AudioFrameRate>
+  <ISDCFDate>20261207</ISDCFDate>
+  <AudioChannels>8</AudioChannels>
+  <ThreeD>0</ThreeD>
+  <Sequence>0</Sequence>
+  <Interop>0</Interop>
+  <VideoEncoding>jpeg2000</VideoEncoding>
+  <LimitToSMPTEBv20>0</LimitToSMPTEBv20>
+  <Encrypted>0</Encrypted>
+  <EncryptPicture>0</EncryptPicture>
+  <EncryptSound>0</EncryptSound>
+  <EncryptText>0</EncryptText>
+  <Key>5705c3090358a50493556cea42ab4b1a</Key>
+  <ContextID>e67d1f3f-d79c-4bad-8a16-d4db5efeabd5</ContextID>
+  <ReelType>1</ReelType>
+  <ReelLength>2000000000</ReelLength>
+  <ReencodeJ2K>0</ReencodeJ2K>
+  <UserExplicitVideoFrameRate>0</UserExplicitVideoFrameRate>
+  <Marker type="FFOC">4000</Marker>
+  <Marker type="LFOC">429808000</Marker>
+  <Marker type="FFTC">24044000</Marker>
+  <Marker type="LFTC">31776000</Marker>
+  <Marker type="FFEC">425220000</Marker>
+  <Marker type="LFEC">433060000</Marker>
+  <Marker type="FFMC">425220000</Marker>
+  <Marker type="LFMC">433060000</Marker>
+  <ContentVersion>1</ContentVersion>
+  <NameLanguage>fr</NameLanguage>
+  <TerritoryType>specific</TerritoryType>
+  <VersionNumber>5</VersionNumber>
+  <Status>temp</Status>
+  <TempVersion>0</TempVersion>
+  <PreRelease>0</PreRelease>
+  <RedBand>0</RedBand>
+  <TwoDVersionOfThreeD>0</TwoDVersionOfThreeD>
+  <UserExplicitContainer>1</UserExplicitContainer>
+  <UserExplicitResolution>1</UserExplicitResolution>
+  <UserExplicitInterop>1</UserExplicitInterop>
+  <AudioLanguage>fr</AudioLanguage>
+  <Playlist>
+    <Content>
+      <Type>VideoMXF</Type>
+      <Path mtime="1796652677">..\..\..\artifacts\grandrex\000-disclaimer.mxf</Path>
+      <Digest>75502b28f1cdeba6d5af059879a24391895339688</Digest>
+      <Position>0</Position>
+      <TrimStart>0</TrimStart>
+      <TrimEnd>0</TrimEnd>
+      <VideoFrameRate>24</VideoFrameRate>
+      <Use>1</Use>
+      <VideoLength>813</VideoLength>
+      <VideoWidth>1998</VideoWidth>
+      <VideoHeight>1080</VideoHeight>
+      <VideoFrameType>2d</VideoFrameType>
+      <SampleAspectRatio>1</SampleAspectRatio>
+      <LeftCrop>0</LeftCrop>
+      <RightCrop>0</RightCrop>
+      <TopCrop>0</TopCrop>
+      <BottomCrop>0</BottomCrop>
+      <YUV>0</YUV>
+      <VideoFadeIn>0</VideoFadeIn>
+      <VideoFadeOut>0</VideoFadeOut>
+      <Range>full</Range>
+      <PixelQuanta>
+        <X>1</X>
+        <Y>1</Y>
+      </PixelQuanta>
+      <HasAlpha>0</HasAlpha>
+    </Content>
+    <Content>
+      <Type>FFmpeg</Type>
+      <Path mtime="1796647989">..\..\..\artifacts\grandrex\lion2.0.flac</Path>
+      <Digest>76450a87001cbbcf25108e30380f6d9d1568017</Digest>
+      <Position>0</Position>
+      <TrimStart>0</TrimStart>
+      <TrimEnd>0</TrimEnd>
+      <AudioGain>0</AudioGain>
+      <AudioDelay>0</AudioDelay>
+      <AudioFadeIn>0</AudioFadeIn>
+      <AudioFadeOut>0</AudioFadeOut>
+      <AudioUseSameFadesAsVideo>0</AudioUseSameFadesAsVideo>
+      <AudioStream>
+        <Name></Name>
+        <Id>0</Id>
+        <Index>0</Index>
+        <FrameRate>48000</FrameRate>
+        <Length>726000</Length>
+        <Mapping>
+          <InputChannels>2</InputChannels>
+          <OutputChannels>16</OutputChannels>
+          <Gain input="0" output="0">1</Gain>
+          <Gain input="0" output="1">0</Gain>
+          <Gain input="0" output="2">0</Gain>
+          <Gain input="0" output="3">0</Gain>
+          <Gain input="0" output="4">0</Gain>
+          <Gain input="0" output="5">0</Gain>
+          <Gain input="0" output="6">0</Gain>
+          <Gain input="0" output="7">0</Gain>
+          <Gain input="0" output="8">0</Gain>
+          <Gain input="0" output="9">0</Gain>
+          <Gain input="0" output="10">0</Gain>
+          <Gain input="0" output="11">0</Gain>
+          <Gain input="0" output="12">0</Gain>
+          <Gain input="0" output="13">0</Gain>
+          <Gain input="0" output="14">0</Gain>
+          <Gain input="0" output="15">0</Gain>
+          <Gain input="1" output="0">0</Gain>
+          <Gain input="1" output="1">1</Gain>
+          <Gain input="1" output="2">0</Gain>
+          <Gain input="1" output="3">0</Gain>
+          <Gain input="1" output="4">0</Gain>
+          <Gain input="1" output="5">0</Gain>
+          <Gain input="1" output="6">0</Gain>
+          <Gain input="1" output="7">0</Gain>
+          <Gain input="1" output="8">0</Gain>
+          <Gain input="1" output="9">0</Gain>
+          <Gain input="1" output="10">0</Gain>
+          <Gain input="1" output="11">0</Gain>
+          <Gain input="1" output="12">0</Gain>
+          <Gain input="1" output="13">0</Gain>
+          <Gain input="1" output="14">0</Gain>
+          <Gain input="1" output="15">0</Gain>
+        </Mapping>
+        <FirstAudio>0</FirstAudio>
+        <CodecName>flac</CodecName>
+        <BitDepth>24</BitDepth>
+      </AudioStream>
+    </Content>
+    <Content>
+      <Type>DCP</Type>
+      <Path mtime="1796650593">..\dcp-ov\LaClasse-GdRex_FTR-5_F_FR-XX_51_2K_20261207_SMPTE_OV\ASSETMAP.xml</Path>
+      <Path mtime="1796650593">..\dcp-ov\LaClasse-GdRex_FTR-5_F_FR-XX_51_2K_20261207_SMPTE_OV\cpl_b07391e1-dae6-41a2-b9a5-802edcdc6e82.xml</Path>
+      <Path mtime="1796650331">..\dcp-ov\LaClasse-GdRex_FTR-5_F_FR-XX_51_2K_20261207_SMPTE_OV\j2c_088fab57-10fd-477f-8238-9fc21f79cc60.mxf</Path>
+      <Path mtime="1796650330">..\dcp-ov\LaClasse-GdRex_FTR-5_F_FR-XX_51_2K_20261207_SMPTE_OV\j2c_0cf51fd0-928f-46e0-af6d-1fbc42a206eb.mxf</Path>
+      <Path mtime="1796650330">..\dcp-ov\LaClasse-GdRex_FTR-5_F_FR-XX_51_2K_20261207_SMPTE_OV\j2c_12c4c126-a296-4e1a-be5c-4a220c1cbca0.mxf</Path>
+      <Path mtime="1796650330">..\dcp-ov\LaClasse-GdRex_FTR-5_F_FR-XX_51_2K_20261207_SMPTE_OV\j2c_27405377-163d-49ee-bcb5-81c15db1d66f.mxf</Path>
+      <Path mtime="1796650330">..\dcp-ov\LaClasse-GdRex_FTR-5_F_FR-XX_51_2K_20261207_SMPTE_OV\j2c_32ac5c95-5d72-401c-892c-7badbec9e64b.mxf</Path>
+      <Path mtime="1796650330">..\dcp-ov\LaClasse-GdRex_FTR-5_F_FR-XX_51_2K_20261207_SMPTE_OV\j2c_48cdf00a-82ff-4354-a662-c3dd6ea9ca8d.mxf</Path>
+      <Path mtime="1796650330">..\dcp-ov\LaClasse-GdRex_FTR-5_F_FR-XX_51_2K_20261207_SMPTE_OV\j2c_59bd5811-bff9-4681-8763-804b8bf0467a.mxf</Path>
+      <Path mtime="1796650330">..\dcp-ov\LaClasse-GdRex_FTR-5_F_FR-XX_51_2K_20261207_SMPTE_OV\j2c_6d0c4636-a1c1-4e50-bd74-d2b650c081be.mxf</Path>
+      <Path mtime="1796650330">..\dcp-ov\LaClasse-GdRex_FTR-5_F_FR-XX_51_2K_20261207_SMPTE_OV\j2c_6e0875ec-d3a3-4832-b060-772756a3d226.mxf</Path>
+      <Path mtime="1796650330">..\dcp-ov\LaClasse-GdRex_FTR-5_F_FR-XX_51_2K_20261207_SMPTE_OV\j2c_760d6d3a-cec1-4a49-b2d9-0ddd0ab5b200.mxf</Path>
+      <Path mtime="1796650330">..\dcp-ov\LaClasse-GdRex_FTR-5_F_FR-XX_51_2K_20261207_SMPTE_OV\j2c_77a1d36b-54db-4d5e-8916-4daf8ab0c87a.mxf</Path>
+      <Path mtime="1796650330">..\dcp-ov\LaClasse-GdRex_FTR-5_F_FR-XX_51_2K_20261207_SMPTE_OV\j2c_81cc917d-a758-4351-be35-2e36dc379db4.mxf</Path>
+      <Path mtime="1796650331">..\dcp-ov\LaClasse-GdRex_FTR-5_F_FR-XX_51_2K_20261207_SMPTE_OV\j2c_84e97e34-81e5-45aa-beed-24f38e3127e5.mxf</Path>
+      <Path mtime="1796650330">..\dcp-ov\LaClasse-GdRex_FTR-5_F_FR-XX_51_2K_20261207_SMPTE_OV\j2c_934e72cf-d5bb-4b62-8442-4ce1ec5fa722.mxf</Path>
+      <Path mtime="1796650330">..\dcp-ov\LaClasse-GdRex_FTR-5_F_FR-XX_51_2K_20261207_SMPTE_OV\j2c_af4e6a7b-4725-44e4-80e4-e4d6ebcd4fbe.mxf</Path>
+      <Path mtime="1796650330">..\dcp-ov\LaClasse-GdRex_FTR-5_F_FR-XX_51_2K_20261207_SMPTE_OV\j2c_b12513a6-efe5-4c77-bfa5-f114a6e28017.mxf</Path>
+      <Path mtime="1796650330">..\dcp-ov\LaClasse-GdRex_FTR-5_F_FR-XX_51_2K_20261207_SMPTE_OV\j2c_b78f4ff4-074b-4261-a2a0-41fca1eb9f08.mxf</Path>
+      <Path mtime="1796650330">..\dcp-ov\LaClasse-GdRex_FTR-5_F_FR-XX_51_2K_20261207_SMPTE_OV\j2c_be2481f3-68de-4318-ac77-af32f48fa843.mxf</Path>
+      <Path mtime="1796650330">..\dcp-ov\LaClasse-GdRex_FTR-5_F_FR-XX_51_2K_20261207_SMPTE_OV\j2c_bef4d8c5-8f86-4ad6-bf15-29755b590694.mxf</Path>
+      <Path mtime="1796650330">..\dcp-ov\LaClasse-GdRex_FTR-5_F_FR-XX_51_2K_20261207_SMPTE_OV\j2c_c42a3a6c-83ed-4883-b433-f14b25c205a8.mxf</Path>
+      <Path mtime="1796650330">..\dcp-ov\LaClasse-GdRex_FTR-5_F_FR-XX_51_2K_20261207_SMPTE_OV\j2c_f023023d-6676-4351-b6d3-227d108bda02.mxf</Path>
+      <Path mtime="1796650330">..\dcp-ov\LaClasse-GdRex_FTR-5_F_FR-XX_51_2K_20261207_SMPTE_OV\j2c_f21c23d7-1473-43cf-9354-4c80c24553c7.mxf</Path>
+      <Path mtime="1796650330">..\dcp-ov\LaClasse-GdRex_FTR-5_F_FR-XX_51_2K_20261207_SMPTE_OV\pcm_08a4475b-63e7-48e3-b978-d02c05e18344.mxf</Path>
+      <Path mtime="1796650330">..\dcp-ov\LaClasse-GdRex_FTR-5_F_FR-XX_51_2K_20261207_SMPTE_OV\pcm_1a5327a7-3e08-43e8-bdbf-7320836228e4.mxf</Path>
+      <Path mtime="1796650330">..\dcp-ov\LaClasse-GdRex_FTR-5_F_FR-XX_51_2K_20261207_SMPTE_OV\pcm_74f9ab3c-be94-4482-8e6c-9bf5cba58120.mxf</Path>
+      <Path mtime="1796650330">..\dcp-ov\LaClasse-GdRex_FTR-5_F_FR-XX_51_2K_20261207_SMPTE_OV\pcm_76126338-3b5d-4205-b05d-7662cf4fdfde.mxf</Path>
+      <Path mtime="1796650331">..\dcp-ov\LaClasse-GdRex_FTR-5_F_FR-XX_51_2K_20261207_SMPTE_OV\pcm_833ec314-7aea-41b4-9b12-a2f624b1849c.mxf</Path>
+      <Path mtime="1796650330">..\dcp-ov\LaClasse-GdRex_FTR-5_F_FR-XX_51_2K_20261207_SMPTE_OV\pcm_8bfcd885-3ce1-478a-803f-e0c2a187b204.mxf</Path>
+      <Path mtime="1796650330">..\dcp-ov\LaClasse-GdRex_FTR-5_F_FR-XX_51_2K_20261207_SMPTE_OV\pcm_8e4c8353-206c-43cd-96ad-123a59c39b8d.mxf</Path>
+      <Path mtime="1796650330">..\dcp-ov\LaClasse-GdRex_FTR-5_F_FR-XX_51_2K_20261207_SMPTE_OV\pcm_95b3f0a1-8ad6-42b7-81d2-b94d5ee8fdf8.mxf</Path>
+      <Path mtime="1796650330">..\dcp-ov\LaClasse-GdRex_FTR-5_F_FR-XX_51_2K_20261207_SMPTE_OV\pcm_9730c362-d611-47d0-b975-a1ebab18570c.mxf</Path>
+      <Path mtime="1796650330">..\dcp-ov\LaClasse-GdRex_FTR-5_F_FR-XX_51_2K_20261207_SMPTE_OV\pcm_9b60d9d8-0a5a-416b-a6df-90007d2d02d6.mxf</Path>
+      <Path mtime="1796650330">..\dcp-ov\LaClasse-GdRex_FTR-5_F_FR-XX_51_2K_20261207_SMPTE_OV\pcm_a5340009-7517-4262-a5eb-c352d4960c24.mxf</Path>
+      <Path mtime="1796650330">..\dcp-ov\LaClasse-GdRex_FTR-5_F_FR-XX_51_2K_20261207_SMPTE_OV\pcm_a89b4beb-e7c2-40d0-b128-01af3875a919.mxf</Path>
+      <Path mtime="1796650330">..\dcp-ov\LaClasse-GdRex_FTR-5_F_FR-XX_51_2K_20261207_SMPTE_OV\pcm_b3f780f3-ef3e-49fd-bb0d-f58e2480662f.mxf</Path>
+      <Path mtime="1796650330">..\dcp-ov\LaClasse-GdRex_FTR-5_F_FR-XX_51_2K_20261207_SMPTE_OV\pcm_b910e4ab-d006-439f-b252-ac4d53dfbbd7.mxf</Path>
+      <Path mtime="1796650330">..\dcp-ov\LaClasse-GdRex_FTR-5_F_FR-XX_51_2K_20261207_SMPTE_OV\pcm_c3a3bd1a-0441-4924-86f6-70cfe6c86f76.mxf</Path>
+      <Path mtime="1796650330">..\dcp-ov\LaClasse-GdRex_FTR-5_F_FR-XX_51_2K_20261207_SMPTE_OV\pcm_cb326acd-2bc6-46af-8ddc-c2f4739b7a87.mxf</Path>
+      <Path mtime="1796650330">..\dcp-ov\LaClasse-GdRex_FTR-5_F_FR-XX_51_2K_20261207_SMPTE_OV\pcm_d4c0eea7-7b0b-4eb5-8dc5-260752346844.mxf</Path>
+      <Path mtime="1796650330">..\dcp-ov\LaClasse-GdRex_FTR-5_F_FR-XX_51_2K_20261207_SMPTE_OV\pcm_dc58dec4-de66-43bc-8e8d-aa43dfdc70ab.mxf</Path>
+      <Path mtime="1796650331">..\dcp-ov\LaClasse-GdRex_FTR-5_F_FR-XX_51_2K_20261207_SMPTE_OV\pcm_dc8d2d09-dfd0-4dd6-972c-5a49c2c01708.mxf</Path>
+      <Path mtime="1796650330">..\dcp-ov\LaClasse-GdRex_FTR-5_F_FR-XX_51_2K_20261207_SMPTE_OV\pcm_e54dcedc-48b5-4cd0-a821-6202bacb81cb.mxf</Path>
+      <Path mtime="1796650330">..\dcp-ov\LaClasse-GdRex_FTR-5_F_FR-XX_51_2K_20261207_SMPTE_OV\pcm_ec4c83f2-921f-4e18-a1a0-278d20abe4cd.mxf</Path>
+      <Path mtime="1796650330">..\dcp-ov\LaClasse-GdRex_FTR-5_F_FR-XX_51_2K_20261207_SMPTE_OV\pcm_ecab1568-0f5c-4edc-8473-f538b50533e3.mxf</Path>
+      <Path mtime="1796650593">..\dcp-ov\LaClasse-GdRex_FTR-5_F_FR-XX_51_2K_20261207_SMPTE_OV\pkl_28df50da-f18e-4f83-8af4-3afb0332bc21.xml</Path>
+      <Path mtime="1796650593">..\dcp-ov\LaClasse-GdRex_FTR-5_F_FR-XX_51_2K_20261207_SMPTE_OV\VOLINDEX.xml</Path>
+      <Digest>c0eb0df13c9305c68e4cd44306830e2415656</Digest>
+      <Position>3252000</Position>
+      <TrimStart>0</TrimStart>
+      <TrimEnd>0</TrimEnd>
+      <VideoFrameRate>24</VideoFrameRate>
+      <Use>1</Use>
+      <VideoLength>107453</VideoLength>
+      <VideoWidth>1998</VideoWidth>
+      <VideoHeight>1080</VideoHeight>
+      <VideoFrameType>2d</VideoFrameType>
+      <LeftCrop>0</LeftCrop>
+      <RightCrop>0</RightCrop>
+      <TopCrop>0</TopCrop>
+      <BottomCrop>0</BottomCrop>
+      <YUV>0</YUV>
+      <VideoFadeIn>0</VideoFadeIn>
+      <VideoFadeOut>0</VideoFadeOut>
+      <Range>full</Range>
+      <PixelQuanta>
+        <X>1</X>
+        <Y>1</Y>
+      </PixelQuanta>
+      <HasAlpha>0</HasAlpha>
+      <AudioGain>0</AudioGain>
+      <AudioDelay>0</AudioDelay>
+      <AudioFadeIn>0</AudioFadeIn>
+      <AudioFadeOut>0</AudioFadeOut>
+      <AudioUseSameFadesAsVideo>0</AudioUseSameFadesAsVideo>
+      <AudioFrameRate>48000</AudioFrameRate>
+      <AudioLength>214906000</AudioLength>
+      <AudioMapping>
+        <InputChannels>8</InputChannels>
+        <OutputChannels>16</OutputChannels>
+        <Gain input="0" output="0">1</Gain>
+        <Gain input="0" output="1">0</Gain>
+        <Gain input="0" output="2">0</Gain>
+        <Gain input="0" output="3">0</Gain>
+        <Gain input="0" output="4">0</Gain>
+        <Gain input="0" output="5">0</Gain>
+        <Gain input="0" output="6">0</Gain>
+        <Gain input="0" output="7">0</Gain>
+        <Gain input="0" output="8">0</Gain>
+        <Gain input="0" output="9">0</Gain>
+        <Gain input="0" output="10">0</Gain>
+        <Gain input="0" output="11">0</Gain>
+        <Gain input="0" output="12">0</Gain>
+        <Gain input="0" output="13">0</Gain>
+        <Gain input="0" output="14">0</Gain>
+        <Gain input="0" output="15">0</Gain>
+        <Gain input="1" output="0">0</Gain>
+        <Gain input="1" output="1">1</Gain>
+        <Gain input="1" output="2">0</Gain>
+        <Gain input="1" output="3">0</Gain>
+        <Gain input="1" output="4">0</Gain>
+        <Gain input="1" output="5">0</Gain>
+        <Gain input="1" output="6">0</Gain>
+        <Gain input="1" output="7">0</Gain>
+        <Gain input="1" output="8">0</Gain>
+        <Gain input="1" output="9">0</Gain>
+        <Gain input="1" output="10">0</Gain>
+        <Gain input="1" output="11">0</Gain>
+        <Gain input="1" output="12">0</Gain>
+        <Gain input="1" output="13">0</Gain>
+        <Gain input="1" output="14">0</Gain>
+        <Gain input="1" output="15">0</Gain>
+        <Gain input="2" output="0">0</Gain>
+        <Gain input="2" output="1">0</Gain>
+        <Gain input="2" output="2">1</Gain>
+        <Gain input="2" output="3">0</Gain>
+        <Gain input="2" output="4">0</Gain>
+        <Gain input="2" output="5">0</Gain>
+        <Gain input="2" output="6">0</Gain>
+        <Gain input="2" output="7">0</Gain>
+        <Gain input="2" output="8">0</Gain>
+        <Gain input="2" output="9">0</Gain>
+        <Gain input="2" output="10">0</Gain>
+        <Gain input="2" output="11">0</Gain>
+        <Gain input="2" output="12">0</Gain>
+        <Gain input="2" output="13">0</Gain>
+        <Gain input="2" output="14">0</Gain>
+        <Gain input="2" output="15">0</Gain>
+        <Gain input="3" output="0">0</Gain>
+        <Gain input="3" output="1">0</Gain>
+        <Gain input="3" output="2">0</Gain>
+        <Gain input="3" output="3">1</Gain>
+        <Gain input="3" output="4">0</Gain>
+        <Gain input="3" output="5">0</Gain>
+        <Gain input="3" output="6">0</Gain>
+        <Gain input="3" output="7">0</Gain>
+        <Gain input="3" output="8">0</Gain>
+        <Gain input="3" output="9">0</Gain>
+        <Gain input="3" output="10">0</Gain>
+        <Gain input="3" output="11">0</Gain>
+        <Gain input="3" output="12">0</Gain>
+        <Gain input="3" output="13">0</Gain>
+        <Gain input="3" output="14">0</Gain>
+        <Gain input="3" output="15">0</Gain>
+        <Gain input="4" output="0">0</Gain>
+        <Gain input="4" output="1">0</Gain>
+        <Gain input="4" output="2">0</Gain>
+        <Gain input="4" output="3">0</Gain>
+        <Gain input="4" output="4">1</Gain>
+        <Gain input="4" output="5">0</Gain>
+        <Gain input="4" output="6">0</Gain>
+        <Gain input="4" output="7">0</Gain>
+        <Gain input="4" output="8">0</Gain>
+        <Gain input="4" output="9">0</Gain>
+        <Gain input="4" output="10">0</Gain>
+        <Gain input="4" output="11">0</Gain>
+        <Gain input="4" output="12">0</Gain>
+        <Gain input="4" output="13">0</Gain>
+        <Gain input="4" output="14">0</Gain>
+        <Gain input="4" output="15">0</Gain>
+        <Gain input="5" output="0">0</Gain>
+        <Gain input="5" output="1">0</Gain>
+        <Gain input="5" output="2">0</Gain>
+        <Gain input="5" output="3">0</Gain>
+        <Gain input="5" output="4">0</Gain>
+        <Gain input="5" output="5">1</Gain>
+        <Gain input="5" output="6">0</Gain>
+        <Gain input="5" output="7">0</Gain>
+        <Gain input="5" output="8">0</Gain>
+        <Gain input="5" output="9">0</Gain>
+        <Gain input="5" output="10">0</Gain>
+        <Gain input="5" output="11">0</Gain>
+        <Gain input="5" output="12">0</Gain>
+        <Gain input="5" output="13">0</Gain>
+        <Gain input="5" output="14">0</Gain>
+        <Gain input="5" output="15">0</Gain>
+        <Gain input="6" output="0">0</Gain>
+        <Gain input="6" output="1">0</Gain>
+        <Gain input="6" output="2">0</Gain>
+        <Gain input="6" output="3">0</Gain>
+        <Gain input="6" output="4">0</Gain>
+        <Gain input="6" output="5">0</Gain>
+        <Gain input="6" output="6">1</Gain>
+        <Gain input="6" output="7">0</Gain>
+        <Gain input="6" output="8">0</Gain>
+        <Gain input="6" output="9">0</Gain>
+        <Gain input="6" output="10">0</Gain>
+        <Gain input="6" output="11">0</Gain>
+        <Gain input="6" output="12">0</Gain>
+        <Gain input="6" output="13">0</Gain>
+        <Gain input="6" output="14">0</Gain>
+        <Gain input="6" output="15">0</Gain>
+        <Gain input="7" output="0">0</Gain>
+        <Gain input="7" output="1">0</Gain>
+        <Gain input="7" output="2">0</Gain>
+        <Gain input="7" output="3">0</Gain>
+        <Gain input="7" output="4">0</Gain>
+        <Gain input="7" output="5">0</Gain>
+        <Gain input="7" output="6">0</Gain>
+        <Gain input="7" output="7">1</Gain>
+        <Gain input="7" output="8">0</Gain>
+        <Gain input="7" output="9">0</Gain>
+        <Gain input="7" output="10">0</Gain>
+        <Gain input="7" output="11">0</Gain>
+        <Gain input="7" output="12">0</Gain>
+        <Gain input="7" output="13">0</Gain>
+        <Gain input="7" output="14">0</Gain>
+        <Gain input="7" output="15">0</Gain>
+      </AudioMapping>
+      <Name>LaClasse-GdRex_FTR-5_F_FR-XX_51_2K_20261207_SMPTE_OV</Name>
+      <Encrypted>0</Encrypted>
+      <PictureEncrypted>0</PictureEncrypted>
+      <SoundEncrypted>0</SoundEncrypted>
+      <TextEncrypted>0</TextEncrypted>
+      <NeedsAssets>0</NeedsAssets>
+      <KDMValid>1</KDMValid>
+      <ReferenceVideo>1</ReferenceVideo>
+      <ReferenceAudio>0</ReferenceAudio>
+      <ReferenceAtmos>0</ReferenceAtmos>
+      <ReferenceOpenSubtitle>0</ReferenceOpenSubtitle>
+      <ReferenceClosedCaption>0</ReferenceClosedCaption>
+      <Standard>SMPTE</Standard>
+      <VideoEncoding>jpeg2000</VideoEncoding>
+      <ThreeD>0</ThreeD>
+      <ContentKind>feature</ContentKind>
+      <CPL>b07391e1-dae6-41a2-b9a5-802edcdc6e82</CPL>
+      <ReelLength>302</ReelLength>
+      <ReelLength>4896</ReelLength>
+      <ReelLength>1934</ReelLength>
+      <ReelLength>4170</ReelLength>
+      <ReelLength>5651</ReelLength>
+      <ReelLength>2782</ReelLength>
+      <ReelLength>8748</ReelLength>
+      <ReelLength>4919</ReelLength>
+      <ReelLength>8669</ReelLength>
+      <ReelLength>4511</ReelLength>
+      <ReelLength>3037</ReelLength>
+      <ReelLength>6559</ReelLength>
+      <ReelLength>6415</ReelLength>
+      <ReelLength>4826</ReelLength>
+      <ReelLength>7601</ReelLength>
+      <ReelLength>3729</ReelLength>
+      <ReelLength>5933</ReelLength>
+      <ReelLength>5525</ReelLength>
+      <ReelLength>5352</ReelLength>
+      <ReelLength>3954</ReelLength>
+      <ReelLength>5979</ReelLength>
+      <ReelLength>1961</ReelLength>
+      <Marker type="FFOC">4000</Marker>
+      <Marker type="LFOC">429808000</Marker>
+      <Marker type="FFTC">20792000</Marker>
+      <Marker type="LFTC">28524000</Marker>
+      <Marker type="FFEC">421968000</Marker>
+      <Marker type="LFEC">429808000</Marker>
+      <Marker type="FFMC">421968000</Marker>
+      <Marker type="LFMC">429808000</Marker>
+      <ContentVersion>1</ContentVersion>
+      <AudioLanguage>fr</AudioLanguage>
+      <OpenSubtitleHasBitmaps>0</OpenSubtitleHasBitmaps>
+      <OpenCaptionHasBitmaps>0</OpenCaptionHasBitmaps>
+      <MainSoundConfiguration>51/L,R,C,LFE,Ls,Rs,-,-</MainSoundConfiguration>
+      <MainPictureActiveAreaWidth>1998</MainPictureActiveAreaWidth>
+      <MainPictureActiveAreaHeight>1080</MainPictureActiveAreaHeight>
+    </Content>
+    <Content>
+      <Type>TextSubtitle</Type>
+      <Path mtime="1796647806">..\..\..\artifacts\grandrex\subtitles-en.srt</Path>
+      <Digest>16f4654e4531f1b8fc0017e25395273b97404</Digest>
+      <Position>3252000</Position>
+      <TrimStart>0</TrimStart>
+      <TrimEnd>0</TrimEnd>
+      <Text>
+        <Use>1</Use>
+        <Burn>0</Burn>
+        <XOffset>0</XOffset>
+        <YOffset>-0.12</YOffset>
+        <XScale>0.74</XScale>
+        <YScale>0.8</YScale>
+        <Red>255</Red>
+        <Green>255</Green>
+        <Blue>255</Blue>
+        <Effect>outline</Effect>
+        <EffectRed>0</EffectRed>
+        <EffectGreen>0</EffectGreen>
+        <EffectBlue>0</EffectBlue>
+        <LineSpacing>1</LineSpacing>
+        <OutlineWidth>4</OutlineWidth>
+        <Font>
+          <Id></Id>
+          <File>E:\laclasse\artifacts\grandrex\subtitles-font.ttf</File>
+        </Font>
+        <Type>open-subtitle</Type>
+        <OriginalType>unknown</OriginalType>
+        <Language additional="0">en</Language>
+      </Text>
+      <Length>421987968</Length>
+    </Content>
+    <Content>
+      <Type>FFmpeg</Type>
+      <Path mtime="1796647988">..\..\..\artifacts\grandrex\audio2.0.flac</Path>
+      <Digest>644061866a00389087999617a54474d6902230404</Digest>
+      <Position>3252000</Position>
+      <TrimStart>0</TrimStart>
+      <TrimEnd>0</TrimEnd>
+      <AudioGain>0</AudioGain>
+      <AudioDelay>0</AudioDelay>
+      <AudioFadeIn>0</AudioFadeIn>
+      <AudioFadeOut>0</AudioFadeOut>
+      <AudioUseSameFadesAsVideo>0</AudioUseSameFadesAsVideo>
+      <AudioStream>
+        <Name></Name>
+        <Id>0</Id>
+        <Index>0</Index>
+        <FrameRate>48000</FrameRate>
+        <Length>214904083</Length>
+        <Mapping>
+          <InputChannels>2</InputChannels>
+          <OutputChannels>16</OutputChannels>
+          <Gain input="0" output="0">1</Gain>
+          <Gain input="0" output="1">0</Gain>
+          <Gain input="0" output="2">0</Gain>
+          <Gain input="0" output="3">0</Gain>
+          <Gain input="0" output="4">0</Gain>
+          <Gain input="0" output="5">0</Gain>
+          <Gain input="0" output="6">0</Gain>
+          <Gain input="0" output="7">0</Gain>
+          <Gain input="0" output="8">0</Gain>
+          <Gain input="0" output="9">0</Gain>
+          <Gain input="0" output="10">0</Gain>
+          <Gain input="0" output="11">0</Gain>
+          <Gain input="0" output="12">0</Gain>
+          <Gain input="0" output="13">0</Gain>
+          <Gain input="0" output="14">0</Gain>
+          <Gain input="0" output="15">0</Gain>
+          <Gain input="1" output="0">0</Gain>
+          <Gain input="1" output="1">1</Gain>
+          <Gain input="1" output="2">0</Gain>
+          <Gain input="1" output="3">0</Gain>
+          <Gain input="1" output="4">0</Gain>
+          <Gain input="1" output="5">0</Gain>
+          <Gain input="1" output="6">0</Gain>
+          <Gain input="1" output="7">0</Gain>
+          <Gain input="1" output="8">0</Gain>
+          <Gain input="1" output="9">0</Gain>
+          <Gain input="1" output="10">0</Gain>
+          <Gain input="1" output="11">0</Gain>
+          <Gain input="1" output="12">0</Gain>
+          <Gain input="1" output="13">0</Gain>
+          <Gain input="1" output="14">0</Gain>
+          <Gain input="1" output="15">0</Gain>
+        </Mapping>
+        <FirstAudio>0</FirstAudio>
+        <CodecName>flac</CodecName>
+        <BitDepth>24</BitDepth>
+      </AudioStream>
+    </Content>
+  </Playlist>
+</Metadata>
