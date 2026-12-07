@@ -8,8 +8,11 @@ dependencies = [
     "click-log", # colour logging
     "pyyaml", # our configuration files use this
     "opencv-python", # most of our image processing routines
+    "soundfile", # load sound files
+    "scipy", # used for sound processing
     "cairosvg",
     "cairocffi",
+    #"wand",
     #"ffmpy", # not really using that for now
     "pillow", # somemetimes more convenient than cv2 for image processing
     "glymur", # necesary for DCP-compliant JPEG2000 frame generation

@@ -33,6 +33,7 @@ cli.add_command(sources.dump)
 cli.add_command(dumps.sequence)
 cli.add_command(dumps.play)
 cli.add_command(misc.subtitles)
+cli.add_command(misc.audio)
 
 if __name__ == '__main__':
     cli()

@@ -61,3 +61,86 @@ def subtitles(lang: str, rate: int, delay: int):
             print(l)
 
         print()
+
+
+import numpy as np
+import soundfile as sf
+from scipy.signal import butter, sosfilt
+
+def audio_repair(data, start, end):
+    w = end - start
+    ctx = w * 2
+
+    left_fft = np.fft.rfft(data[start-ctx:start])
+    right_fft = np.fft.rfft(data[end:end+ctx])
+
+    freqs = np.fft.rfftfreq(ctx)
+    left_repair = np.fft.irfft(left_fft * np.exp(1j * 2 * np.pi * freqs * ctx), n=ctx)[:w]
+    right_repair = np.fft.irfft(right_fft * np.exp(-1j * 2 * np.pi * freqs * w), n=ctx)[:w]
+
+    t = 0.5 * (1.0 - np.cos(np.linspace(0, np.pi, w)))
+    data[start:end] = left_repair + t * (right_repair - left_repair)
+
+
+@click.command()
+@click.argument('input', nargs=1)
+@click.argument('output', nargs=1)
+def audio(input: str, output: str):
+
+    with sf.SoundFile(input) as f:
+        frames = f.frames
+        rate = f.samplerate
+        data = np.zeros((frames, 2)).astype(float)
+        with click.progressbar(label='Loading audio data', length=f.frames) as bar:
+            while f.tell() < f.frames:
+                pos = f.tell()
+                buf = f.read(1024 * 100)
+                data[pos:pos+len(buf)] = buf
+                bar.update(len(buf))
+
+    if True:
+        # Repair offsets we know about (not very nice)
+        data[64697879:64697886,...] = (0, 0)
+        data[120999728] = (0, 0)
+
+        # Build a window cumulative sum of absolute values
+        click.echo('Analysing audio data...')
+        wsize = 50
+        cumsum = np.abs(data).cumsum(axis=0)
+        window = cumsum[wsize:] - cumsum[:-wsize]
+
+        for ch in range(2):
+            click.echo(f'Repairing {['Left', 'Right'][ch]} channel...')
+            zeroes = np.concatenate(([False], window[:,ch] == 0, [False]))
+            transitions = np.diff(zeroes.astype(int))
+            starts = np.where(transitions == 1)[0]
+            stops = np.where(transitions == -1)[0]
+
+            for a, b in zip(starts, stops):
+                audio_repair(data[...,ch], a, b)
+
+    # Create a 5.1 mix
+    mono = 0.5 * (data[...,0] + data[...,1]) # XXX: the input is actually already mono, but whatever
+
+    upmix = np.zeros((frames, 6))
+
+    # Center has full audio
+    upmix[...,2] = mono
+
+    # L and R have -14dB mono audio
+    upmix[...,0] = mono * 0.2
+    upmix[...,1] = mono * 0.2
+
+    # Ls and Rs have slight delay (using https://en.wikipedia.org/wiki/Precedence_effect).
+    # "The first arrival of sound from the source on stage determines perceived localization whereas
+    #  the slightly later sound from delayed loudspeakers simply increases the perceived sound level
+    #  without negatively affecting localization."
+    # Apply -20dB attenuation and invert polarity of Rs (apparently it reduces comb filter issues)
+    surround = sosfilt(butter(4, [200, 400], btype='bandpass', fs=rate, output='sos'), mono)
+    ls_delay = int(0.017 * rate)
+    upmix[ls_delay:,4] = 0.10 * surround[:-ls_delay]
+    rs_delay = int(0.023 * rate)
+    upmix[rs_delay:,5] = -0.10 * surround[:-rs_delay]
+
+    click.echo(f'Saving data')
+    sf.write(output, upmix, samplerate=rate)
