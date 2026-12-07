@@ -996,6 +996,9 @@ class Frame:
             elif scale_x != 1.0 or scale_y != 1.0:
                 if self.config.target_keystone == (0, 0):
                     src = cv2.resize(src, (target_w, target_h), interpolation=cv2.INTER_LANCZOS4)
+                elif 'cheesy-1' in transforms:
+                    # FIXME: keystone correction is wrong when blit_x and blit_y are != 0
+                    src = cv2.resize(src, (target_w, target_h), interpolation=cv2.INTER_LANCZOS4)
                 else:
                     k_l,  k_r = self.config.target_keystone
                     pts1 = np.float32([[final_x * src.shape[1] / target_w, final_y * src.shape[0] / target_h],
@@ -1088,6 +1091,7 @@ class Frame:
                 self.debug_y = max(self.debug_y, ythumb + thumb.shape[0] + 20)
 
             if 'woodpanel' in transforms:
+                # Do not append our image to the clips, but blend it with the previous pushed clip
                 cv2_blend(clips[-1][0], src[final_y:final_y+final_h,final_x:final_x+final_w], 0, 0)
             else:
                 clips.append((src[final_y:final_y+final_h,final_x:final_x+final_w], blit_x, blit_y, opacity))
