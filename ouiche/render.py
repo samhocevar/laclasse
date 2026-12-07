@@ -936,15 +936,24 @@ class Frame:
 
             # Effet spéciau minable 2
             if 'cheesy-2' in transforms:
-                tint = (0.06, 0.0, 0.0)
+                #tint = (0.08, -0.0, -0.0)
+                tint = (0.04, -0.02, -0.02)
                 #lift = None #(0.1, 0.0, 0.0)
                 #gain = None #(1.0, 1.0, 1.0)
                 #gamma = (1.0, 0.9, 0.9)
                 bar_left, bar_right = 0.530, 0.545
                 # Need to preserve the left part of the screen
                 if self.n > 197:
-                    saved = src[:,rect_x:rect_x+int(rect_w*bar_left)]
+                    saved = src[:,rect_x:rect_x+int(rect_w*bar_left)].copy()
                     saved = cv2_tint_dark(saved, tint[::-1])
+                    #saved[...,0] = (saved[...,0] - 0.02) / (1 - 0.02)
+                    #saved[...,1] = (saved[...,1] - 0.02) / (1 - 0.02)
+                    # Push blue and green to the shadows and highlights, and darken reds
+                    t = saved[...,0]
+                    saved[...,0] = t * t * (3 - 2 * t)
+                    t = saved[...,1]
+                    saved[...,1] = t * t * (3 - 2 * t)
+                    saved[...,2] = (saved[...,2] - 0.02) / (1 - 0.02)
                     #saved = cv2_lift_gain_gamma(saved, lift, gain, gamma)
                 if self.n > 136:
                     # FIXME: the black bar keeps readjusting until frame 194!
@@ -960,7 +969,7 @@ class Frame:
             # Effet spéciau minable 3
             if 'cheesy-3' in transforms:
                 # FIXME: we should really tint the midtones
-                tint = (0.08, 0.08, -0.15)
+                tint = (0.06, 0.04, -0.015)
                 bar_left, bar_right = 0.400, 0.415
                 # Transition happens between 52 and 77
                 if self.n < 77:
@@ -970,7 +979,12 @@ class Frame:
                     saved = src[:,rect_x:bar_x]
                     #saved[...] = cv2_tint_midtones(saved, (100, 80, 0))
                     saved[...] = cv2_tint_dark(saved, tint[::-1])
-                    saved[...] = cv2_lift_gain_gamma(saved, None, None, (0.9, 0.8, 0.7))
+                    t = saved[...,0]
+                    saved[...,0] = t * t * (3 - 2 * t)
+                    saved[...,0] = t * t * (3 - 2 * t)
+                    saved[...,1] = (saved[...,1] - 0.04) / (1 - 0.04)
+                    saved[...,2] = (saved[...,2] - 0.01) / (1 - 0.01)
+                    #saved[...] = cv2_lift_gain_gamma(saved, None, None, (0.9, 0.8, 0.7))
                     src[:,max(0,bar_x):max(0,bar_x+bar_w)] = (0, 0, 0)
 
             # Other transforms
